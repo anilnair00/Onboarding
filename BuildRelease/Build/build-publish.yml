@@ -1,0 +1,57 @@
+trigger:
+  - develop
+  - release/*
+  
+pool:
+  vmImage: ubuntu-22.04
+
+variables:
+  BuildConfiguration: 'Release'
+  BuildPlatform: 'any cpu'
+  ProjectToPublish: 'AirCanada.eHR.Onboarding.Server/AirCanada.eHR.Onboarding.Server.csproj'
+  ArtifactName: 'Onboarding'
+
+steps:
+
+- task: DotNetCoreCLI@2
+  displayName: Restore
+  inputs:
+    command: restore
+    projects: '**/*.csproj'
+    feedsToUse: config
+    nugetConfigPath: NuGet.config
+
+- task: DotNetCoreCLI@2
+  displayName: Build
+  inputs:
+    projects: '**/*.csproj'
+    arguments: '--configuration $(BuildConfiguration)'
+
+- task: DotNetCoreCLI@2
+  displayName: Test
+  inputs:
+    command: test
+    projects: '**/*[Tt]ests/*.csproj'
+    arguments: '--configuration $(BuildConfiguration)'
+
+- task: DotNetCoreCLI@2
+  displayName: Package Web App
+  inputs:
+    command: publish
+    publishWebProjects: false
+    workingDirectory: '$(System.DefaultWorkingDirectory)'
+    projects: $(ProjectToPublish)
+    arguments: '-c $(BuildConfiguration) -o $(Build.ArtifactStagingDirectory)/publish'
+
+- task: ArchiveFiles@2
+  displayName: Create Zip
+  inputs:
+    rootFolderOrFile: '$(Build.ArtifactStagingDirectory)/publish'
+    includeRootFolder: false
+    archiveFile:  '$(Build.ArtifactStagingDirectory)/$(ArtifactName).$(Build.BuildNumber).zip'
+
+- task: PublishBuildArtifacts@1
+  displayName: Publish Artifact
+  inputs:
+    PathtoPublish: '$(Build.ArtifactStagingDirectory)/$(ArtifactName).$(Build.BuildNumber).zip'
+    ArtifactName: $(ArtifactName)

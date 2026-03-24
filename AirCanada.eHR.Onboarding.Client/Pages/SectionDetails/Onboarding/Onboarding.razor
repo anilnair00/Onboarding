@@ -1,0 +1,33 @@
+﻿@page "/onboarding"
+@inherits SectionDetailBase;
+@using AirCanada.eHR.Onboarding.Client.Helpers;
+@using AirCanada.eHR.Onboarding.Client.Resources;
+@using AirCanada.eHR.Onboarding.Client.Shared.Onboarding;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.Onboarding.Tasks;
+@using AirCanada.eHR.Onboarding.Client.Shared.Onboarding.Navigation;
+@using AirCanada.eHR.Onboarding.Entities;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.Onboarding.Resources;
+
+<SectionDetailsHeader Title="@SectionResources.SectionTitle" />
+
+@foreach (var task in ChecklistSection.Tasks.OrderBy(t => t.SortOrder))
+{
+    if (task.Task == SectionTasks.OnboardingGuide)
+    {
+        <OnboardingGuide />
+    }
+    else if (task.Task == SectionTasks.CodeOfConduct)
+    {
+        <CodeOfConduct />
+    }
+    else if (task.Task == SectionTasks.HrPrivacyPolicyBranch18Only)
+    {
+        <HrPrivacyPolicy />
+    }
+    else if (task.Task == SectionTasks.FlightPlanOrientation)
+    {
+        <FlightPlanOrientation />
+    }
+}
+
+<NavigationButtons Section="@Sections.Onboarding"></NavigationButtons>

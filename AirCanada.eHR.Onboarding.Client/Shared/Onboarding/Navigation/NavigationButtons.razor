@@ -1,0 +1,13 @@
+﻿@using AirCanada.eHR.Onboarding.Client.Resources;
+
+<div class="nav-buttons d-flex justify-content-between mt-2">
+    <button class="btn btn-link"
+            @onclick="() => NavigateTo(AppState.GetPrevSection(Section))">
+        &lt; @Resource.btnSectionNavPrev
+    </button>
+
+    <button class="btn btn-link" disabled="@(AppState.GetNextSection(Section) == null || AppState.IsSectionLocked(AppState.GetNextSection(Section)))"
+            @onclick="() => NavigateTo(AppState.GetNextSection(Section))">
+        @Resource.btnSectionNavNext &gt;
+    </button>
+</div>

@@ -1,0 +1,156 @@
+﻿@inherits AirCanada.eHR.Onboarding.Client.Pages.ChecklistTaskDetails.ChecklistTaskBase;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.TravelPrivileges.Resources;
+@using AirCanada.eHR.Onboarding.Entities.Checklist;
+@using AirCanada.eHR.Onboarding.Client.Resources;
+@using AirCanada.eHR.Onboarding.Entities.Personal;
+@inject IStringLocalizer<SectionResources> SectionLocalizer
+
+<EditForm Model="@ChecklistTask">
+    <TaskToComplete IsRequired="ChecklistTask.IsRequired" Title="@SectionResources.ProfileFamilyMembers_title">
+        <Checkbox>
+            <InputCheckbox type="checkbox"
+                           @bind-Value="IsTaskCompleted" disabled />
+        </Checkbox>
+    </TaskToComplete>
+</EditForm>
+<div class="task-content">
+
+    @if (IsTaskCompleted)
+    {
+        <StyledMessage MessageMode="@CommonUIConstants.StyledMessageMode.Success">
+            @((MarkupString)SectionResources.ProfileFamilyMembers_message_submitted)
+        </StyledMessage>
+    }
+
+    @if (!IsTaskCompleted)
+    {
+        <StyledMessage MessageMode="@CommonUIConstants.StyledMessageMode.Information">
+            @((MarkupString)SectionResources.ProfileFamilyMembers_message_information)
+        </StyledMessage>
+    }
+
+    @((MarkupString)SectionResources.ProfileFamilyMembers_maritalstatus_header)
+
+    <div class="row my-2 mx-0 border">
+        <div class="col-md-4 p-4">
+            <RadioInput Name="Status" OnChange="@((string status) => OnMaritalStatusChangeAsync(status))" Value="@MaritalStatuses.Single.Code.ToString()" SelectedValue="@EmployeeProfile.MaritalStatus?.ToString()" Label="@SectionResources.ProfileFamilyMembers_maritalstatus_single" IsDisabled="@IsTaskCompleted" />
+            <RadioInput Name="Status" OnChange="@((string status) => OnMaritalStatusChangeAsync(status))" Value="@MaritalStatuses.Married.Code.ToString()" SelectedValue="@EmployeeProfile.MaritalStatus?.ToString()" Label="@SectionResources.ProfileFamilyMembers_maritalstatus_married" IsDisabled="@IsTaskCompleted" />
+            <RadioInput Name="Status" OnChange="@((string status) => OnMaritalStatusChangeAsync(status))" Value="@MaritalStatuses.CommonLaw.Code.ToString()" SelectedValue="@EmployeeProfile.MaritalStatus?.ToString()" Label="@SectionResources.ProfileFamilyMembers_maritalstatus_commonlaw" IsDisabled="@IsTaskCompleted" />
+        </div>
+        @if (EmployeeProfile.MaritalStatus != MaritalStatuses.Single.Code)
+        {
+            <div class="col-md-8 marital-status-certificate gray-div pt-4">
+                <UploadMaritalStatusDocument 
+                    MaritalStatus="@MaritalStatuses.FromCode(EmployeeProfile.MaritalStatus)"
+                    OnFileUpload="OnFileUploaded"
+                    AttachmentType="@(EmployeeProfile.MaritalStatus == MaritalStatuses.Married.Code ? AttachmentTypes.MarriageCertificate : AttachmentTypes.AffidavitCommonLaw)"
+                    Attachment="EmployeeProfile.MaritalStatusDocument"
+                    AllowRewrite="@(!IsTaskCompleted)" />
+
+                <div class="form-group row">
+                    <label for="effectiveDate" class="col-md-4 col-form-label">@SectionResources.ProfileFamilyMembers_maritalstatus_effectiveDate</label>
+                    <div class="col-md-8">
+                        <CustomDateTimePicker Value="@EmployeeProfile.MaritalStatusEffectiveDate" Required="true" MaxValue="DateTime.Today"
+                            Disabled="@IsTaskCompleted" Placeholder="@SectionResources.ProfileFamilyMembers_maritalstatus_effectiveDate" 
+                            OnValueChanged="async (d) => await OnMaritalStatusEffectiveDateChangeAsync(d)" />
+                    </div>
+                </div>
+            </div>
+
+        }
+    </div>
+    
+    <div class="shadow-box mt-5">
+        <div class="shadow-box-header p-4">
+            <h2 class="m-0">@SectionResources.ProfileFamilyMembers_familymembers_title</h2>
+        </div>
+        <div class="shadow-box-content p-4">
+            <p>
+                @SectionResources.ProfileFamilyMembers_familymembers_tableheader
+            </p>
+            @if (FamilyMembers.Any())
+            {
+            <table class="table table-responsive travel-family-members mb-5">
+                <thead>
+                    <tr>
+                        <th>@SectionResources.ProfileFamilyMembers_familymembers_table_FN</th>
+                        <th>@SectionResources.ProfileFamilyMembers_familymembers_table_MN</th>
+                        <th>@SectionResources.ProfileFamilyMembers_familymembers_table_LN</th>
+                        <th>@SectionResources.ProfileFamilyMembers_familymembers_table_relation</th>
+                        <th>@SectionResources.ProfileFamilyMembers_familymembers_table_DOB</th>
+                        <th>@SectionResources.ProfileFamilyMembers_familymembers_table_gender</th>
+                        <th>@SectionResources.ProfileFamilyMembers_familymembers_table_Attachments</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var member in FamilyMembers)
+                    {
+                        <tr>
+                            <td>@member.FirstName</td>
+                            <td>@member.MiddleName</td>
+                            <td>@member.LastName</td>
+                            <td>@SectionLocalizer[$"FamilyMemberRelation_{@member.Relation}"]</td>
+                            <td>@member.DateOfBirth.ToShortDateString()</td>
+                            <td>@SectionLocalizer[$"ProfileFamilyMembers_gender_{@member.Gender}"]</td>
+                            <td class="text-center">
+                                @if (member.Attachment != null)
+                                {
+                                    <img src="Images/06 benefits/table_checkmarck.svg" />
+                                }
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+            }
+            <div class="mt-3">
+                @if (!IsTaskCompleted)
+                {
+                    <button class="btn btn-secondary" @onclick="OnAddFamilyMember">
+                        @SectionResources.ProfileFamilyMembers_familymembers_addmember
+                        <div class="float-right"><span class="white-plus-sign"></span></div>
+                    </button>
+                    
+                    <button class="btn btn-primary float-right" @onclick="() => IsTaskCompleted = true">@Resource.btnSubmit</button>
+                }
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<Modal Title="@SectionResources.ProfileFamilyMembers_addfamilymember_modal_title" IsOpen="@(_isFamilyMemberModalOpen)" OnClose="CancelModal">
+    <ModalBody>
+        <FamilyMemberModal OnModalClose="CancelModal" FamilyMember="_familyMember" FamilyMemberSave="((member) => OnFamilyMemberSave(member))" />
+    </ModalBody>
+    <ModalFooter>
+    </ModalFooter>
+</Modal>
+
+<Modal Title="@SectionResources.ProfileFamilyMembers_dialog_confirm_title" IsOpen="_isConfirmMembersModalOpened" OnClose="CancelConfirmMembersModal">
+    <ModalBody>
+        <ConfirmFamilyMembers FamilyMembers="FamilyMembers" SubmitMembers="OnSubmitMembers" OnModalClose="CancelConfirmMembersModal"></ConfirmFamilyMembers>
+    </ModalBody>
+    <ModalFooter>
+    </ModalFooter>
+</Modal>
+
+<OkModal @ref="OkMaritalStatus" Title="@SectionResources.ProfileFamilyMembers_maritalstatus_title" CloseLabel="@Resource.Close">
+    <Body>
+        @if (String.IsNullOrEmpty(EmployeeProfile.MaritalStatus))
+        {
+            @SectionResources.ProfileFamilyMembers_maritalstatus_setbeforecompleting
+        }
+        else if (EmployeeProfile.MaritalStatusDocument == null)
+        {
+            if (EmployeeProfile.MaritalStatus == MaritalStatuses.Married.Code)
+            {
+                @SectionResources.ProfileFamilyMembers_maritalstatus_marriagecert_required
+            }
+            else if (EmployeeProfile.MaritalStatus == MaritalStatuses.CommonLaw.Code)
+            {
+                @SectionResources.ProfileFamilyMembers_maritalstatus_CommonLawForm_required
+            }
+        }
+    </Body>
+</OkModal>

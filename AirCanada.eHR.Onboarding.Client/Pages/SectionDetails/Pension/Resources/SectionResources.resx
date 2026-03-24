@@ -1,0 +1,689 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="SectionTitle" xml:space="preserve">
+    <value>Retirement Program</value>
+  </data>
+  <data name="Pension_MGMT_ATS_p1" xml:space="preserve">
+    <value>&lt;p&gt;As of your first day in your Management or ATS position, you will be enrolled in the Defined Contribution (DC) component of the &lt;em&gt;Air Canada Pension Plan – Management &amp; ATS Employees&lt;/em&gt; (DC Plan). You can also join the Group RRSP and Group TFSA. While participation in the DC Plan is mandatory, participation in the Group RRSP and Group TFSA is voluntary. Air Canada's retirement program is administered by Manulife.&lt;/p&gt;
+&lt;p&gt;You must take an active role in your retirement planning by selecting your contribution levels and by directing how you want your money to be invested. Your contributions to the DC Plan will be matched by the Company: the more you contribute, the more the Company will contribute. When you leave Air Canada (or anytime for the Group RRSP and Group TFSA) you will be entitled to the full account balance you will have accumulated under each policy.&lt;/p&gt;
+
+&lt;b&gt;Important actions required from you&lt;/b&gt;
+&lt;p&gt;Approximately three (3) or four (4) weeks following your date of hire, Manulife will send you an enrollment guide for the retirement program to your Air Canada email address. &lt;strong&gt;Once you receive the email with your enrollment guide, please:&lt;/strong&gt;&lt;/p&gt;</value>
+  </data>
+  <data name="Pension_MGMT_ATS_list1" xml:space="preserve">
+    <value>&lt;ol class="stylish"&gt;
+    &lt;li&gt;&lt;strong&gt;Enroll online&lt;/strong&gt; – Follow the steps shown in the enrollment guide. While completing your enrollment online, you will go through Steps 2, 3 and 4 below.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Choose your contribution level to the DC Plan&lt;/strong&gt; – If you don’t make an election, your default contribution rate will be the minimum rate (3%). You may contribute 3%, 4%, 5% or 6% and the Company match will be 100% of your contributions.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Select your investment options&lt;/strong&gt; – If you don’t make a selection, the default option will apply, which may not be the best fit for you. It will also assume that you want to retire at age 65, which may not be your intent.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Designate a pension beneficiary&lt;/strong&gt; – It is part of the enrollment process explained in the enrollment guide.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Determine if you wish to enroll in the Air Canada Group RRSP and Group TFSA.&lt;/strong&gt; In addition of the DC Plan, you can also contribute to the Group RRSP and Group TFSA. There is no obligation to enroll in the Group RRSP and TFSA and details for each policy can be found in the enrollment guide.&lt;/li&gt;
+&lt;/ol&gt;</value>
+  </data>
+  <data name="Pension_MGMT_ATS_list2_header" xml:space="preserve">
+    <value>&lt;b&gt;Where can I get additional information on my retirement program?&lt;/b&gt;</value>
+  </data>
+  <data name="Pension_MGMT_ATS_list2_website" xml:space="preserve">
+    <value>Once you have enrolled, we encourage you to navigate through Manulife’s website, available via &lt;b&gt;HR Connex &gt; Retirement &gt; DC / RRSP / TFSA Accounts (Manulife)&lt;/b&gt;. Many features are available to you on this website.</value>
+  </data>
+  <data name="Pension_MGMT_ATS_list2_summary" xml:space="preserve">
+    <value>You may also get a summary on the design of your retirement program by clicking here.</value>
+  </data>
+  <data name="Pension_MGMT_ATS_message" xml:space="preserve">
+    <value>Please mark your calendar to ensure you have received the package by email from Manulife. If you haven’t received the email from Manulife within one (1) month of your hire date, please contact them at {0}. We invite you to come back to this checklist once you receive your enrollment guide by email from Manulife to ensure you have completed all the above steps.</value>
+  </data>
+  <data name="Pension_MGMT_ATS_list2_questions" xml:space="preserve">
+    <value>&lt;b&gt;Any questions?&lt;/b&gt;
+        &lt;p&gt;You may contact Manulife for any questions you may have, and they can be reached by phone at {0}.&lt;/p&gt;
+        &lt;p&gt;At any time, you may also benefit from &lt;strong&gt;free&lt;/strong&gt; consultations with a certified financial advisor at Manulife. This service is called PlanRight and is offered to all Air Canada employees. Details are provided in the enrollment guide.&lt;/p&gt;</value>
+  </data>
+  <data name="Pension_MGMT_ATS_list2_summary_link_title" xml:space="preserve">
+    <value>Summary</value>
+  </data>
+  <data name="Pension_MGMT_ATS_list2_summary_link_href" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Pension_SrManagement_MGMT_ATS_list1" xml:space="preserve">
+    <value>&lt;ol class="stylish"&gt;
+    &lt;li&gt;&lt;strong&gt;Enroll online&lt;/strong&gt; – Follow the steps shown in the enrollment guide. While completing your enrollment online, you will go through Steps 2, 3 and 4 below.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Choose your contribution level to the DC Plan&lt;/strong&gt; – If you don’t make an election, your default contribution rate will be the minimum rate (3%). You may contribute 3%, 4%, 5%, 6%, 7% or 8% and the Company match will be 100% of your contributions.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Select your investment options&lt;/strong&gt; – If you don’t make a selection, the default option will apply, which may not be the best fit for you. For the DC Plan, it will assume that you want to retire at age 65, and for the SRP, it will be invested in the Canadian Money Market, which may not be your intent.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Designate a beneficiary&lt;/strong&gt; – It is part of the enrollment process explained in the enrollment guide.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Determine if you wish to enroll in the Air Canada Group RRSP and Group TFSA&lt;/strong&gt; – In addition of the DC Plan, you can also contribute to the Group RRSP and Group TFSA. There is no obligation to enroll in the Group RRSP and TFSA and details of each policy can be found in the enrollment guide.&lt;/li&gt;
+&lt;/ol&gt;</value>
+  </data>
+  <data name="Pension_SrManagement_MGMT_ATS_list2_header" xml:space="preserve">
+    <value>&lt;b&gt;Where can I get additional information on my retirement program? &lt;/b&gt;</value>
+  </data>
+  <data name="Pension_SrManagement_MGMT_ATS_list2_questions" xml:space="preserve">
+    <value>&lt;b&gt;Any questions?&lt;/b&gt;
+&lt;p&gt;You may contact Manulife for any questions you may have at {0}.&lt;/p&gt;
+&lt;p&gt;At any time, you may also benefit from &lt;strong&gt;free&lt;/strong&gt; consultations with a certified financial advisor at Manulife. This service is called PlanRight and is offered to all Air Canada employees. Details are provided in the enrollment guide.&lt;/p&gt;</value>
+  </data>
+  <data name="Pension_SrManagement_MGMT_ATS_list2_summary" xml:space="preserve">
+    <value>You may also get a summary on the design of your reirement program by clicking here. </value>
+  </data>
+  <data name="Pension_SrManagement_MGMT_ATS_list2_summary_link_href" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Pension_SrManagement_MGMT_ATS_list2_summary_link_title" xml:space="preserve">
+    <value>Summary</value>
+  </data>
+  <data name="Pension_SrManagement_MGMT_ATS_list2_website" xml:space="preserve">
+    <value>Once you have enrolled, we encourage you to navigate through Manulife’s website, available via &lt;b&gt;HR Connex &gt; Retirement &gt; DC / RRSP / TFSA Accounts (Manulife)&lt;/b&gt;. Many features are available to you on this website.</value>
+  </data>
+  <data name="Pension_SrManagement_MGMT_ATS_message" xml:space="preserve">
+    <value>Please mark your calendar to ensure you have received the package by email from Manulife. If you haven’t received the email from Manulife within one (1) month of your hire date, please contact them at {0}. We invite you to come back to this checklist once you receive your enrollment guide by email from Manulife to ensure you have completed all the above steps.</value>
+  </data>
+  <data name="Pension_SrManagement_MGMT_ATS_p1" xml:space="preserve">
+    <value>&lt;p&gt;As of your first day in your Senior Management position, you will be enrolled in the Defined Contribution (DC) component of the &lt;em&gt;Air Canada Pension Plan – Management &amp; ATS Employees&lt;/em&gt; (“DC Plan”). You may also be eligible to join the Supplemental Retirement Plan (“SRP”) depending on your salary and the contribution level you choose. You can also join the Group RRSP and Group TFSA. While participation in the DC Plan and the SRP is mandatory, participation in the Group RRSP and Group TFSA is voluntary. Air Canada’s retirement program is administered by Manulife.&lt;/p&gt;
+&lt;p&gt;You must take an active role in your retirement planning by selecting your contribution levels and by directing how you want your money to be invested. Your contributions to the DC Plan will be matched by the Company: the more you contribute, the more the Company will contribute. When you leave Air Canada (or at anytime for the SRP, Group RRSP and Group TFSA) you will be entitled to the full account balance you will have accumulated under each policy.&lt;/p&gt;
+&lt;b&gt;Important actions required from you&lt;/b&gt;
+&lt;p&gt;Approximately three (3) to four (4) weeks following your date of hire, Manulife will send you an enrollment guide for the retirement program to your Air Canada email address. &lt;strong&gt;Once you receive the email with your enrollment guide, please:&lt;/strong&gt;&lt;/p&gt;</value>
+  </data>
+  <data name="Pension_title" xml:space="preserve">
+    <value>Retirement Program</value>
+  </data>
+  <data name="Pension_SrManagement_title" xml:space="preserve">
+    <value>Retirement Program</value>
+  </data>
+  <data name="Pension_Exec_title" xml:space="preserve">
+    <value>Retirement Program</value>
+  </data>
+  <data name="Pension_Execs_MGMT_ATS_list1" xml:space="preserve">
+    <value>&lt;ol class="stylish"&gt;
+    &lt;li&gt;&lt;strong&gt;Enroll online&lt;/strong&gt; – Follow the steps shown in the enrollment guide. While completing your enrollment online, you will go through Steps 2 and 3 below.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Select your investment options&lt;/strong&gt; – If you don’t make a selection, the default option will apply, which may not be the best fit for you. For the DC Plan, it will assume that you want to retire at age 65, and for the SRP, it will be invested in the Canadian Money Market, which may not be your intent.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Designate a beneficiary&lt;/strong&gt; – It is part of the enrollment process explained in the enrollment guide.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Determine if you wish to enroll in the Air Canada Group RRSP and Group TFSA&lt;/strong&gt; – You can contribute to the Group RRSP and Group TFSA. There is no obligation to enroll in the Group RRSP and TFSA and details of each policy can be found in the enrollment guide.&lt;/li&gt;
+&lt;/ol&gt;</value>
+  </data>
+  <data name="Pension_Execs_MGMT_ATS_list2_header" xml:space="preserve">
+    <value>&lt;b&gt;Where can I get additional information on my retirement program?&lt;/b&gt;</value>
+  </data>
+  <data name="Pension_Execs_MGMT_ATS_list2_questions" xml:space="preserve">
+    <value>&lt;b&gt;Any questions?&lt;/b&gt;
+&lt;p&gt;You may contact Manulife for any questions you may have at {0}.&lt;/p&gt;
+&lt;p&gt;At any time, you may also benefit from &lt;strong&gt;free&lt;/strong&gt; consultations with a certified financial advisor at Manulife. This service is called PlanRight and is offered to all Air Canada employees. Details are provided in the enrollment guide.&lt;/p&gt;</value>
+  </data>
+  <data name="Pension_Execs_MGMT_ATS_list2_summary" xml:space="preserve">
+    <value>You may also get a summary on the design of your retirement program by clicking here.</value>
+  </data>
+  <data name="Pension_Execs_MGMT_ATS_list2_summary_link_title" xml:space="preserve">
+    <value>Summary</value>
+  </data>
+  <data name="Pension_Execs_MGMT_ATS_list2_website" xml:space="preserve">
+    <value>Once you have enrolled, we encourage you to navigate through Manulife’s website, available via &lt;strong&gt;HR Connex &gt; Retirement &gt; DC / RRSP / TFSA Accounts (Manulife)&lt;/strong&gt;. Many features are available to you on this website.</value>
+  </data>
+  <data name="Pension_Execs_MGMT_ATS_p1" xml:space="preserve">
+    <value>&lt;p&gt;As of your first day in your Executive position, you will be enrolled in the Defined Contribution (DC) component of the &lt;em&gt;Air Canada Executive Pension Plan&lt;/em&gt; (“DC Plan”) and the Supplemental Retirement Plan (“SRP”). You can also join the Group RRSP and Group TFSA. While participation in the DC Plan and the SRP is mandatory, participation in the Group RRSP and Group TFSA is voluntary. Air Canada’s retirement program is administered by Manulife.&lt;/p&gt;
+&lt;p&gt;You must take an active role in your retirement planning by directing how you want your money to be invested. When you leave Air Canada (or at anytime for the SRP, Group RRSP and Group TFSA) you will be entitled to the full account balance you will have accumulated under each policy.&lt;/p&gt;
+&lt;b&gt;Important actions required from you&lt;/b&gt;
+&lt;p&gt;You will receive an enrollment guide for the retirement program from the Air Canada Executive Services. &lt;strong&gt;Once you receive your enrollment guide, please:&lt;/strong&gt;&lt;/p&gt;</value>
+  </data>
+  <data name="Pension_Execs_title" xml:space="preserve">
+    <value>Retirement Program</value>
+  </data>
+  <data name="PensionExecutiveSummaryPage" xml:space="preserve">
+    <value>Documents/PensionPlan/Pension_Executive.pdf</value>
+  </data>
+  <data name="PensionSnrManagementSummaryPage" xml:space="preserve">
+    <value>Documents/PensionPlan/Pension_Sr-Mgmnt.pdf</value>
+  </data>
+  <data name="PensionSummaryPage" xml:space="preserve">
+    <value>Documents/PensionPlan/Pension_Mgmnt_ATS.pdf</value>
+  </data>
+  <data name="Pension_MGMT_ATS_TCC_list1" xml:space="preserve">
+    <value>&lt;ol class="stylish"&gt;
+    &lt;li&gt;&lt;strong&gt;Enroll online&lt;/strong&gt; – Follow the steps shown in the enrollment guide. While completing your enrollment online, you will go through Steps 2, 3 and 4 below.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Choose your contribution level to the DC Plan&lt;/strong&gt; – If you don’t make an election, your default contribution rate will be the minimum rate (3%). You may contribute 3%, 4%, 5% or 6% and the Company match will be 100% of your contributions.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Select your investment options&lt;/strong&gt; – If you don’t make a selection, the default option will apply, which may not be the best fit for you. It will also assume that you want to retire at age 65, which may not be your intent.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Designate a pension beneficiary&lt;/strong&gt; – It is part of the enrollment process explained in the enrollment guide.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Determine if you wish to enroll in the Air Canada Group RRSP and Group TFSA.&lt;/strong&gt; In addition of the DC Plan, you can also contribute to the Group RRSP and Group TFSA. There is no obligation to enroll in the Group RRSP and TFSA and details for each policy can be found in the enrollment guide.&lt;/li&gt;
+&lt;/ol&gt;</value>
+  </data>
+  <data name="Pension_MGMT_ATS_TCC_list2_header" xml:space="preserve">
+    <value>&lt;b&gt;Where can I get additional information on my retirement program?&lt;/b&gt;</value>
+  </data>
+  <data name="Pension_MGMT_ATS_TCC_list2_questions" xml:space="preserve">
+    <value>&lt;b&gt;Any questions?&lt;/b&gt;
+        &lt;p&gt;You may contact Manulife for any questions you may have, and they can be reached by phone at {0}.&lt;/p&gt;
+        &lt;p&gt;At any time, you may also benefit from &lt;strong&gt;free&lt;/strong&gt; consultations with a certified financial advisor at Manulife. This service is called PlanRight and is offered to all Air Canada employees. Details are provided in the enrollment guide.&lt;/p&gt;</value>
+  </data>
+  <data name="Pension_MGMT_ATS_TCC_list2_summary" xml:space="preserve">
+    <value>You may also get a summary on the design of your retirement program by clicking here.</value>
+  </data>
+  <data name="Pension_MGMT_ATS_TCC_list2_summary_link_href" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Pension_MGMT_ATS_TCC_list2_summary_link_title" xml:space="preserve">
+    <value>Summary</value>
+  </data>
+  <data name="Pension_MGMT_ATS_TCC_list2_website" xml:space="preserve">
+    <value>Once you have enrolled, we encourage you to navigate through Manulife’s website, available via &lt;b&gt;HR Connex &gt; Retirement &gt; DC / RRSP / TFSA Accounts (Manulife)&lt;/b&gt;. Many features are available to you on this website.</value>
+  </data>
+  <data name="Pension_MGMT_ATS_TCC_message" xml:space="preserve">
+    <value>Please mark your calendar to ensure you have received the package by email from Manulife. If you haven’t received the email from Manulife within one (1) month of your hire date, please contact them at {0}. We invite you to come back to this checklist once you receive your enrollment guide by email from Manulife to ensure you have completed all the above steps.</value>
+  </data>
+  <data name="Pension_MGMT_ATS_TCC_p1" xml:space="preserve">
+    <value>&lt;p&gt;As of your first day in your Management or ATS position, you will be enrolled in the Defined Contribution (DC) component of the &lt;em&gt;Pension Plan for Employees of Trans-Canada Capital Inc. and Other Participating Companies&lt;/em&gt; (DC Plan). You can also join the Group RRSP and Group TFSA. While participation in the DC Plan is mandatory, participation in the Group RRSP and Group TFSA is voluntary. Air Canada's retirement program is administered by Manulife.&lt;/p&gt;
+&lt;p&gt;You must take an active role in your retirement planning by selecting your contribution levels and by directing how you want your money to be invested. Your contributions to the DC Plan will be matched by the Company: the more you contribute, the more the Company will contribute. When you leave Air Canada (or anytime for the Group RRSP and Group TFSA) you will be entitled to the full account balance you will have accumulated under each policy.&lt;/p&gt;
+
+&lt;b&gt;Important actions required from you&lt;/b&gt;
+&lt;p&gt;Approximately three (3) or four (4) weeks following your date of hire, Manulife will send you an enrollment guide for the retirement program to your Air Canada email address. &lt;strong&gt;Once you receive the email with your enrollment guide, please:&lt;/strong&gt;&lt;/p&gt;</value>
+  </data>
+  <data name="Pension_SrManagement_TCC_list1" xml:space="preserve">
+    <value>&lt;ol class="stylish"&gt;
+    &lt;li&gt;&lt;strong&gt;Enroll online&lt;/strong&gt; – Follow the steps shown in the enrollment guide. While completing your enrollment online, you will go through Steps 2, 3 and 4 below.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Choose your contribution level to the DC Plan&lt;/strong&gt; – If you don’t make an election, your default contribution rate will be the minimum rate (3%). You may contribute 3%, 4%, 5%, 6%, 7% or 8% and the Company match will be 100% of your contributions.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Select your investment options&lt;/strong&gt; – If you don’t make a selection, the default option will apply, which may not be the best fit for you. For the DC Plan, it will assume that you want to retire at age 65, and for the SRP, it will be invested in the Canadian Money Market, which may not be your intent.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Designate a beneficiary&lt;/strong&gt; – It is part of the enrollment process explained in the enrollment guide.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Determine if you wish to enroll in the Air Canada Group RRSP and Group TFSA&lt;/strong&gt; – In addition of the DC Plan, you can also contribute to the Group RRSP and Group TFSA. There is no obligation to enroll in the Group RRSP and TFSA and details of each policy can be found in the enrollment guide.&lt;/li&gt;
+&lt;/ol&gt;</value>
+  </data>
+  <data name="Pension_SrManagement_TCC_list2_header" xml:space="preserve">
+    <value>&lt;b&gt;Where can I get additional information on my retirement program? &lt;/b&gt;</value>
+  </data>
+  <data name="Pension_SrManagement_TCC_list2_questions" xml:space="preserve">
+    <value>&lt;b&gt;Any questions?&lt;/b&gt;
+&lt;p&gt;You may contact Manulife for any questions you may have at {0}.&lt;/p&gt;
+&lt;p&gt;At any time, you may also benefit from &lt;strong&gt;free&lt;/strong&gt; consultations with a certified financial advisor at Manulife. This service is called PlanRight and is offered to all Air Canada employees. Details are provided in the enrollment guide.&lt;/p&gt;</value>
+  </data>
+  <data name="Pension_SrManagement_TCC_list2_summary" xml:space="preserve">
+    <value>You may also get a summary on the design of your reirement program by clicking here. </value>
+  </data>
+  <data name="Pension_SrManagement_TCC_list2_summary_link_href" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Pension_SrManagement_TCC_list2_summary_link_title" xml:space="preserve">
+    <value>Summary</value>
+  </data>
+  <data name="Pension_SrManagement_TCC_list2_website" xml:space="preserve">
+    <value>Once you have enrolled, we encourage you to navigate through Manulife’s website, available via &lt;b&gt;HR Connex &gt; Retirement &gt; DC / RRSP / TFSA Accounts (Manulife)&lt;/b&gt;. Many features are available to you on this website.</value>
+  </data>
+  <data name="Pension_SrManagement_TCC_message" xml:space="preserve">
+    <value>Please mark your calendar to ensure you have received the package by email from Manulife. If you haven’t received the email from Manulife within one (1) month of your hire date, please contact them at {0}. We invite you to come back to this checklist once you receive your enrollment guide by email from Manulife to ensure you have completed all the above steps.</value>
+  </data>
+  <data name="Pension_SrManagement_TCC_p1" xml:space="preserve">
+    <value>&lt;p&gt;As of your first day in your Senior Management position, you will be enrolled in the Defined Contribution (DC) component of the &lt;em&gt;Pension Plan for Employees of Trans-Canada Capital Inc. and Other Participating Companies&lt;/em&gt; (“DC Plan”). You may also be eligible to join the Supplemental Retirement Plan (“SRP”) depending on your salary and the contribution level you choose. You can also join the Group RRSP and Group TFSA. While participation in the DC Plan and the SRP is mandatory, participation in the Group RRSP and Group TFSA is voluntary. Air Canada’s retirement program is administered by Manulife.&lt;/p&gt;
+&lt;p&gt;You must take an active role in your retirement planning by selecting your contribution levels and by directing how you want your money to be invested. Your contributions to the DC Plan will be matched by the Company: the more you contribute, the more the Company will contribute. When you leave Air Canada (or at anytime for the SRP, Group RRSP and Group TFSA) you will be entitled to the full account balance you will have accumulated under each policy.&lt;/p&gt;
+&lt;b&gt;Important actions required from you&lt;/b&gt;
+&lt;p&gt;Approximately three (3) to four (4) weeks following your date of hire, Manulife will send you an enrollment guide for the retirement program to your Air Canada email address. &lt;strong&gt;Once you receive the email with your enrollment guide, please:&lt;/strong&gt;&lt;/p&gt;</value>
+  </data>
+  <data name="Pension_SrManagement_TCC_title" xml:space="preserve">
+    <value>Retirement Program</value>
+  </data>
+  <data name="Pension_SrManagement_MGMT_ATS_MD_list1" xml:space="preserve">
+    <value>&lt;ol class="stylish"&gt;
+    &lt;li&gt;&lt;strong&gt;Enroll online&lt;/strong&gt; – Follow the steps shown in the enrollment guide. While completing your enrollment online, you will go through Steps 2, 3 and 4 below.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Choose your contribution level to the DC Plan&lt;/strong&gt; – If you don’t make an election, your default contribution rate will be the minimum rate (3%). You may contribute 3%, 4%, 5%, 6%, 7% or 8% and the Company match will be 100% of your contributions. However, for Vice Presidents and Managing Directors who elect to contribute 8%, the Company match will be 125%.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Select your investment options&lt;/strong&gt; – If you don’t make a selection, the default option will apply, which may not be the best fit for you. For the DC Plan, it will assume that you want to retire at age 65, and for the SRP, it will be invested in the Canadian Money Market, which may not be your intent.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Designate a beneficiary&lt;/strong&gt; – It is part of the enrollment process explained in the enrollment guide.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Determine if you wish to enroll in the Air Canada Group RRSP and Group TFSA&lt;/strong&gt; – In addition of the DC Plan, you can also contribute to the Group RRSP and Group TFSA. There is no obligation to enroll in the Group RRSP and TFSA and details of each policy can be found in the enrollment guide.&lt;/li&gt;
+&lt;/ol&gt;</value>
+  </data>
+  <data name="Pension_SrManagement_TCC_MD_list1" xml:space="preserve">
+    <value>&lt;ol class="stylish"&gt;
+    &lt;li&gt;&lt;strong&gt;Enroll online&lt;/strong&gt; – Follow the steps shown in the enrollment guide. While completing your enrollment online, you will go through Steps 2, 3 and 4 below.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Choose your contribution level to the DC Plan&lt;/strong&gt; – If you don’t make an election, your default contribution rate will be the minimum rate (3%). You may contribute 3%, 4%, 5%, 6%, 7% or 8% and the Company match will be 100% of your contributions. However, for Vice Presidents and Managing Directors who elect to contribute 8%, the Company match will be 125%.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Select your investment options&lt;/strong&gt; – If you don’t make a selection, the default option will apply, which may not be the best fit for you. For the DC Plan, it will assume that you want to retire at age 65, and for the SRP, it will be invested in the Canadian Money Market, which may not be your intent.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Designate a beneficiary&lt;/strong&gt; – It is part of the enrollment process explained in the enrollment guide.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Determine if you wish to enroll in the Air Canada Group RRSP and Group TFSA&lt;/strong&gt; – In addition of the DC Plan, you can also contribute to the Group RRSP and Group TFSA. There is no obligation to enroll in the Group RRSP and TFSA and details of each policy can be found in the enrollment guide.&lt;/li&gt;
+&lt;/ol&gt;</value>
+  </data>
+  <data name="Pension_CALDA_list1" xml:space="preserve">
+    <value>&lt;ol class="stylish"&gt;
+    &lt;li&gt;&lt;strong&gt;Enroll online&lt;/strong&gt; – Follow the steps reflected in the enrollment guide. While completing your enrollment online, you will go through Steps 2, 3 and 4 below;&lt;/li&gt;
+    &lt;li&gt;
+        &lt;p&gt;&lt;strong&gt;Choose your contribution level to the DC Plan&lt;/strong&gt; – If you don’t make an election, your default contribution rate will be the minimum rate (3%);&lt;/p&gt;
+        &lt;p&gt;
+            &lt;strong&gt;Contribution Rates&lt;/strong&gt;&lt;br/&gt;
+            You may contribute 3%, 4%, 5% or 6% and here is the Company match based on your years of continuous service:
+        &lt;/p&gt;
+
+        &lt;table&gt;
+            &lt;th colspan="2&gt;"&gt;Company match (as a percentage of employee contributions)&lt;/th&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Less than 2 years of continuous service&lt;/td&gt;
+                &lt;td&gt;100%&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Between 2 and 5 years of continuous service&lt;/td&gt;
+                &lt;td&gt;137.5%&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Between 5 and 35 years of continuous service&lt;/td&gt;
+                &lt;td&gt;175%&lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/table&gt;
+    &lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Select your investment options&lt;/strong&gt; – If you don’t make a selection, the default option will apply, which may not be the best fit for you. It will also assume that you want to retire at age 65, which may not be your intent;&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Designate a pension beneficiary&lt;/strong&gt; – It is part of the enrollment process explained in the enrollment guide;&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Determine if you wish to exclude your overtime earnings from your pension&lt;/strong&gt; – this decision will apply for your career at Air Canada. If you wish to exclude your overtime earnings from your pension, you just need to sign and return the &lt;a href="/Document/PensionBulletinCALDAPage" target="_blank"&gt;form&lt;/a&gt; enclosed in the email sent by Manulife. The return address can be found on the form; and&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Determine if you wish to enroll in the Air Canada Group RRSP and Group TFSA&lt;/strong&gt; - In addition of the DC Plan, you can also contribute to the Air Canada Group RRSP and Group TFSA. There is no obligation to enroll in the Group RRSP and TFSA and details for each policy can be found in the enrollment guide.&lt;/li&gt;
+&lt;/ol&gt;</value>
+  </data>
+  <data name="Pension_CALDA_list2_header" xml:space="preserve">
+    <value>&lt;b&gt;Where can I get additional information on my retirement program?&lt;/b&gt;</value>
+  </data>
+  <data name="Pension_CALDA_list2_questions" xml:space="preserve">
+    <value>&lt;b&gt;Any questions?&lt;/b&gt;
+&lt;p&gt;You may contact Manulife for any questions you may have, and they can be reached by phone at {0}.&lt;/p&gt;
+&lt;p&gt;At any time, you may also benefit from &lt;strong&gt;free&lt;/strong&gt; consultations with a certified financial advisor at Manulife. This service is called PlanRight and is offered to all Air Canada employees. Details are provided in the enrollment guide.&lt;/p&gt;</value>
+  </data>
+  <data name="Pension_CALDA_list2_summary" xml:space="preserve">
+    <value>You may also get a summary on the design of your retirement program by clicking here.</value>
+  </data>
+  <data name="Pension_CALDA_list2_summary_link_title" xml:space="preserve">
+    <value>Summary</value>
+  </data>
+  <data name="Pension_CALDA_list2_website" xml:space="preserve">
+    <value>Once you have enrolled, we encourage you to navigate through Manulife’s website, available via &lt;strong&gt;HR Connex &gt; Retirement &gt; DC / RRSP / TFSA Accounts (Manulife)&lt;/strong&gt;. Many features are available to you on this website.</value>
+  </data>
+  <data name="Pension_CALDA_message" xml:space="preserve">
+    <value>Please mark your calendar to ensure you have received the package by email from Manulife. If you haven’t received the email from Manulife within one (1) month of your hire date, please contact them at {0}. We invite you to come back to this checklist once you receive your enrollment guide by email from Manulife to ensure you have completed all the above steps.</value>
+  </data>
+  <data name="Pension_CALDA_p1" xml:space="preserve">
+    <value>&lt;p&gt;As of your first day as a flight dispatcher, you will be enrolled in the Defined Contribution (DC) component of the &lt;em&gt;Air Canada Pension Plan – Dispatchers&lt;/em&gt; (DC Plan). You can also join the Group RRSP and Group TFSA. While participation in the DC Plan is mandatory, participation in the Group RRSP and Group TFSA is voluntary. Air Canada's retirement program is administered by Manulife.&lt;/p&gt;
+&lt;p&gt;You must take an active role in your retirement planning by selecting your contribution levels and by directing how you want your money to be invested. Your contributions to the DC Plan will be matched by the Company: the more you contribute, the more the Company will contribute. When you leave Air Canada (or anytime for the Group RRSP and Group TFSA) you will be entitled to the full account balance you will have accumulated under each policy.&lt;/p&gt;
+&lt;b&gt;Important actions required from you&lt;/b&gt;
+&lt;p&gt;Approximately three (3) or four (4) weeks following your date of hire, Manulife will send you an enrollment guide for the retirement program to your Air Canada email address as well as a form allowing you to exclude your overtime earnings from your pension. &lt;strong&gt;Once you receive that email with your enrollment guide, please:&lt;/strong&gt;&lt;/p&gt;</value>
+  </data>
+  <data name="Pension_CALDA_title" xml:space="preserve">
+    <value>Retirement Program</value>
+  </data>
+  <data name="Pension_CAWCAICFO_header" xml:space="preserve">
+    <value>&lt;b&gt;Where can I get additional information on my retirement program?&lt;/b&gt;</value>
+  </data>
+  <data name="Pension_CAWCAICFO_link_title" xml:space="preserve">
+    <value>Summary</value>
+  </data>
+  <data name="Pension_CAWCAICFO_list1" xml:space="preserve">
+    <value>&lt;ol class="stylish"&gt;
+    &lt;li&gt;&lt;strong&gt;Enroll online&lt;/strong&gt; (DC component)  – Follow the steps reflected in the enrollment guide. While completing your enrollment online, you will go through Steps 2, 3 and 4 below.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Choose your contribution level&lt;/strong&gt; (DC component) – If you don’t make an election, your default contribution rate will be the minimum rate (exception: for CSS Agents who are not represented by the Aeroplan Union, the default rate is always the maximum rate).&lt;/li&gt;
+&lt;b&gt;Contribution Rates&lt;/b&gt;
+&lt;p&gt;These are the levels of contributions for both components. As mentioned above, the default rate of employee contributions to the DC component (i.e. if you don’t make a selection) is always the minimum rate (exception: for CSS Agents who are not represented by the Aeroplan Union, the default rate is always the maximum rate):&lt;/p&gt;
+        &lt;table class="table table-bordered" style="width: 100%;"&gt;
+		&lt;colgroup&gt;
+        &lt;col style="width: 40%;"&gt;
+        &lt;col style="width: 18%;"&gt;
+        &lt;col style="width: 22%;"&gt;
+        &lt;col style="width: 20%;"&gt;
+    &lt;/colgroup&gt;
+			&lt;tr&gt;
+			&lt;td&gt;&lt;/td&gt;
+			&lt;th colspan="2" align="center"&gt;Employee contributions&lt;/th&gt;
+			&lt;th&gt;Company match (as a percentage of employee contributions)&lt;/th&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+			&lt;td&gt;&lt;/td&gt;
+			&lt;td&gt;DB Component&lt;/td&gt;
+			&lt;td&gt;DC Component&lt;/td&gt;
+			&lt;td&gt;DC Component&lt;/td&gt;
+			&lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Less than 2 years of continuous service&lt;/td&gt;
+                &lt;td&gt;2%&lt;/td&gt;
+				&lt;td&gt;1.5% or 2%&lt;/td&gt;
+				&lt;td&gt;100%&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Between 2 and 5 years of continuous service&lt;/td&gt;
+                &lt;td&gt;2%&lt;/td&gt;
+				&lt;td&gt;1.5% or 2%&lt;/td&gt;
+				&lt;td&gt;137.5%&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Between 5 and 15 years of continuous service&lt;/td&gt;
+                &lt;td&gt;2.5%&lt;/td&gt;
+				&lt;td&gt;1.5%, 2% or 2.5%&lt;/td&gt;
+				&lt;td&gt;175%&lt;/td&gt;
+				
+            &lt;/tr&gt;
+			&lt;tr&gt;
+                &lt;td&gt;Between 15 and 35 years of continuous service&lt;/td&gt;
+                &lt;td&gt;3%&lt;/td&gt;
+				&lt;td&gt;1.5%, 2%, 2.5% or 3%&lt;/td&gt;
+				&lt;td&gt;175%&lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/table&gt;
+&lt;br/&gt;
+    &lt;li&gt;&lt;strong&gt;Select your investment options &lt;/strong&gt; (DC component) – If you don’t make a selection, the default option will apply, which may not be the best fit for you. It will also assume that you want to retire at age 65, which may not be your intent.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Designate a pension beneficiary &lt;/strong&gt; (DB and DC components)        
+         &lt;p&gt;&lt;span  class="h4"&gt;&amp;#x2022;&lt;/span&gt; For the DC component, it is part of the enrollment process explained in the enrolment guide. &lt;/p&gt; 
+         &lt;p&gt;&lt;span  class="h4"&gt;&amp;#x2022;&lt;/span&gt; For the DB component, you may do so a few days following your hire date by accessing  &lt;em&gt; HR Connex &gt; Retirement &gt; DB Pension Plan (Alight) &gt; Select a Beneficiary. &lt;/em&gt;&lt;/p&gt;
+&lt;/li&gt;
+	
+
+    &lt;li&gt;&lt;strong&gt;Determine if you wish to exclude your overtime earnings from your pension&lt;/strong&gt; (DB and DC components) – This decision will apply for your career at Air Canada. If you wish to exclude your overtime earnings from your pension, you just need to sign and return the &lt;a href="/Document/PensionBulletinCAWCAICFOPage" target="_blank"&gt;form&lt;/a&gt; enclosed in the email sent by Manulife. The return address can be found on the form.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Determine if you wish to enroll in the Air Canada Group RRSP and Group TFSA&lt;/strong&gt;– In addition of the Hybrid Plan, you can also contribute to the Air Canada Group RRSP and Group TFSA. There is no obligation to enroll in the Group RRSP and TFSA and details for each policy can be found in the enrollment guide.&lt;/li&gt;
+&lt;/ol&gt;</value>
+  </data>
+  <data name="Pension_CAWCAICFO_list2_questions" xml:space="preserve">
+    <value>&lt;b&gt;Any questions?&lt;/b&gt;
+&lt;p&gt;You may contact Alight at 1-855-354-6944 for any questions you may have regarding the DB component and Manulife at {0} for the DC component, Group RRSP and Group TFSA.&lt;/p&gt;
+&lt;p&gt;At any time, you may also benefit from &lt;strong&gt;free&lt;/strong&gt; consultations with a certified financial advisor at Manulife. This service is called PlanRight and is offered to all Air Canada employees. Details are provided in the enrollment guide.&lt;/p&gt;</value>
+  </data>
+  <data name="Pension_CAWCAICFO_message" xml:space="preserve">
+    <value>Please mark your calendar to ensure you have received the package by email from Manulife. If you haven’t received the email from Manulife within one (1) month of your hire date, please contact them at {0}. We invite you to come back to this checklist once you receive your enrollment guide by email from Manulife to ensure you have completed all the above steps.</value>
+  </data>
+  <data name="Pension_CAWCAICFO_p1" xml:space="preserve">
+    <value>&lt;p&gt;As of your first day as an Unifor represented employee, you will be enrolled in the Hybrid Plan of the &lt;em&gt;Air Canada Pension Plan – Crew Schedulers and CSS Agents&lt;/em&gt;, which consists of a Defined Benefit (DB) component and a Defined Contribution (DC) component. You can also join the Group RRSP and Group TFSA. While participation in the Hybrid Plan is mandatory, participation in the Group RRSP and Group TFSA is voluntary. Each component of the Hybrid Plan is managed separately, and you will have the opportunity to direct some of your investments. The DB component is administered by Alight, while the DC component, Group RRSP and Group TFSA are administered by Manulife.&lt;/p&gt;
+&lt;p&gt;The DB component provides a lifetime monthly pension at retirement, which is calculated based on a pre-determined formula that uses the average of your best 36 consecutive months of pensionable earnings and your years of allowable service. &lt;/p&gt;
+&lt;p&gt;Under the DC component, Group RRSP and Group TFSA, you will take a more active role in your retirement planning by selecting your contribution levels and by directing how you want your money to be invested. Your contributions to the DC component will be matched by the Company: the more you contribute, the more the Company will contribute. When you leave Air Canada (or anytime for the Group RRSP and Group TFSA), you will be entitled to the full account balance you will have accumulated under each policy, plus the pension benefits from the DB component.&lt;/p&gt;
+&lt;b&gt;Important actions required from you&lt;/b&gt;
+&lt;p&gt;Approximately three (3) or four (4) weeks following your date of hire, Manulife will email an enrollment guide to your Air Canada email address for the DC component, the Group RRSP and TFSA as well as a form allowing you to exclude your overtime earnings from your pension.&lt;strong&gt;Once you receive that email with your enrollment guide, please:&lt;/strong&gt;&lt;/p&gt;</value>
+  </data>
+  <data name="Pension_CAWCAICFO_summary" xml:space="preserve">
+    <value>You may also get a summary on the design of your retirement program by clicking here.</value>
+  </data>
+  <data name="Pension_CAWCAICFO_title" xml:space="preserve">
+    <value>Retirement Program</value>
+  </data>
+  <data name="Pension_CAWCAICFO_website" xml:space="preserve">
+    <value>Once you have enrolled, we encourage you to navigate through each pension provider’s website, available via &lt;em&gt;HR Connex &gt; Retirement &gt; DB Pension Plan (Alight)&lt;/em&gt; for the DB component and &lt;em&gt;HR Connex &gt; Retirement &gt; DC / RRSP / TFSA Accounts (Manulife)&lt;/em&gt; for the DC component, Group RRSP and TFSA. Many features are available to you on both websites, including an employee booklet, which explains, for example, some pension definitions and how a DB monthly pension is calculated. This booklet is available via &lt;em&gt;HR Connex &gt; Retirement &gt; DB Pension Plan (Alight) &gt; Plan Information &gt; Air Canada Pension Plan – Crew Schedulers and CSS Agents - Hybrid Component - Employee booklet.&lt;/em&gt;</value>
+  </data>
+  <data name="Pension_CUP_header" xml:space="preserve">
+    <value>&lt;b&gt;Where can I get additional information on my pension plan?&lt;/b&gt;</value>
+  </data>
+  <data name="Pension_CUP_link_title" xml:space="preserve">
+    <value>here</value>
+  </data>
+  <data name="Pension_CUP_list1" xml:space="preserve">
+    <value>&lt;ol class="stylish"&gt;
+    &lt;li&gt;&lt;strong&gt;Enroll online&lt;/strong&gt; (DC component)  – Follow the steps reflected in the enrollment guide. While completing your enrollment online, you will go through Steps 2, 3 and 4 below.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Choose your contribution level&lt;/strong&gt; (DC component) – If you don’t make an election, your default contribution rate will be the minimum rate.&lt;/li&gt;
+&lt;b&gt;Contribution Rates&lt;/b&gt;
+&lt;p&gt;These are the levels of contributions for both components. As mentioned above, the default rate of employee contributions to the DC component (i.e. if you don’t make a selection) is always the minimum rate:&lt;/p&gt;
+        &lt;table class="table table-bordered"  style="width: 100%;"&gt;
+		&lt;colgroup&gt;
+        &lt;col style="width: 40%;"&gt;
+        &lt;col style="width: 18%;"&gt;
+        &lt;col style="width: 22%;"&gt;
+        &lt;col style="width: 20%;"&gt;
+    &lt;/colgroup&gt;
+			&lt;tr&gt;
+			&lt;td&gt;&lt;/td&gt;
+			&lt;th colspan="2" align="center"&gt;Employee contributions&lt;/th&gt;
+			&lt;th&gt;Company match (as a percentage of employee contributions)&lt;/th&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+			&lt;td&gt;&lt;/td&gt;
+			&lt;td&gt;DB Component&lt;/td&gt;
+			&lt;td&gt;DC Component&lt;/td&gt;
+			&lt;td&gt;DC Component&lt;/td&gt;
+			&lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Less than 2 years of continuous service&lt;/td&gt;
+                &lt;td&gt;2%&lt;/td&gt;
+				&lt;td&gt;1.5% or 2%&lt;/td&gt;
+				&lt;td&gt;100%&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Between 2 and 5 years of continuous service&lt;/td&gt;
+                &lt;td&gt;2%&lt;/td&gt;
+				&lt;td&gt;1.5% or 2%&lt;/td&gt;
+				&lt;td&gt;137.5%&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Between 5 and 15 years of continuous service&lt;/td&gt;
+                &lt;td&gt;2.5%&lt;/td&gt;
+				&lt;td&gt;1.5%, 2% or 2.5%&lt;/td&gt;
+				&lt;td&gt;175%&lt;/td&gt;
+				
+            &lt;/tr&gt;
+			&lt;tr&gt;
+                &lt;td&gt;Between 15 and 35 years of continuous service&lt;/td&gt;
+                &lt;td&gt;3%&lt;/td&gt;
+				&lt;td&gt;1.5%, 2%, 2.5% or 3%&lt;/td&gt;
+				&lt;td&gt;175%&lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/table&gt;
+&lt;br/&gt;
+    &lt;li&gt;&lt;strong&gt;Select your investment options &lt;/strong&gt; (DC component) – If you don’t make a selection, the default option will apply, which may not be the best fit for you. It will also assume that you want to retire at age 65, which may not be your intent.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Designate a pension beneficiary &lt;/strong&gt; (DB and DC components)        
+         &lt;p&gt;&lt;span  class="h4"&gt;&amp;#x2022;&lt;/span&gt; For the DC component, it is part of the enrollment process explained in the enrollment guide.&lt;/p&gt; 
+         &lt;p&gt;&lt;span  class="h4"&gt;&amp;#x2022;&lt;/span&gt; For the DB component, you may do so a few days following your hire date by accessing  &lt;em&gt; HR Connex &gt; Retirement &gt; DB Pension Plan (Alight) &gt; Select a Beneficiary. &lt;/em&gt;&lt;/p&gt;
+&lt;/li&gt;
+	
+    &lt;li&gt;&lt;strong&gt;Determine if you wish to enroll in the Air Canada Group RRSP and Group TFSA&lt;/strong&gt;– In addition of the Hybrid Plan, you can also contribute to the Air Canada Group RRSP and Group TFSA. There is no obligation to enroll in the Group RRSP and TFSA and details for each can be found in the enrollment guide.&lt;/li&gt;
+&lt;/ol&gt;</value>
+  </data>
+  <data name="Pension_CUP_list2_questions" xml:space="preserve">
+    <value>&lt;b&gt;Any questions?&lt;/b&gt;
+&lt;p&gt;You may contact Alight at 1-855-354-6944 for any questions you may have regarding the DB component and Manulife at {0} for the DC component, Group RRSP and Group TFSA.&lt;/p&gt;
+&lt;p&gt;At any time, you may also benefit from &lt;strong&gt;free&lt;/strong&gt; consultations with a certified financial advisor at Manulife. This service is called PlanRight and is offered to all Air Canada employees. Details are provided in the enrollment guide.&lt;/p&gt;</value>
+  </data>
+  <data name="Pension_CUP_message" xml:space="preserve">
+    <value>Please mark your calendar to ensure you have received the package by email from Manulife. If you haven’t received the email from Manulife within one (1) month of your hire date, please contact them at {0}. We invite you to come back to this checklist once you receive your enrollment guide by email from Manulife to ensure you have completed all the above steps.</value>
+  </data>
+  <data name="Pension_CUP_p1" xml:space="preserve">
+    <value>&lt;p&gt;As of your first day as a flight attendant, you will be enrolled in the Hybrid Plan of the &lt;em&gt;Air Canada CUPE Represented Employees Pension Plan&lt;/em&gt;, which consists of a Defined Benefit (DB) component and a Defined Contribution (DC) component. You can also join the Group RRSP and Group TFSA. While participation in the Hybrid Plan is mandatory, participation in the Group RRSP and Group TFSA is voluntary. Each component of the Hybrid Plan is managed separately, and you will have the opportunity to direct some of your investments. The DB component is administered by Alight, while the DC component, Group RRSP and Group TFSA are administered by Manulife.&lt;/p&gt;
+&lt;p&gt;The DB component provides a lifetime monthly pension at retirement, which is calculated based on a pre-determined formula that uses the average of your best 36 consecutive months of pensionable earnings and your years of allowable service.&lt;/p&gt;
+&lt;p&gt;Under the DC component, Group RRSP and Group TFSA, you will take a more active role in your retirement planning by selecting your contribution levels and by directing how you want your money to be invested. Your contributions to the DC component will be matched by the Company: the more you contribute, the more the Company will contribute. When you leave Air Canada (or anytime for the Group RRSP and Group TFSA), you will be entitled to the full account balance you will have accumulated under each policy, plus the pension benefits from the DB component.&lt;/p&gt;
+&lt;b&gt;Important actions required from you&lt;/b&gt;
+&lt;p&gt;Approximately three (3) or four (4) weeks following your date of hire, Manulife will email an enrollment guide to your Air Canada email address for the DC component, the Group RRSP and TFSA.&lt;/p&gt;  &lt;p&gt;&lt;strong&gt;Once you receive that email with your enrollment guide, please:&lt;/strong&gt;&lt;/p&gt;</value>
+  </data>
+  <data name="Pension_CUP_summary" xml:space="preserve">
+    <value>You may also get a summary on the design of your pension plan by clicking</value>
+  </data>
+  <data name="Pension_CUP_title" xml:space="preserve">
+    <value>Retirement Program</value>
+  </data>
+  <data name="Pension_CUP_website" xml:space="preserve">
+    <value>Once you have enrolled, we encourage you to navigate through each pension providers’ website, available via &lt;em&gt;HR Connex &gt; Retirement &gt; DB Pension Plan (Alight)&lt;/em&gt; for the DB component and &lt;em&gt;HR Connex &gt; Retirement &gt; DC / RRSP / TFSA Accounts (Manulife)&lt;/em&gt; for the DC component, Group RRSP and TFSA. Many features are available to you on both websites, including an employee booklet, which explains, for example, some pension definitions and how a DB monthly pension is calculated. This booklet is available via &lt;em&gt;HR Connex &gt; Retirement &gt; DB Pension Plan (Alight) &gt; Plan Information &gt; Air Canada Pension Plan - Hybrid Component - Employee booklet.&lt;/em&gt;</value>
+  </data>
+  <data name="Manulife_phone_number" xml:space="preserve">
+    <value>1-888-727-7766</value>
+  </data>
+  <data name="Manulife_phone_number-lp" xml:space="preserve">
+    <value>1-866-222-6268</value>
+  </data>
+  <data name="Pension_CAE_header" xml:space="preserve">
+    <value>&lt;b&gt;Where can I get additional information on my retirement program?&lt;/b&gt;</value>
+  </data>
+  <data name="Pension_CAE_link_title" xml:space="preserve">
+    <value>here</value>
+  </data>
+  <data name="Pension_CAE_list1" xml:space="preserve">
+    <value>&lt;ol class="stylish"&gt;
+    &lt;li&gt;&lt;strong&gt;Enroll online&lt;/strong&gt; (DC component)  – Follow the steps reflected in the enrollment guide. While completing your enrollment online, you will go through Steps 2, 3 and 4 below.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Choose your contribution level&lt;/strong&gt; (DC component) – If you don’t make an election, your default contribution rate will be the minimum rate (exception: for CSS Agents who are not represented by the Aeroplan Union, the default rate is always the maximum rate).&lt;/li&gt;
+&lt;b&gt;Contribution Rates&lt;/b&gt;
+&lt;p&gt;These are the levels of contributions for both components. As mentioned above, the default rate of employee contributions to the DC component (i.e. if you don’t make a selection) is always the minimum rate (exception: for CSS Agents who are not represented by the Aeroplan Union, the default rate is always the maximum rate):&lt;/p&gt;
+        &lt;table class="table table-bordered"  style="width: 100%;"&gt;
+		&lt;colgroup&gt;
+        &lt;col style="width: 40%;"&gt;
+        &lt;col style="width: 18%;"&gt;
+        &lt;col style="width: 22%;"&gt;
+        &lt;col style="width: 20%;"&gt;
+    &lt;/colgroup&gt;
+			&lt;tr&gt;
+			&lt;td&gt;&lt;/td&gt;
+			&lt;th colspan="2" align="center"&gt;Employee contributions&lt;/th&gt;
+			&lt;th&gt;Company match (as a percentage of employee contributions)&lt;/th&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+			&lt;td&gt;&lt;/td&gt;
+			&lt;td&gt;DB Component&lt;/td&gt;
+			&lt;td&gt;DC Component&lt;/td&gt;
+			&lt;td&gt;DC Component&lt;/td&gt;
+			&lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Less than 2 years of continuous service&lt;/td&gt;
+                &lt;td&gt;2%&lt;/td&gt;
+				&lt;td&gt;1.5% or 2%&lt;/td&gt;
+				&lt;td&gt;100%&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Between 2 and 5 years of continuous service&lt;/td&gt;
+                &lt;td&gt;2%&lt;/td&gt;
+				&lt;td&gt;1.5% or 2%&lt;/td&gt;
+				&lt;td&gt;137.5%&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Between 5 and 15 years of continuous service&lt;/td&gt;
+                &lt;td&gt;2.5%&lt;/td&gt;
+				&lt;td&gt;1.5%, 2% or 2.5%&lt;/td&gt;
+				&lt;td&gt;175%&lt;/td&gt;
+				
+            &lt;/tr&gt;
+			&lt;tr&gt;
+                &lt;td&gt;Between 15 and 35 years of continuous service&lt;/td&gt;
+                &lt;td&gt;3%&lt;/td&gt;
+				&lt;td&gt;1.5%, 2%, 2.5% or 3%&lt;/td&gt;
+				&lt;td&gt;175%&lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/table&gt;
+&lt;br/&gt;
+    &lt;li&gt;&lt;strong&gt;Select your investment options &lt;/strong&gt; (DC component) – If you don’t make a selection, the default option will apply, which may not be the best fit for you. It will also assume that you want to retire at age 65, which may not be your intent.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Designate a pension beneficiary &lt;/strong&gt; (DB and DC components)        
+         &lt;p&gt;&lt;span  class="h4"&gt;&amp;#x2022;&lt;/span&gt;For the DC component, it is part of the enrollment process explained in the enrolment guide.&lt;/p&gt; 
+         &lt;p&gt;&lt;span  class="h4"&gt;&amp;#x2022;&lt;/span&gt; For the DB component, you may do so a few days following your hire date by accessing &lt;em&gt;HR Connex &gt; Retirement &gt; DB Pension Plan (Alight) &gt; Select a Beneficiary.&lt;/em&gt;&lt;/p&gt;
+    &lt;/li&gt;
+	&lt;li&gt;&lt;strong&gt;Determine if you wish to exclude your overtime earnings from your pension&lt;/strong&gt;  (DB and DC components) – This decision will apply for your career at Air Canada. If you wish to exclude your overtime earnings from your pension, you just need to sign and return the &lt;a href="/Document/PensionBulletinCAEPage" target="_blank"&gt;form&lt;/a&gt; enclosed in the email sent by Manulife. The return address can be found on the form&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Determine if you wish to enroll in the Air Canada Group RRSP and Group TFSA&lt;/strong&gt;– In addition of the Hybrid Plan, you can also contribute to the Air Canada Group RRSP and Group TFSA. There is no obligation to enroll in the Group RRSP and TFSA and details for each policy can be found in the enrollment guide.&lt;/li&gt;
+&lt;/ol&gt;</value>
+  </data>
+  <data name="Pension_CAE_list2_questions" xml:space="preserve">
+    <value>&lt;b&gt;Any questions?&lt;/b&gt;
+&lt;p&gt;You may contact Alight at 1-855-354-6944 for any questions you may have regarding the DB component and Manulife at 1-866-222-6268 for the DC component, Group RRSP and Group TFSA.&lt;/p&gt;
+&lt;p&gt;At any time, you may also benefit from &lt;strong&gt;free&lt;/strong&gt; consultations with a certified financial advisor at Manulife. This service is called PlanRight and is offered to all Air Canada employees. Details are provided in the enrollment guide.&lt;/p&gt;</value>
+  </data>
+  <data name="Pension_CAE_message" xml:space="preserve">
+    <value>Please mark your calendar to ensure you have received the package by email from Manulife. If you haven’t received the email from Manulife within one (1) month of your hire date, please contact them at 1-866-222-6268. We invite you to come back to this checklist once you receive your enrollment guide by email from Manulife to ensure you have completed all the above steps.</value>
+  </data>
+  <data name="Pension_CAE_p1" xml:space="preserve">
+    <value>&lt;p&gt;As of your first day as an Unifor represented employee, you will be enrolled in the Hybrid Plan of the &lt;em&gt;Air Canada Pension Plan – Crew Schedulers and CSS Agents&lt;/em&gt;, which consists of a Defined Benefit (DB) component and a Defined Contribution (DC) component. You can also join the Group RRSP and Group TFSA. While participation in the Hybrid Plan is mandatory, participation in the Group RRSP and Group TFSA is voluntary. Each component of the Hybrid Plan is managed separately, and you will have the opportunity to direct some of your investments. The DB component is administered by Alight, while the DC component, Group RRSP and Group TFSA are administered by Manulife.&lt;/p&gt;
+&lt;p&gt;The DB component provides a lifetime monthly pension at retirement, which is calculated based on a pre-determined formula that uses the average of your best 36 consecutive months of pensionable earnings and your years of allowable service. &lt;/p&gt;
+&lt;p&gt;Under the DC component, Group RRSP and Group TFSA, you will take a more active role in your retirement planning by selecting your contribution levels and by directing how you want your money to be invested. Your contributions to the DC component will be matched by the Company: the more you contribute, the more the Company will contribute. When you leave Air Canada (or anytime for the Group RRSP and Group TFSA), you will be entitled to the full account balance you will have accumulated under each policy, plus the pension benefits from the DB component.&lt;/p&gt;
+&lt;b&gt;Important actions required from you&lt;/b&gt;
+&lt;p&gt;Approximately three (3) or four (4) weeks following your date of hire, Manulife will email an enrollment guide to your Air Canada email address for the DC component, the Group RRSP and TFSA as well as a form allowing you to exclude your overtime earnings from your pension.&lt;/p&gt;  &lt;p&gt;&lt;strong&gt;Once you receive that email with your enrollment guide, please:&lt;/strong&gt;&lt;/p&gt;</value>
+  </data>
+  <data name="Pension_CAE_summary" xml:space="preserve">
+    <value>You may also get a summary on the design of your pension plan by clicking</value>
+  </data>
+  <data name="Pension_CAE_title" xml:space="preserve">
+    <value>Retirement Program</value>
+  </data>
+  <data name="Pension_CAE_website" xml:space="preserve">
+    <value>Once you have enrolled, we encourage you to navigate through each pension providers’ website, available via &lt;em&gt;HR Connex &gt; Retirement &gt; DB Pension Plan (Alight)&lt;/em&gt; for the DB component and &lt;em&gt;HR Connex &gt; Retirement &gt; DC / RRSP / TFSA Accounts (Manulife)&lt;/em&gt; for the DC component, Group RRSP and TFSA. Many features are available to you on both websites, including an employee booklet, which explains, for example, some pension definitions and how a DB monthly pension is calculated. This booklet is available via &lt;em&gt;HR Connex &gt; Retirement &gt; DB Pension Plan (Alight) &gt; Plan Information &gt; Air Canada Pension Plan -Crew Schedulers and CSS Agents - Hybrid Component - Employee booklet.&lt;/em&gt;</value>
+  </data>
+</root>

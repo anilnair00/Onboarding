@@ -1,0 +1,27 @@
+﻿@page "/shine"
+@inherits SectionDetailBase;
+@using AirCanada.eHR.Onboarding.Client.Helpers;
+@using AirCanada.eHR.Onboarding.Client.Resources;
+@using AirCanada.eHR.Onboarding.Client.Shared.Onboarding;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.Shine.Tasks
+@using AirCanada.eHR.Onboarding.Client.Shared.Onboarding.Navigation;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.Shine.Resources;
+@using AirCanada.eHR.Onboarding.Entities;
+<SectionDetailsHeader Title="@SectionResources.SectionTitle" />
+<div class="task-content">
+    <img src="Images/11 Shine/shine_img.png" class="img-fluid" />
+</div>
+
+@foreach (var task in ChecklistSection.Tasks.OrderBy(t => t.SortOrder))
+{
+    if (task.Task == SectionTasks.CelebrateEmployeeSuccess)
+    {
+        <CelebrateEmployeeSuccess />
+    }
+    else if (task.Task == SectionTasks.WheredoIstart)
+    {
+        <WheredoIstart />
+    }
+}
+
+<NavigationButtons Section="@Sections.Shine"></NavigationButtons>

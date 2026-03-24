@@ -1,0 +1,38 @@
+﻿@page "/personalinformation"
+@inherits SectionDetailBase;
+@using AirCanada.eHR.Onboarding.Client.Helpers;
+@using AirCanada.eHR.Onboarding.Client.Resources;
+@using AirCanada.eHR.Onboarding.Client.Shared.Onboarding;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.PersonalInformation.Tasks;
+@using AirCanada.eHR.Onboarding.Client.Shared.Onboarding.Navigation;
+@using AirCanada.eHR.Onboarding.Entities;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.PersonalInformation.Resources;
+@using GlobalResources = AirCanada.eHR.Onboarding.Client.Resources.Resource;
+
+<SectionDetailsHeader Title="@SectionResources.SectionTitle" />
+
+    @if (_displayWarningInformationNotUpdated)
+    {
+        <div class="text-break font-weight-bold text-right">
+            @((MarkupString)(GlobalResources.LastUpdateTime)) <span class="text-lowercase">@_lastUpdated.ToShortTimeString().</span>
+            <button @onclick="(() => RefreshInfoAsync())" class="action-link">@GlobalResources.RefreshInformation</button>
+        </div>
+    }
+
+@foreach (var task in ChecklistSection.Tasks.OrderBy(t => t.SortOrder))
+{
+    if (task.Task == SectionTasks.PersonalInfo)
+    {
+        <PersonalInfo EditRequested="OnEditRequested" CommonProfile="CommonProfile"/>
+    }
+    else if (task.Task == SectionTasks.Covid19Vaccination)
+    {
+        <Covid19Vaccination />
+    }
+    else if (task.Task == SectionTasks.DemographicCensus)
+    {
+        <DemographicCensus />
+    }
+}
+
+<NavigationButtons Section="@Sections.PersonalInformation"></NavigationButtons>

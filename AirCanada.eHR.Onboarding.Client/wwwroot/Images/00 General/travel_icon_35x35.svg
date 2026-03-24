@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="35px" height="35px" viewBox="0 0 35 35" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>Parts / ico / travel</title>
+    <g id="Parts-/-ico-/-travel" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="icon_Travel-privileges" transform="translate(2.000000, 1.000000)" fill="#4B4F54" fill-rule="nonzero">
+            <path d="M32,23.59 L32,20.22 L18.53,11.85 L18.53,2.53 C18.53,1.13271958 17.3972804,-3.55271368e-15 16,-3.55271368e-15 C14.6027196,-3.55271368e-15 13.47,1.13271958 13.47,2.53 L13.47,11.85 L0,20.22 L0,23.59 L13.47,19.38 L13.47,28.64 L10.11,31.17 L10.11,33.69 L16,32.01 L21.89,33.69 L21.89,31.17 L18.53,28.64 L18.53,19.38 L32,23.59 Z" id="Path"></path>
+        </g>
+    </g>
+</svg>

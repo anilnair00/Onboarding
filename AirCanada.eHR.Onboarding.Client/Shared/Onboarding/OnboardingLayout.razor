@@ -1,0 +1,37 @@
+﻿@inherits LayoutComponentBase
+@using AirCanada.eHR.Onboarding.Client.Pages.Admin
+@using AirCanada.eHR.Onboarding.Client.Properties
+@using AirCanada.eHR.Onboarding.Client.Resources;
+@using AirCanada.eHR.Onboarding.Client.Shared.Onboarding;
+@using AirCanada.eHR.Onboarding.Client.Shared.Onboarding.Navigation;
+@layout EHRKioskLayout
+
+<MediaQueryList>
+
+    <AdminNavigation />
+
+    @if (AppState.IsInitialized)
+    {
+        <OnboardingHeader IsSmallMode="IsSmall"/>
+
+        <div class="container">
+            <div class="row ml-0 mr-0">
+                <div class="col-md-4">
+                    <SectionsNavigation IsMinimized="!_IsNavigationVisible" NavigateToSectionDetail="OnNavigateToSectionDetail" />
+                </div>
+                <div class="col-md-8">
+                    <div class="@SectionDetailsCss">
+                        <div class="button-back-to-nav mb-2 @BackToNavCss">
+                            <button class="btn btn-link text-left color-red" @onclick="OnBackToNavfromSectionDetails">&lt; @Resource.MobileBackToNavigation</button>
+                        </div>                    
+                        @Body
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <MediaQuery Media="@Breakpoints.SmallDown" MatchesChanged="@(matched => OnMediaQueryChanged(matched))"/>
+        <NewHirePopUp ShowConfirmation="ShowConfirmation"></NewHirePopUp>
+    }
+   
+</MediaQueryList>

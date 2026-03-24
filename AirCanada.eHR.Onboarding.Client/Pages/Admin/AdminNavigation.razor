@@ -1,0 +1,23 @@
+﻿@using Policies = AirCanada.eHR.Core.UI.Helpers.CommonUIConstants.Policies;
+@using AirCanada.eHR.Onboarding.Client.Properties;
+@using AirCanada.eHR.Onboarding.Client.Pages.Admin.Resources;
+
+<AuthorizeView Policy="@Policies.AdminAccess">
+    <Authorized>
+        <div class="container-fluid black-background">
+            <div class="container">
+                <ul class="nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="">@Resource.Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="Admin">@Resource.AdminSearch</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </Authorized>
+    <NotAuthorized>
+        <hr class="hr-line-top" />
+    </NotAuthorized>
+</AuthorizeView>

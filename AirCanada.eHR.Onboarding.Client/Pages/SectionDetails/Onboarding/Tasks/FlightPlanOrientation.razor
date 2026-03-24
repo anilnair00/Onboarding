@@ -1,0 +1,21 @@
+﻿@inherits AirCanada.eHR.Onboarding.Client.Pages.ChecklistTaskDetails.ChecklistTaskBase;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.Onboarding.Resources;
+
+<EditForm Model="@ChecklistTask">
+    <div class="onboarding-flight-path-orientation task-content">
+        <div class="onboarding-flight-path-orientation-header text-center">
+            <h3 class="h3">
+                @SectionResources.FlightPlanOrientation_title
+            </h3>
+            <hr class="section-separator mb-5" />
+        </div>
+        <div class="onboarding-flight-path-orientation-content row mt-4 mb-4">
+            <div class="col-md-4 text-center mb-3">
+                <img class="img-flight-plan" src="Images/02 Onboarding/image_flight plan.svg" />
+            </div>
+            <div class="col-md-8">
+                @((MarkupString)SectionResources.FlightPlanOrientation_desc)
+            </div>
+        </div>
+    </div>
+</EditForm>

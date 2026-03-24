@@ -1,0 +1,38 @@
+﻿@inherits SectionDetailBase;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.BenefitsPrograms.Resources;
+@using AirCanada.eHR.Onboarding.Entities;
+
+<TempContent EndDate="@(DateTime.Parse("2024-02-10"))">
+    <Content>
+        <div class="benefits-plans">
+            <div class="row">
+                @foreach (var benefitPlan in ChecklistSection.Tasks.OrderBy(t => t.SortOrder))
+                {
+                    @if (_icons.ContainsKey(benefitPlan.Task))
+                    {
+                        <div class="benefits-plan col-md-4 mb-4" @onclick="@(() => OnShowPlanInfo(benefitPlan.Task))">
+                            <BenefitsPlanCard Icon="@_icons[benefitPlan.Task]" FooterLabel="@SectionLocalizer[GetTitle(benefitPlan.Task)]">
+                                <Header>
+
+                                    <h3 class="mt-1 mb-4 semi-bold">
+                                        @if (IsBetterFit(benefitPlan.Task) && !string.IsNullOrEmpty(SectionResources.BetterFit))
+                                        {
+                                            <span class="benefits-better-fit">@SectionResources.BetterFit </span>
+
+                                            <br />
+                                        }
+                                        @SectionLocalizer[$"Plans_List_{benefitPlan.Task.Code}_title"]
+                                    </h3>
+
+                                </Header>
+                            </BenefitsPlanCard>
+                        </div>
+                    }
+                }
+            </div>
+
+        </div>
+
+        <BenefitsPlanPopup Plan="@_plan" OnClose="OnModalCancel" />
+    </Content>
+</TempContent>

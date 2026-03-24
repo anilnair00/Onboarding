@@ -1,0 +1,687 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="SectionTitle" xml:space="preserve">
+    <value>Programme de retraite</value>
+  </data>
+  <data name="Pension_MGMT_ATS_p1" xml:space="preserve">
+    <value>&lt;p&gt;Dès le premier jour à votre poste de cadre ou d’employé de soutien administratif et technique, vous adhérerez au volet à cotisations déterminées (CD) du &lt;em&gt;Régime de retraite d’Air Canada – Cadres et personnel de soutien administratif et technique&lt;/em&gt; (régime CD). Vous pouvez également adhérer au REER collectif et au CELI collectif. Bien que la participation au régime CD soit obligatoire, la participation au REER collectif et au CELI collectif est facultative. Le programme de retraite d'Air Canada est administré par Manuvie.&lt;/p&gt;
+&lt;p&gt;Vous devez jouer un rôle actif dans la planification de votre retraite en sélectionnant un niveau de cotisation et en décidant comment vous voulez que votre argent soit investi. La Société versera au régime CD une cotisation équivalente à la vôtre : plus vous cotisez, plus la Société cotisera. Au moment de votre départ d'Air Canada (ou en tout temps pour  le REER collectif et le CELI collectif) vous aurez droit à la valeur totale que vous aurez accumulée dans votre compte pour chacune des polices.&lt;/p&gt;
+&lt;b&gt;Mesures importantes requises de votre part&lt;/b&gt;
+&lt;p&gt;Environ trois ou quatre semaines après la date de votre embauche, Manuvie vous enverra à votre adresse électronique d’Air Canada un guide d'adhésion pour le programme de retraite. &lt;strong&gt;Après avoir reçu ce courriel comportant votre guide d’adhésion, veuillez faire ce qui suit:&lt;/strong&gt;&lt;/p&gt;</value>
+  </data>
+  <data name="Pension_MGMT_ATS_list2_header" xml:space="preserve">
+    <value>&lt;b&gt;Où puis-je trouver des renseignements supplémentaires sur mon programme de retraite?&lt;/b&gt;</value>
+  </data>
+  <data name="Pension_MGMT_ATS_list2_website" xml:space="preserve">
+    <value>Une fois que vous êtes inscrit, nous vous encourageons à naviguer dans le site Web de Manuvie, accessible par &lt;b&gt;Connex RH &gt; Retraite &gt; Comptes CD / REER / CELI (Manuvie)&lt;/b&gt;. De nombreuses fonctionnalités vous sont offertes dans ce site Web.</value>
+  </data>
+  <data name="Pension_MGMT_ATS_list2_summary" xml:space="preserve">
+    <value>Vous pouvez également obtenir un résumé des caractéristiques de votre programme de retraite en cliquant ici.</value>
+  </data>
+  <data name="Pension_MGMT_ATS_message" xml:space="preserve">
+    <value>Veuillez annoter votre calendrier pour vous assurer d’avoir reçu le guide d'adhésion par courriel de la part de Manuvie. Si, dans le mois suivant la date de votre embauche, vous n’avez pas reçu le courriel de Manuvie, veuillez communiquer avec eux au {0}. Nous vous invitons à revenir à cette liste de contrôle une fois que vous avez reçu votre guide d’adhésion par courriel de la part de Manuvie pour vous assurer d’avoir effectué toutes les étapes ci-dessus.</value>
+  </data>
+  <data name="Pension_MGMT_ATS_list2_questions" xml:space="preserve">
+    <value>&lt;b&gt;Des questions?&lt;/b&gt;
+&lt;p&gt;Vous pouvez communiquer avec Manuvie par téléphone au {0} pour toute question que vous pourriez avoir.&lt;/p&gt;
+&lt;p&gt;En tout temps, vous pouvez également bénéficier de consultations &lt;strong&gt;gratuites&lt;/strong&gt; avec un conseiller financier certifié de Manuvie. Ce service est appelé BienPlanifier et est accessible à tous les employés d’Air Canada. Les détails sont fournis dans le guide d’adhésion.&lt;/p&gt;</value>
+  </data>
+  <data name="Pension_MGMT_ATS_list2_summary_link_title" xml:space="preserve">
+    <value>Résumé</value>
+  </data>
+  <data name="Pension_MGMT_ATS_list1" xml:space="preserve">
+    <value>&lt;ol class="stylish"&gt;
+    &lt;li&gt;&lt;strong&gt;Vous inscrire en ligne&lt;/strong&gt; – Suivez les étapes indiquées dans le guide d’adhésion. Pendant que vous effectuez votre adhésion en ligne, vous passerez par les étapes 2, 3 et 4 ci-dessous.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Choisir votre niveau de cotisation au régime CD&lt;/strong&gt; – Si vous ne faites aucune sélection, votre taux de cotisation par défaut sera le taux minimum (3 %). Vous pouvez choisir de verser une cotisation égale à 3 %, 4 %, 5 % ou 6 % de votre revenu et la Société versera une cotisation de contrepartie de 100 %. &lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Sélectionner vos options de placements&lt;/strong&gt; – Si vous ne faites aucune sélection, l’option par défaut s’appliquera, ce qui n’est pas nécessairement ce qui vous convient le mieux. Le système tiendra pour acquis que vous souhaitez prendre votre retraite à l'âge de 65 ans, ce qui n’est pas nécessairement votre intention.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Désigner un bénéficiaire&lt;/strong&gt; – Cela fait partie du processus d’adhésion décrit dans le guide d’adhésion.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Déterminer si vous souhaitez adhérer au REER collectif et au CELI collectif d’Air Canada&lt;/strong&gt; – En plus du régime CD, vous pouvez également cotiser au REER collectif et au CELI collectif. La participation au REER collectif et au CELI collectif est facultative, et le guide d’adhésion contient des détails sur chacune de ces polices.&lt;/li&gt;
+&lt;/ol&gt;</value>
+  </data>
+  <data name="Pension_SrManagement_MGMT_ATS_p1" xml:space="preserve">
+    <value>&lt;p&gt;Dès le premier jour à votre poste de cadre supérieur, vous adhérerez au volet à cotisations déterminées (CD) du &lt;em&gt;Régime de retraite d’Air Canada – Cadres et personnel de soutien administratif et technique&lt;/em&gt; (régime CD). Il se peut également que vous soyez admissible au Régime de retraite complémentaire pour les cadres supérieurs (RRCCS) selon votre salaire et le niveau de cotisation que vous choisissez. Vous pouvez également adhérer au REER collectif et au CELI collectif. Bien que la participation au régime CD et au RRCCS est obligatoire, la participation au REER collectif et au CELI collectif est facultative. Le programme de retraite d'Air Canada est administré par Manuvie.&lt;/p&gt;
+&lt;p&gt;Vous devez jouer un rôle actif dans la planification de votre retraite en sélectionnant un niveau de cotisation et en décidant comment vous voulez que votre argent soit investi. La Société versera au régime CD une cotisation équivalente à la vôtre : plus vous cotisez, plus la Société cotisera. Au moment de votre départ d'Air Canada (ou en tout temps pour le RRCCS, le REER collectif et le CELI collectif) vous aurez droit à la valeur totale que vous aurez accumulée dans votre compte pour chacune des polices.&lt;/p&gt;
+
+&lt;b&gt;Mesures importantes requises de votre part&lt;/b&gt;
+&lt;p&gt;Environ trois à quatre semaines après la date de votre embauche, Manuvie vous enverra à votre adresse électronique d’Air Canada un guide d’adhésion pour le programme de retraite. &lt;strong&gt;Après avoir reçu ce courriel comportant votre guide d’adhésion, veuillez faire ce qui suit:&lt;/strong&gt;&lt;/p&gt;</value>
+  </data>
+  <data name="Pension_SrManagement_MGMT_ATS_list1" xml:space="preserve">
+    <value>&lt;ol class="stylish"&gt;
+    &lt;li&gt;&lt;strong&gt;Vous inscrire en ligne&lt;/strong&gt; – Suivez les étapes indiquées dans le guide d’adhésion. Pendant que vous effectuez votre adhésion en ligne, vous passerez par les étapes 2, 3 et 4 ci-dessous.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Choisir votre niveau de cotisation au régime CD&lt;/strong&gt; – Si vous ne faites aucune sélection, votre taux de cotisation par défaut sera le taux minimum (3 %). Vous pouvez choisir de verser une cotisation égale à 3 %, 4 %, 5 %, 6 %, 7 % ou 8 % de votre revenu et la Société versera une cotisation de contrepartie de 100 %.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Sélectionner vos options de placements&lt;/strong&gt; – Si vous ne faites aucune sélection, l’option par défaut s’appliquera, ce qui n’est pas nécessairement ce qui vous convient le mieux. Pour le régime CD, le système tiendra pour acquis que vous souhaitez prendre votre retraite à l’âge de 65 ans, et pour le RRCCS, vos cotisations seront investies dans le marché monétaire canadien, ce qui n’est pas nécessairement votre intention.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Désigner un bénéficiaire&lt;/strong&gt;  – Cela fait partie du processus d’adhésion décrit dans le guide d’adhésion.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Déterminer si vous souhaitez adhérer au REER collectif et au CELI collectif d’Air Canada&lt;/strong&gt; – En plus du régime CD, vous pouvez également cotiser au REER collectif et au CELI collectif. La participation au REER collectif et au CELI collectif est facultative, et le guide d’adhésion contient des détails sur chacune de ces polices.&lt;/li&gt;
+&lt;/ol&gt;</value>
+  </data>
+  <data name="Pension_SrManagement_MGMT_ATS_list2_header" xml:space="preserve">
+    <value>&lt;b&gt;Où puis-je trouver des renseignements supplémentaires sur mon programme de retraite? &lt;/b&gt;</value>
+  </data>
+  <data name="Pension_SrManagement_MGMT_ATS_list2_summary_link_title" xml:space="preserve">
+    <value>Résumé</value>
+  </data>
+  <data name="Pension_SrManagement_MGMT_ATS_list2_summary" xml:space="preserve">
+    <value>Vous pouvez également obtenir un résumé des caractéristiques de votre programme de retraite en cliquant ici. </value>
+  </data>
+  <data name="Pension_SrManagement_MGMT_ATS_list2_website" xml:space="preserve">
+    <value>Une fois que vous êtes inscrit, nous vous encourageons à naviguer dans le site Web de Manuvie, accessible par &lt;b&gt;Connex RH &gt; Retraite &gt; Comptes CD / REER / CELI (Manuvie)&lt;/b&gt;. De nombreuses fonctionnalités vous sont offertes dans ce site Web.</value>
+  </data>
+  <data name="Pension_SrManagement_MGMT_ATS_message" xml:space="preserve">
+    <value>Veuillez annoter votre calendrier pour vous assurer d’avoir reçu le guide d'adhésion par courriel de la part de Manuvie. Si, dans le mois suivant la date de votre embauche, vous n’avez pas reçu le courriel de Manuvie, veuillez communiquer avec eux au {0}. Nous vous invitons à revenir à cette liste de contrôle une fois que vous avez reçu votre guide d’adhésion par courriel de la part de Manuvie pour vous assurer d’avoir effectué toutes les étapes ci-dessus.</value>
+  </data>
+  <data name="Pension_SrManagement_MGMT_ATS_list2_questions" xml:space="preserve">
+    <value>&lt;b&gt;Des questions?&lt;/b&gt;
+&lt;p&gt;Vous pouvez communiquer avec Manuvie par téléphone au {0} pour toute question que vous pourriez avoir.&lt;/p&gt;
+&lt;p&gt;En tout temps, vous pouvez également bénéficier de consultations &lt;strong&gt;gratuites&lt;/strong&gt; avec un conseiller financier certifié de Manuvie. Ce service est appelé BienPlanifier et est accessible à tous les employés d’Air Canada. Les détails sont fournis dans le guide d’adhésion.&lt;/p&gt;</value>
+  </data>
+  <data name="Pension_title" xml:space="preserve">
+    <value>Programme de retraite</value>
+  </data>
+  <data name="Pension_SrManagement_title" xml:space="preserve">
+    <value>Programme de retraite</value>
+  </data>
+  <data name="Pension_Exec_title" xml:space="preserve">
+    <value>Programme de retraite</value>
+  </data>
+  <data name="Pension_Execs_MGMT_ATS_list1" xml:space="preserve">
+    <value>&lt;ol class="stylish"&gt;
+    &lt;li&gt;&lt;strong&gt;Vous inscrire en ligne&lt;/strong&gt; – Suivez les étapes indiquées dans le guide d’adhésion. Pendant que vous effectuez votre adhésion en ligne, vous passerez par les étapes 2 et 3 ci-dessous.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Sélectionner vos options de placements&lt;/strong&gt; – Si vous ne faites aucune sélection, l’option par défaut s’appliquera, ce qui n’est pas nécessairement ce qui vous convient le mieux. Pour le régime CD, le système tiendra pour acquis que vous souhaitez prendre votre retraite à l’âge de 65 ans, et pour le RCR, vos cotisations seront investies dans le marché monétaire canadien, ce qui n’est pas nécessairement votre intention.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Désigner un bénéficiaire&lt;/strong&gt;  – Cela fait partie du processus d’adhésion décrit dans le guide d’adhésion.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Déterminer si vous souhaitez adhérer au REER collectif et au CELI collectif d’Air Canada&lt;/strong&gt; – Vous pouvez cotiser au REER collectif et au CELI collectif. La participation au REER collectif et au CELI collectif est facultative, et le guide d’adhésion contient des détails sur chacune de ces polices.&lt;/li&gt;
+&lt;/ol&gt;</value>
+  </data>
+  <data name="Pension_Execs_MGMT_ATS_list2_header" xml:space="preserve">
+    <value>&lt;b&gt;Où puis-je trouver des renseignements supplémentaires sur mon régime de retraite? &lt;/b&gt;</value>
+  </data>
+  <data name="Pension_Execs_MGMT_ATS_list2_questions" xml:space="preserve">
+    <value>&lt;b&gt;Des questions?&lt;/b&gt;
+&lt;p&gt;Vous pouvez communiquer avec Manuvie par téléphone au {0} pour toute question que vous pourriez avoir.&lt;/p&gt;
+&lt;p&gt;En tout temps, vous pouvez également bénéficier de consultations &lt;strong&gt;gratuites&lt;/strong&gt; avec un conseiller financier certifié de Manuvie. Ce service est appelé BienPlanifier et est accessible à tous les employés d’Air Canada. Les détails sont fournis dans le guide d’adhésion.&lt;/p&gt;</value>
+  </data>
+  <data name="Pension_Execs_MGMT_ATS_list2_summary" xml:space="preserve">
+    <value>Vous pouvez également obtenir un résumé des caractéristiques de votre régime de retraite en cliquant ici. </value>
+  </data>
+  <data name="Pension_Execs_MGMT_ATS_list2_summary_link_title" xml:space="preserve">
+    <value>Résumé</value>
+  </data>
+  <data name="Pension_Execs_MGMT_ATS_list2_telephone" xml:space="preserve">
+    <value>Manuvie vous appellera quelques semaines après vous avoir envoyé par courriel le guide d’adhésion pour répondre à vos questions</value>
+  </data>
+  <data name="Pension_Execs_MGMT_ATS_list2_website" xml:space="preserve">
+    <value>Une fois que vous êtes inscrit, nous vous encourageons à naviguer dans le site Web de Manuvie, accessible par &lt;strong&gt;Connex RH &gt; Retraite &gt; Comptes CD / REER / CELI (Manuvie)&lt;/strong&gt;. De nombreuses fonctionnalités vous sont offertes dans ce site Web.</value>
+  </data>
+  <data name="Pension_Execs_MGMT_ATS_message" xml:space="preserve">
+    <value>Veuillez annoter votre calendrier pour vous assurer d’avoir reçu le guide d'adhésion par courriel de la part de Manuvie. Si, dans le mois suivant la date de votre embauche, vous n’avez pas reçu le courriel de Manuvie, veuillez communiquer avec eux au {0}. Nous vous invitons à revenir à cette liste de contrôle une fois que vous avez reçu votre guide d’adhésion par courriel de la part de Manuvie pour vous assurer d’avoir effectué toutes les étapes ci-dessus.</value>
+  </data>
+  <data name="Pension_Execs_MGMT_ATS_p1" xml:space="preserve">
+    <value>&lt;p&gt;Dès le premier jour à votre poste de haute direction, vous adhérerez au volet à cotisations déterminées (CD) du &lt;em&gt;Régime de retraite de la haute direction d’Air Canada&lt;/em&gt; (régime CD) et au Régime complémentaire de retraite pour la haute direction (RCR).  Vous pouvez également adhérer au REER collectif et au CELI collectif. Bien que la participation au régime CD et au RCR est obligatoire, la participation au REER collectif et au CELI collectif est facultative. Le programme de retraite d'Air Canada est administré par Manuvie.&lt;/p&gt;
+&lt;p&gt;Vous devez jouer un rôle actif dans la planification de votre retraite en décidant comment vous voulez que votre argent soit investi. Au moment de votre départ d'Air Canada (ou en tout temps pour le RCR, le REER collectif et le CELI collectif) vous aurez droit à la valeur totale que vous aurez accumulée dans votre compte pour chacune des polices.&lt;/p&gt;
+
+&lt;b&gt;Mesures importantes requises de votre part&lt;/b&gt;
+&lt;p&gt;Vous recevrez un guide d'adhésion pour le programme de retraite de la part des Services exécutifs d'Air Canada. &lt;strong&gt;Après avoir reçu votre guide d’adhésion, veuillez faire ce qui suit &lt;/strong&gt;&lt;/p&gt;</value>
+  </data>
+  <data name="Pension_Execs_title" xml:space="preserve">
+    <value>Programme de retraite</value>
+  </data>
+  <data name="PensionExecutiveSummaryPage" xml:space="preserve">
+    <value>Documents/PensionPlan/Pension_Executive_fr.pdf</value>
+  </data>
+  <data name="PensionSnrManagementSummaryPage" xml:space="preserve">
+    <value>Documents/PensionPlan/Pension_Sr-Mgmnt_fr.pdf</value>
+  </data>
+  <data name="PensionSummaryPage" xml:space="preserve">
+    <value>Documents/PensionPlan/Pension_Mgmnt_ATS_fr.pdf</value>
+  </data>
+  <data name="Pension_MGMT_ATS_TCC_list1" xml:space="preserve">
+    <value>&lt;ol class="stylish"&gt;
+    &lt;li&gt;&lt;strong&gt;Vous inscrire en ligne&lt;/strong&gt; – Suivez les étapes indiquées dans le guide d’adhésion. Pendant que vous effectuez votre adhésion en ligne, vous passerez par les étapes 2, 3 et 4 ci-dessous.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Choisir votre niveau de cotisation au régime CD&lt;/strong&gt; – Si vous ne faites aucune sélection, votre taux de cotisation par défaut sera le taux minimum (3 %). Vous pouvez choisir de verser une cotisation égale à 3 %, 4 %, 5 % ou 6 % de votre revenu et la Société versera une cotisation de contrepartie de 100 %. &lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Sélectionner vos options de placements&lt;/strong&gt; – Si vous ne faites aucune sélection, l’option par défaut s’appliquera, ce qui n’est pas nécessairement ce qui vous convient le mieux. Le système tiendra pour acquis que vous souhaitez prendre votre retraite à l'âge de 65 ans, ce qui n’est pas nécessairement votre intention.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Désigner un bénéficiaire&lt;/strong&gt; – Cela fait partie du processus d’adhésion décrit dans le guide d’adhésion.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Déterminer si vous souhaitez adhérer au REER collectif et au CELI collectif d’Air Canada&lt;/strong&gt; – En plus du régime CD, vous pouvez également cotiser au REER collectif et au CELI collectif. La participation au REER collectif et au CELI collectif est facultative, et le guide d’adhésion contient des détails sur chacune de ces polices.&lt;/li&gt;
+&lt;/ol&gt;</value>
+  </data>
+  <data name="Pension_MGMT_ATS_TCC_list2_header" xml:space="preserve">
+    <value>&lt;b&gt;Où puis-je trouver des renseignements supplémentaires sur mon programme de retraite?&lt;/b&gt;</value>
+  </data>
+  <data name="Pension_MGMT_ATS_TCC_list2_questions" xml:space="preserve">
+    <value>&lt;b&gt;Des questions?&lt;/b&gt;
+&lt;p&gt;Vous pouvez communiquer avec Manuvie par téléphone au {0} pour toute question que vous pourriez avoir.&lt;/p&gt;
+&lt;p&gt;En tout temps, vous pouvez également bénéficier de consultations &lt;strong&gt;gratuites&lt;/strong&gt; avec un conseiller financier certifié de Manuvie. Ce service est appelé BienPlanifier et est accessible à tous les employés d’Air Canada. Les détails sont fournis dans le guide d’adhésion.&lt;/p&gt;</value>
+  </data>
+  <data name="Pension_MGMT_ATS_TCC_list2_summary" xml:space="preserve">
+    <value>Vous pouvez également obtenir un résumé des caractéristiques de votre programme de retraite en cliquant ici.</value>
+  </data>
+  <data name="Pension_MGMT_ATS_TCC_list2_summary_link_title" xml:space="preserve">
+    <value>Résumé</value>
+  </data>
+  <data name="Pension_MGMT_ATS_TCC_list2_website" xml:space="preserve">
+    <value>Une fois que vous êtes inscrit, nous vous encourageons à naviguer dans le site Web de Manuvie, accessible par &lt;b&gt;Connex RH &gt; Retraite &gt; Comptes CD / REER / CELI (Manuvie)&lt;/b&gt;. De nombreuses fonctionnalités vous sont offertes dans ce site Web.</value>
+  </data>
+  <data name="Pension_MGMT_ATS_TCC_message" xml:space="preserve">
+    <value>Veuillez annoter votre calendrier pour vous assurer d’avoir reçu le guide d'adhésion par courriel de la part de Manuvie. Si, dans le mois suivant la date de votre embauche, vous n’avez pas reçu le courriel de Manuvie, veuillez communiquer avec eux au {0}. Nous vous invitons à revenir à cette liste de contrôle une fois que vous avez reçu votre guide d’adhésion par courriel de la part de Manuvie pour vous assurer d’avoir effectué toutes les étapes ci-dessus.</value>
+  </data>
+  <data name="Pension_MGMT_ATS_TCC_p1" xml:space="preserve">
+    <value>&lt;p&gt;Dès le premier jour à votre poste de cadre ou d’employé de soutien administratif et technique, vous adhérerez au volet à cotisations déterminées (CD) du &lt;em&gt;Régime de retraite des employés de Trans-Canada Capital Inc. et autres compagnies participantes&lt;/em&gt; (régime CD). Vous pouvez également adhérer au REER collectif et au CELI collectif. Bien que la participation au régime CD soit obligatoire, la participation au REER collectif et au CELI collectif est facultative. Le programme de retraite d'Air Canada est administré par Manuvie.&lt;/p&gt;
+&lt;p&gt;Vous devez jouer un rôle actif dans la planification de votre retraite en sélectionnant un niveau de cotisation et en décidant comment vous voulez que votre argent soit investi. La Société versera au régime CD une cotisation équivalente à la vôtre : plus vous cotisez, plus la Société cotisera. Au moment de votre départ d'Air Canada (ou en tout temps pour  le REER collectif et le CELI collectif) vous aurez droit à la valeur totale que vous aurez accumulée dans votre compte pour chacune des polices.&lt;/p&gt;
+&lt;b&gt;Mesures importantes requises de votre part&lt;/b&gt;
+&lt;p&gt;Environ trois ou quatre semaines après la date de votre embauche, Manuvie vous enverra à votre adresse électronique d’Air Canada un guide d'adhésion pour le programme de retraite. &lt;strong&gt;Après avoir reçu ce courriel comportant votre guide d’adhésion, veuillez faire ce qui suit:&lt;/strong&gt;&lt;/p&gt;</value>
+  </data>
+  <data name="Pension_SrManagement_TCC_list1" xml:space="preserve">
+    <value>&lt;ol class="stylish"&gt;
+    &lt;li&gt;&lt;strong&gt;Vous inscrire en ligne&lt;/strong&gt; – Suivez les étapes indiquées dans le guide d’adhésion. Pendant que vous effectuez votre adhésion en ligne, vous passerez par les étapes 2, 3 et 4 ci-dessous.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Choisir votre niveau de cotisation au régime CD&lt;/strong&gt; – Si vous ne faites aucune sélection, votre taux de cotisation par défaut sera le taux minimum (3 %). Vous pouvez choisir de verser une cotisation égale à 3 %, 4 %, 5 %, 6 %, 7 % ou 8 % de votre revenu et la Société versera une cotisation de contrepartie de 100 %.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Sélectionner vos options de placements&lt;/strong&gt; – Si vous ne faites aucune sélection, l’option par défaut s’appliquera, ce qui n’est pas nécessairement ce qui vous convient le mieux. Pour le régime CD, le système tiendra pour acquis que vous souhaitez prendre votre retraite à l’âge de 65 ans, et pour le RRCCS, vos cotisations seront investies dans le marché monétaire canadien, ce qui n’est pas nécessairement votre intention.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Désigner un bénéficiaire&lt;/strong&gt;  – Cela fait partie du processus d’adhésion décrit dans le guide d’adhésion.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Déterminer si vous souhaitez adhérer au REER collectif et au CELI collectif d’Air Canada&lt;/strong&gt; – En plus du régime CD, vous pouvez également cotiser au REER collectif et au CELI collectif. La participation au REER collectif et au CELI collectif est facultative, et le guide d’adhésion contient des détails sur chacune de ces polices.&lt;/li&gt;
+&lt;/ol&gt;</value>
+  </data>
+  <data name="Pension_SrManagement_TCC_list2_header" xml:space="preserve">
+    <value>&lt;b&gt;Où puis-je trouver des renseignements supplémentaires sur mon programme de retraite? &lt;/b&gt;</value>
+  </data>
+  <data name="Pension_SrManagement_TCC_list2_questions" xml:space="preserve">
+    <value>&lt;b&gt;Des questions?&lt;/b&gt;
+&lt;p&gt;Vous pouvez communiquer avec Manuvie par téléphone au {0} pour toute question que vous pourriez avoir.&lt;/p&gt;
+&lt;p&gt;En tout temps, vous pouvez également bénéficier de consultations &lt;strong&gt;gratuites&lt;/strong&gt; avec un conseiller financier certifié de Manuvie. Ce service est appelé BienPlanifier et est accessible à tous les employés d’Air Canada. Les détails sont fournis dans le guide d’adhésion.&lt;/p&gt;</value>
+  </data>
+  <data name="Pension_SrManagement_TCC_list2_summary" xml:space="preserve">
+    <value>Vous pouvez également obtenir un résumé des caractéristiques de votre programme de retraite en cliquant ici. </value>
+  </data>
+  <data name="Pension_SrManagement_TCC_list2_summary_link_title" xml:space="preserve">
+    <value>Résumé</value>
+  </data>
+  <data name="Pension_SrManagement_TCC_list2_website" xml:space="preserve">
+    <value>Une fois que vous êtes inscrit, nous vous encourageons à naviguer dans le site Web de Manuvie, accessible par &lt;b&gt;Connex RH &gt; Retraite &gt; Comptes CD / REER / CELI (Manuvie)&lt;/b&gt;. De nombreuses fonctionnalités vous sont offertes dans ce site Web.</value>
+  </data>
+  <data name="Pension_SrManagement_TCC_message" xml:space="preserve">
+    <value>Veuillez annoter votre calendrier pour vous assurer d’avoir reçu le guide d'adhésion par courriel de la part de Manuvie. Si, dans le mois suivant la date de votre embauche, vous n’avez pas reçu le courriel de Manuvie, veuillez communiquer avec eux au {0}. Nous vous invitons à revenir à cette liste de contrôle une fois que vous avez reçu votre guide d’adhésion par courriel de la part de Manuvie pour vous assurer d’avoir effectué toutes les étapes ci-dessus.</value>
+  </data>
+  <data name="Pension_SrManagement_TCC_p1" xml:space="preserve">
+    <value>&lt;p&gt;Dès le premier jour à votre poste de cadre supérieur, vous adhérerez au volet à cotisations déterminées (CD) du &lt;em&gt;RRégime de retraite des employés de Trans-Canada Capital Inc. et autres compagnies participantes&lt;/em&gt; (régime CD). Il se peut également que vous soyez admissible au Régime de retraite complémentaire pour les cadres supérieurs (RRCCS) selon votre salaire et le niveau de cotisation que vous choisissez. Vous pouvez également adhérer au REER collectif et au CELI collectif. Bien que la participation au régime CD et au RRCCS est obligatoire, la participation au REER collectif et au CELI collectif est facultative. Le programme de retraite d'Air Canada est administré par Manuvie.&lt;/p&gt;
+&lt;p&gt;Vous devez jouer un rôle actif dans la planification de votre retraite en sélectionnant un niveau de cotisation et en décidant comment vous voulez que votre argent soit investi. La Société versera au régime CD une cotisation équivalente à la vôtre : plus vous cotisez, plus la Société cotisera. Au moment de votre départ d'Air Canada (ou en tout temps pour le RRCCS, le REER collectif et le CELI collectif) vous aurez droit à la valeur totale que vous aurez accumulée dans votre compte pour chacune des polices.&lt;/p&gt;
+
+&lt;b&gt;Mesures importantes requises de votre part&lt;/b&gt;
+&lt;p&gt;Environ trois à quatre semaines après la date de votre embauche, Manuvie vous enverra à votre adresse électronique d’Air Canada un guide d’adhésion pour le programme de retraite. &lt;strong&gt;Après avoir reçu ce courriel comportant votre guide d’adhésion, veuillez faire ce qui suit:&lt;/strong&gt;&lt;/p&gt;</value>
+  </data>
+  <data name="Pension_SrManagement_TCC_title" xml:space="preserve">
+    <value>Programme de retraite</value>
+  </data>
+  <data name="Pension_SrManagement_MGMT_ATS_MD_list1" xml:space="preserve">
+    <value>&lt;ol class="stylish"&gt;
+    &lt;li&gt;&lt;strong&gt;Vous inscrire en ligne&lt;/strong&gt; – Suivez les étapes indiquées dans le guide d’adhésion. Pendant que vous effectuez votre adhésion en ligne, vous passerez par les étapes 2, 3 et 4 ci-dessous.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Choisir votre niveau de cotisation au régime CD&lt;/strong&gt; – Si vous ne faites aucune sélection, votre taux de cotisation par défaut sera le taux minimum (3 %). Vous pouvez choisir de verser une cotisation égale à 3 %, 4 %, 5 %, 6 %, 7 % ou 8 % de votre revenu et la Société versera une cotisation de contrepartie de 100 %. Toutefois, pour les vice-présidents et les directeurs généraux qui choisissent de cotiser 8 %, la contribution de contrepartie de la Société sera de 125 %.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Sélectionner vos options de placements&lt;/strong&gt; – Si vous ne faites aucune sélection, l’option par défaut s’appliquera, ce qui n’est pas nécessairement ce qui vous convient le mieux. Pour le régime CD, le système tiendra pour acquis que vous souhaitez prendre votre retraite à l’âge de 65 ans, et pour le RRCCS, vos cotisations seront investies dans le marché monétaire canadien, ce qui n’est pas nécessairement votre intention.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Désigner un bénéficiaire&lt;/strong&gt;  – Cela fait partie du processus d’adhésion décrit dans le guide d’adhésion.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Déterminer si vous souhaitez adhérer au REER collectif et au CELI collectif d’Air Canada&lt;/strong&gt; – En plus du régime CD, vous pouvez également cotiser au REER collectif et au CELI collectif. La participation au REER collectif et au CELI collectif est facultative, et le guide d’adhésion contient des détails sur chacune de ces polices.&lt;/li&gt;
+&lt;/ol&gt;</value>
+  </data>
+  <data name="Pension_SrManagement_TCC_MD_list1" xml:space="preserve">
+    <value>&lt;ol class="stylish"&gt;
+    &lt;li&gt;&lt;strong&gt;Vous inscrire en ligne&lt;/strong&gt; – Suivez les étapes indiquées dans le guide d’adhésion. Pendant que vous effectuez votre adhésion en ligne, vous passerez par les étapes 2, 3 et 4 ci-dessous.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Choisir votre niveau de cotisation au régime CD&lt;/strong&gt; – Si vous ne faites aucune sélection, votre taux de cotisation par défaut sera le taux minimum (3 %). Vous pouvez choisir de verser une cotisation égale à 3 %, 4 %, 5 %, 6 %, 7 % ou 8 % de votre revenu et la Société versera une cotisation de contrepartie de 100 %. Toutefois, pour les vice-présidents et les directeurs généraux qui choisissent de cotiser 8 %, la contribution de contrepartie de la Société sera de 125 %.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Sélectionner vos options de placements&lt;/strong&gt; – Si vous ne faites aucune sélection, l’option par défaut s’appliquera, ce qui n’est pas nécessairement ce qui vous convient le mieux. Pour le régime CD, le système tiendra pour acquis que vous souhaitez prendre votre retraite à l’âge de 65 ans, et pour le RRCCS, vos cotisations seront investies dans le marché monétaire canadien, ce qui n’est pas nécessairement votre intention.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Désigner un bénéficiaire&lt;/strong&gt;  – Cela fait partie du processus d’adhésion décrit dans le guide d’adhésion.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Déterminer si vous souhaitez adhérer au REER collectif et au CELI collectif d’Air Canada&lt;/strong&gt; – En plus du régime CD, vous pouvez également cotiser au REER collectif et au CELI collectif. La participation au REER collectif et au CELI collectif est facultative, et le guide d’adhésion contient des détails sur chacune de ces polices.&lt;/li&gt;
+&lt;/ol&gt;</value>
+  </data>
+  <data name="Pension_CALDA_list1" xml:space="preserve">
+    <value>&lt;ol class="stylish"&gt;
+    &lt;li&gt;&lt;strong&gt;Vous inscrire en ligne&lt;/strong&gt; – Suivez les étapes indiquées dans le guide d’adhésion. Pendant que vous effectuez votre adhésion en ligne, vous passerez par les étapes 2, 3 et 4 ci-dessous.&lt;/li&gt;
+    &lt;li&gt;
+        &lt;p&gt;&lt;strong&gt;Choisir votre niveau de cotisation au régime CD&lt;/strong&gt; – Si vous ne faites aucune sélection, votre taux de cotisation par défaut sera le taux minimum (3 %).&lt;/p&gt;
+        &lt;p&gt;
+            &lt;strong&gt;Taux de cotisation&lt;/strong&gt;&lt;br/&gt;
+            Vous pouvez choisir de verser une cotisation égale à 3 %, 4 %, 5 % ou 6 % de votre revenu, et voici la cotisation que la Société versera en fonction de vos années de service continu :
+        &lt;/p&gt;
+        &lt;table&gt;
+            &lt;th colspan="2&gt;"&gt;Cotisation de contrepartie de la Société (correspondant à un pourcentage des cotisations salariales)&lt;/th&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Moins de 2 ans de service continu&lt;/td&gt;
+                &lt;td&gt;100 %&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Entre 2 et 5 ans de service continu&lt;/td&gt;
+                &lt;td&gt;137,5 %&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Entre 5 et 35 ans de service continu&lt;/td&gt;
+                &lt;td&gt;175 %&lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/table&gt;
+    &lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Sélectionner vos options de placements&lt;/strong&gt; – Si vous ne faites aucune sélection, l’option par défaut s’appliquera, ce qui n’est pas nécessairement ce qui vous convient le mieux. Le système tiendra pour acquis que vous souhaitez prendre votre retraite à l'âge de 65 ans, ce qui n’est pas nécessairement votre intention.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Désigner un bénéficiaire&lt;/strong&gt; – Cela fait partie du processus d’adhésion décrit dans le guide d’adhésion.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Déterminer si vous souhaitez exclure vos revenus provenant d’heures supplémentaires de vos gains ouvrant droit à pension&lt;/strong&gt; – Cette décision s’appliquera pour toute votre carrière à Air Canada. Si vous souhaitez exclure vos revenus provenant d’heures supplémentaires de vos gains ouvrant droit à pension, vous n’avez qu’à signer et à retourner le &lt;a href="/Document/PensionBulletinCALDAPage" target="_blank"&gt;formulaire&lt;/a&gt; joint au courriel envoyé par Manuvie. L’adresse de retour est indiquée sur le formulaire.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Déterminer si vous souhaitez adhérer au REER collectif et au CELI collectif d’Air Canada&lt;/strong&gt; – En plus du régime CD, vous pouvez également cotiser au REER collectif et au CELI collectif. La participation au REER collectif et au CELI collectif est facultative, et le guide d’adhésion contient des détails sur chacune de ces polices.&lt;/li&gt;
+&lt;/ol&gt;</value>
+  </data>
+  <data name="Pension_CALDA_list2_header" xml:space="preserve">
+    <value>&lt;b&gt;Où puis-je trouver des renseignements supplémentaires sur mon programme de retraite?&lt;/b&gt;</value>
+  </data>
+  <data name="Pension_CALDA_list2_questions" xml:space="preserve">
+    <value>&lt;b&gt;Des questions?&lt;/b&gt;
+&lt;p&gt; Vous pouvez communiquer avec Manuvie par téléphone au {0} pour toute question que vous pourriez avoir.&lt;/p&gt;
+&lt;p&gt;En tout temps, vous pouvez également bénéficier de consultations &lt;strong&gt;gratuites&lt;/strong&gt; avec un conseiller financier certifié de Manuvie. Ce service est appelé BienPlanifier et est accessible à tous les employés d’Air Canada. Les détails sont fournis dans le guide d’adhésion.&lt;/p&gt;</value>
+  </data>
+  <data name="Pension_CALDA_list2_summary" xml:space="preserve">
+    <value>Vous pouvez également obtenir un résumé des caractéristiques de votre programme de retraite en cliquant ici.</value>
+  </data>
+  <data name="Pension_CALDA_list2_summary_link_title" xml:space="preserve">
+    <value>Résumé</value>
+  </data>
+  <data name="Pension_CALDA_list2_website" xml:space="preserve">
+    <value>Une fois que vous êtes inscrit, nous vous encourageons à naviguer dans le site Web de Manuvie, accessible par &lt;strong&gt;Connex RH &gt; Retraite &gt; Comptes CD / REER / CELI (Manuvie)&lt;/strong&gt;. De nombreuses fonctionnalités vous sont offertes dans ce site Web.</value>
+  </data>
+  <data name="Pension_CALDA_message" xml:space="preserve">
+    <value>Veuillez annoter votre calendrier pour vous assurer d’avoir reçu la trousse par courriel de la part de Manuvie. Si, dans le mois suivant la date de votre embauche, vous n’avez pas reçu le courriel de Manuvie, veuillez communiquer avec l’entreprise au {0}. Nous vous invitons à revenir à cette liste de contrôle une fois que vous avez reçu votre guide d’adhésion par courriel de la part de Manuvie pour vous assurer d’avoir effectué toutes les étapes ci-dessus.</value>
+  </data>
+  <data name="Pension_CALDA_p1" xml:space="preserve">
+    <value>&lt;p&gt;Dès le premier jour à votre poste de régulateur de vol, vous adhérerez au volet à cotisations déterminées (CD) du &lt;em&gt;Régime de retraite d’Air Canada – Régulateurs de vols&lt;/em&gt; (régime CD). Vous pouvez également adhérer au REER collectif et au CELI collectif. Bien que la participation au régime CD soit obligatoire, la participation au REER collectif et au CELI collectif est facultative. Le programme de retraite d'Air Canada est administré par Manuvie.&lt;/p&gt;
+&lt;p&gt;Vous devez jouer un rôle actif dans la planification de votre retraite en sélectionnant un niveau de cotisation et en décidant comment vous voulez que votre argent soit investi. La Société versera au régime CD une cotisation équivalente à la vôtre : plus vous cotisez, plus la Société cotisera. Au moment de votre départ d'Air Canada (ou en tout temps pour le REER collectif et le CELI collectif) vous aurez droit à la valeur totale que vous aurez accumulée dans votre compte pour chacune des polices.&lt;/p&gt;
+&lt;b&gt;Mesures importantes requises de votre part&lt;/b&gt;
+&lt;p&gt;Environ trois ou quatre semaines après la date de votre embauche, Manuvie vous enverra à votre adresse électronique d’Air Canada un guide d'adhésion pour le programme de retraite, ainsi qu’un formulaire vous permettant d’exclure vos revenus provenant d’heures supplémentaires de vos gains ouvrant droit à pension. &lt;strong&gt;Après avoir reçu ce courriel comportant votre guide d’adhésion, veuillez faire ce qui suit :&lt;/strong&gt;&lt;/p&gt;</value>
+  </data>
+  <data name="Pension_CALDA_title" xml:space="preserve">
+    <value>Programme de retraite</value>
+  </data>
+  <data name="Pension_CAWCAICFO_header" xml:space="preserve">
+    <value>&lt;b&gt;Où puis-je trouver des renseignements supplémentaires sur mon programme de retraite?&lt;/b&gt;</value>
+  </data>
+  <data name="Pension_CAWCAICFO_link_title" xml:space="preserve">
+    <value>Résumé</value>
+  </data>
+  <data name="Pension_CAWCAICFO_list1" xml:space="preserve">
+    <value>&lt;ol class="stylish"&gt;
+    &lt;li&gt;&lt;strong&gt;Vous inscrire en ligne&lt;/strong&gt; (volet CD) – Suivez les étapes indiquées dans le guide d’adhésion. Pendant que vous effectuez votre adhésion en ligne, vous passerez par les étapes 2, 3 et 4 ci-dessous.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Choisir votre niveau de cotisation&lt;/strong&gt; (volet CD) – Si vous ne faites aucune sélection, votre taux de cotisation par défaut sera le taux minimum (exception: pour les agents – Ventes et Service clientèle qui ne sont pas représentés par le syndicat d’Aéroplan, le taux par défaut sera toujours le taux maximum).&lt;/li&gt;
+&lt;b&gt;Taux de cotisation&lt;/b&gt;
+&lt;p&gt;Il s’agit du niveau des cotisations pour les deux volets. Tel que mentionné ci-dessus, le taux par défaut des cotisations salariales au volet CD (c.-à-d. si vous ne faites aucune sélection) est toujours le taux minimum (exception: pour les agents – Ventes et Service clientèle qui ne sont pas représentés par le syndicat d’Aéroplan, le taux par défaut sera toujours le taux maximum) :&lt;/p&gt;
+ &lt;table class="table table-bordered" style="width: 100%;"&gt;
+		
+		&lt;colgroup&gt;
+        &lt;col style="width: 30%;"&gt;
+        &lt;col style="width: 15%;"&gt;
+        &lt;col style="width: 20%;"&gt;
+        &lt;col style="width: 30%;"&gt;
+    &lt;/colgroup&gt;
+			&lt;tr&gt;
+			&lt;td&gt;&lt;/td&gt;
+			&lt;th colspan="2" align="center"&gt;Cotisations salariales&lt;/th&gt;
+			&lt;th&gt;Cotisation de contrepartie de la Société (correspondant à un pourcentage des cotisations salariales)&lt;/th&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+			&lt;td&gt;&lt;/td&gt;
+			&lt;td&gt;Volet PD&lt;/td&gt;
+			&lt;td&gt;Volet CD&lt;/td&gt;
+			&lt;td&gt;Volet CD&lt;/td&gt;
+			&lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Moins de 2 ans de service continu&lt;/td&gt;
+                &lt;td&gt;2%&lt;/td&gt;
+				&lt;td&gt;1.5% or 2%&lt;/td&gt;
+				&lt;td&gt;100%&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Entre 2 et 5 ans de service continu&lt;/td&gt;
+                &lt;td&gt;2%&lt;/td&gt;
+				&lt;td&gt;1.5% or 2%&lt;/td&gt;
+				&lt;td&gt;137.5%&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Entre 5 et 15 ans de service continu&lt;/td&gt;
+                &lt;td&gt;2.5%&lt;/td&gt;
+				&lt;td&gt;1.5%, 2% or 2.5%&lt;/td&gt;
+				&lt;td&gt;175%&lt;/td&gt;
+				
+            &lt;/tr&gt;
+			&lt;tr&gt;
+                &lt;td&gt;Entre 15 et 35 ans de service continu&lt;/td&gt;
+                &lt;td&gt;3%&lt;/td&gt;
+				&lt;td&gt;1.5%, 2%, 2.5% or 3%&lt;/td&gt;
+				&lt;td&gt;175%&lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/table&gt;
+		&lt;br/&gt;
+    &lt;li&gt;&lt;strong&gt;Sélectionner vos options de placements &lt;/strong&gt; (volet CD) – Si vous ne faites aucune sélection, l’option par défaut s’appliquera, ce qui n’est pas nécessairement ce qui vous convient le mieux. Le système assumera également que vous souhaitez prendre votre retraite à 65 ans, ce qui n’est pas nécessairement votre intention.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Désigner un bénéficiaire du régime de retraite &lt;/strong&gt; (volets PD et CD).  
+ &lt;p&gt; &lt;span  class="h4"&gt;&amp;#x2022;&lt;/span&gt; Dans le cas du volet CD, cette étape fait partie du processus d’adhésion décrit dans le guide d’adhésion. &lt;/p&gt;
+ &lt;p&gt; &lt;span  class="h4"&gt;&amp;#x2022;&lt;/span&gt; Dans le cas du volet PD, vous pouvez effectuer cette étape quelques jours après la date de votre embauche dans &lt;em&gt;Connex RH &gt; Retraite &gt; Régime PD (Alight) &gt; Désigner un bénéficiaire.&lt;/em&gt;&lt;/p&gt;
+
+&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Déterminer si vous souhaitez exclure vos revenus provenant d’heures supplémentaires de vos gains ouvrant droit à pension&lt;/strong&gt; (volets PD et CD) – Cette décision s’appliquera tout au long de votre carrière à Air Canada. Si vous souhaitez exclure vos revenus provenant d’heures supplémentaires de vos gains ouvrant droit à pension, vous n’avez qu’à signer et à retourner le &lt;a href="/Document/PensionBulletinCAWCAICFOPage" target="_blank"&gt;formulaire&lt;/a&gt; joint au courriel envoyé par Manuvie. L’adresse de retour est indiquée sur le formulaire.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Déterminer si vous souhaitez adhérer au REER collectif et au CELI collectif d’Air Canada&lt;/strong&gt;– En plus du régime hybride, vous pouvez également cotiser au REER collectif et au CELI collectif d’Air Canada. La participation au REER collectif et au CELI collectif est facultative, et le guide d’adhésion contient des détails sur chacune de ces polices.&lt;/li&gt;
+&lt;/ol&gt;</value>
+  </data>
+  <data name="Pension_CAWCAICFO_list2_questions" xml:space="preserve">
+    <value>&lt;b&gt;Des questions?&lt;/b&gt;
+&lt;p&gt;Vous pouvez communiquer avec Alight au 1 855 354-6943 pour toute question au sujet du volet PD et avec Manuvie au {0} pour le volet CD, le REER collectif et le CELI collectif.&lt;/p&gt;
+&lt;p&gt;En tout temps, vous pouvez également bénéficier de consultations &lt;strong&gt;gratuites&lt;/strong&gt; avec un conseiller financier certifié de Manuvie. Ce service est appelé BienPlanifier et est accessible à tous les employés d’Air Canada. Les détails sont fournis dans le guide d’adhésion.&lt;/p&gt;</value>
+  </data>
+  <data name="Pension_CAWCAICFO_message" xml:space="preserve">
+    <value>Veuillez annoter votre calendrier pour vous assurer d’avoir reçu la trousse par courriel de la part de Manuvie. Si, dans le mois suivant la date de votre embauche, vous n’avez pas reçu le courriel de Manuvie, veuillez communiquer avec l’entreprise au {0}. Nous vous invitons à revenir à cette liste de contrôle une fois que vous avez reçu votre guide d’adhésion par courriel de la part de Manuvie pour vous assurer d’avoir effectué toutes les étapes ci-dessus.</value>
+  </data>
+  <data name="Pension_CAWCAICFO_p1" xml:space="preserve">
+    <value>&lt;p&gt;Dès votre première journée comme employé représenté par Unifor, vous adhérerez au régime hybride du  &lt;em&gt;Régime de retraite d’Air Canada – Préposés à l’Affectation et agents – Ventes et Service clientèle, &lt;/em&gt; qui comprend un volet à prestations déterminées (PD) et un volet à cotisations déterminées (CD). Vous pouvez également adhérer au REER collectif et au CELI collectif. Bien que la participation au régime hybride soit obligatoire, la participation au REER collectif et au CELI collectif est facultative. Chaque volet est géré séparément, et vous aurez la possibilité de choisir certains de vos investissements. Le volet PD est administré par Alight, tandis que le volet CD, le REER collectif et le CELI collectif est administré par Manuvie.&lt;/p&gt;
+&lt;p&gt;Dans le cadre du volet PD, vous bénéficierez d’une rente mensuelle viagère à la retraite, calculée à l’aide d’une formule préétablie qui utilise la moyenne des 36 mois consécutifs où les gains annuels ouvrant droit à pension ont été les plus élevés et vos années de service validable. &lt;/p&gt;
+&lt;p&gt;Dans le cadre du volet CD, du REER collectif et du CELI collectif, vous devez jouer un rôle actif dans la planification de votre retraite en sélectionnant un niveau de cotisation et en décidant comment vous voulez que votre argent soit investi. La Société versera au régime CD une cotisation équivalente à la vôtre : plus vous cotisez, plus la Société cotisera. Au moment de votre départ d’Air Canada (ou en tout temps pour le REER collectif et le CELI collectif), vous aurez droit à la valeur totale que vous aurez accumulée dans votre compte pour chacune des polices, en plus des prestations de retraite du volet PD.&lt;/p&gt;
+&lt;b&gt;Mesures importantes requises de votre part&lt;/b&gt;
+&lt;p&gt;Environ trois ou quatre semaines après la date de votre embauche, Manuvie vous enverra à votre adresse électronique d’Air Canada un guide d'adhésion pour le volet CD, le REER collectif et le CELI collectif, ainsi qu’un formulaire vous permettant d’exclure vos revenus provenant d’heures supplémentaires de vos gains ouvrant droit à pension. &lt;strong&gt;Après avoir reçu ce courriel comportant votre guide d’adhésion, veuillez faire ce qui suit :&lt;/strong&gt;&lt;/p&gt;</value>
+  </data>
+  <data name="Pension_CAWCAICFO_summary" xml:space="preserve">
+    <value>Vous pouvez également obtenir un résumé des caractéristiques de votre programme de retraite en cliquant ici.</value>
+  </data>
+  <data name="Pension_CAWCAICFO_title" xml:space="preserve">
+    <value>Programme de retraite</value>
+  </data>
+  <data name="Pension_CAWCAICFO_website" xml:space="preserve">
+    <value>Une fois que vous êtes inscrit, nous vous encourageons à naviguer dans le site Web du fournisseur de chaque régime de retraite, accessible par &lt;em&gt; Connex RH &gt; Retraite &gt; Régime PD (Alight) pour le volet PD et par Connex RH &gt; Retraite &gt; Comptes CD / REER / CELI (Manuvie)&lt;/em&gt; pour le volet CD, le REER collectif et le CELI collectif. Vous avez accès à de nombreuses fonctionnalités dans les deux sites Web, notamment un guide de l’employé qui définit certains régimes de retraite et explique la façon dont une rente mensuelle est calculée dans le cadre du volet PD. Ce guide est accessible par &lt;em&gt;Connex RH &gt; Retraite &gt; Régime PD (Alight) &gt; Renseignements sur le régime &gt; Régime de retraite d’Air Canada – Préposés à l’Affectation et agents – Ventes et Service clientèle – Volet hybride – Brochure de l’employé.&lt;/em&gt;</value>
+  </data>
+  <data name="Pension_CUP_header" xml:space="preserve">
+    <value>&lt;b&gt;Où puis-je trouver des renseignements supplémentaires sur mon régime de retraite?&lt;/b&gt;</value>
+  </data>
+  <data name="Pension_CUP_link_title" xml:space="preserve">
+    <value>ici</value>
+  </data>
+  <data name="Pension_CUP_list1" xml:space="preserve">
+    <value>&lt;ol class="stylish"&gt;
+    &lt;li&gt;&lt;strong&gt;Vous inscrire en ligne&lt;/strong&gt; (volet CD) – Suivez les étapes indiquées dans le guide d’adhésion. Pendant que vous effectuez votre adhésion en ligne, vous passerez par les étapes 2, 3 et 4 ci-dessous.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Choisir votre niveau de cotisation&lt;/strong&gt; (volet CD) – Si vous ne faites aucune sélection, votre taux de cotisation par défaut sera le taux minimum.&lt;/li&gt;
+&lt;b&gt;Taux de cotisation&lt;/b&gt;
+&lt;p&gt;Il s’agit du niveau des cotisations pour les deux volets. Tel que mentionné ci-dessus, le taux par défaut des cotisations salariales au volet CD (c.-à-d. si vous ne faites aucune sélection) est toujours le taux minimum:&lt;/p&gt;
+ &lt;table class="table table-bordered"  style="width: 100%;"&gt;
+		
+		&lt;colgroup&gt;
+        &lt;col style="width: 30%;"&gt;
+        &lt;col style="width: 15%;"&gt;
+        &lt;col style="width: 20%;"&gt;
+        &lt;col style="width: 30%;"&gt;
+    &lt;/colgroup&gt;
+			&lt;tr&gt;
+			&lt;td&gt;&lt;/td&gt;
+			&lt;th colspan="2" align="center"&gt;Cotisations salariales&lt;/th&gt;
+			&lt;th&gt;Cotisation de contrepartie de la Société (correspondant à un pourcentage des cotisations salariales)&lt;/th&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+			&lt;td&gt;&lt;/td&gt;
+			&lt;td&gt;Volet PD&lt;/td&gt;
+			&lt;td&gt;Volet CD&lt;/td&gt;
+			&lt;td&gt;Volet CD&lt;/td&gt;
+			&lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Moins de 2 ans de service continu&lt;/td&gt;
+                &lt;td&gt;2%&lt;/td&gt;
+				&lt;td&gt;1.5% or 2%&lt;/td&gt;
+				&lt;td&gt;100%&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Entre 2 et 5 ans de service continu&lt;/td&gt;
+                &lt;td&gt;2%&lt;/td&gt;
+				&lt;td&gt;1.5% or 2%&lt;/td&gt;
+				&lt;td&gt;137.5%&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Entre 5 et 15 ans de service continu&lt;/td&gt;
+                &lt;td&gt;2.5%&lt;/td&gt;
+				&lt;td&gt;1.5%, 2% or 2.5%&lt;/td&gt;
+				&lt;td&gt;175%&lt;/td&gt;
+				
+            &lt;/tr&gt;
+			&lt;tr&gt;
+                &lt;td&gt;Entre 15 et 35 ans de service continu&lt;/td&gt;
+                &lt;td&gt;3%&lt;/td&gt;
+				&lt;td&gt;1.5%, 2%, 2.5% or 3%&lt;/td&gt;
+				&lt;td&gt;175%&lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/table&gt;
+		&lt;br/&gt;
+    &lt;li&gt;&lt;strong&gt;Sélectionner vos options de placements &lt;/strong&gt; (volet CD) – Si vous ne faites aucune sélection, l’option par défaut s’appliquera, ce qui n’est pas nécessairement ce qui vous convient le mieux. Le système assumera également que vous souhaitez prendre votre retraite à 65 ans, ce qui n’est pas nécessairement votre intention.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Désigner un bénéficiaire&lt;/strong&gt; (volets PD et CD).  
+ &lt;p&gt; &lt;span  class="h4"&gt;&amp;#x2022;&lt;/span&gt; Dans le cas du volet CD, cette étape fait partie du processus d’adhésion décrit dans le guide d’adhésion. &lt;/p&gt;
+ &lt;p&gt; &lt;span  class="h4"&gt;&amp;#x2022;&lt;/span&gt; Dans le cas du volet PD, vous pouvez effectuer cette étape quelques jours après la date de votre embauche dans &lt;em&gt;Connex RH &gt; Retraite &gt; Régime PD (Alight) &gt; Désigner un bénéficiaire.&lt;/em&gt;&lt;/p&gt;
+&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Déterminer si vous souhaitez adhérer au REER collectif et au CELI collectif d’Air Canada-&lt;/strong&gt;  En plus du régime hybride, vous pouvez également cotiser au REER collectif et au CELI collectif d’Air Canada. La participation au REER collectif et au CELI collectif est facultative, et le guide d’adhésion contient des détails sur chacun de ces polices.&lt;/li&gt;
+    
+&lt;/ol&gt;</value>
+  </data>
+  <data name="Pension_CUP_list2_questions" xml:space="preserve">
+    <value>&lt;b&gt;Des questions?&lt;/b&gt;
+&lt;p&gt;Vous pouvez communiquer avec Alight au 1 855 354-6943 pour toute question au sujet du volet PD et avec Manuvie au {0} pour le volet CD, le REER collectif et le CELI collectif.&lt;/p&gt;
+&lt;p&gt;En tout temps, vous pouvez également bénéficier de consultations &lt;strong&gt;gratuites&lt;/strong&gt; avec un conseiller financier certifié de Manuvie. Ce service est appelé BienPlanifier et est accessible à tous les employés d’Air Canada. Les détails sont fournis dans le guide d’adhésion.&lt;/p&gt;</value>
+  </data>
+  <data name="Pension_CUP_message" xml:space="preserve">
+    <value>Veuillez annoter votre calendrier pour vous assurer d’avoir reçu la trousse par courriel de la part de Manuvie. Si, dans le mois suivant la date de votre embauche, vous n’avez pas reçu le courriel de Manuvie, veuillez communiquer avec l’entreprise au {0}. Nous vous invitons à revenir à cette liste de contrôle une fois que vous avez reçu votre guide d’adhésion par courriel de la part de Manuvie pour vous assurer d’avoir effectué toutes les étapes ci-dessus.</value>
+  </data>
+  <data name="Pension_CUP_p1" xml:space="preserve">
+    <value>&lt;p&gt;Dès votre premier jour de travail comme agent de bord, vous adhérerez au régime hybride du &lt;em&gt;Régime de retraite des employés d’Air Canada représentés par le SCFP&lt;/em&gt;, qui comprend un volet à prestations déterminées (PD) et un volet à cotisations déterminées (CD). Vous pouvez également adhérer au REER collectif et au CELI collectif. Bien que la participation au régime hybride soit obligatoire, la participation au REER collectif et au CELI collectif est facultative. Chaque volet est géré séparément, et vous aurez la possibilité de choisir certains de vos investissements. Le volet PD est administré par Alight, tandis que le volet CD, le REER collectif et le CELI collectif est administré par Manuvie.&lt;/p&gt;
+&lt;p&gt;Dans le cadre du volet PD, vous bénéficierez d’une rente mensuelle viagère à la retraite, calculée à l’aide d’une formule préétablie qui utilise la moyenne des 36 mois consécutifs où les gains annuels ouvrant droit à pension ont été les plus élevés et vos années de service validable.&lt;/p&gt;
+&lt;p&gt;Dans le cadre du volet CD, du REER collectif et du CELI collectif, vous devez jouer un rôle actif dans la planification de votre retraite en sélectionnant un niveau de cotisation et en décidant comment vous voulez que votre argent soit investi. La Société versera au régime CD une cotisation équivalente à la vôtre : plus vous cotisez, plus la Société cotisera. Au moment de votre départ d’Air Canada (ou en tout temps pour le REER collectif et le CELI collectif), vous aurez droit à la valeur totale que vous aurez accumulée dans votre compte pour chacune des polices, en plus des prestations de retraite du volet PD.&lt;/p&gt;
+&lt;b&gt;Mesures importantes requises de votre part&lt;/b&gt;
+&lt;p&gt;Mesures importantes requises de votre part
+
+Environ trois ou quatre semaines après la date de votre embauche, Manuvie vous enverra à votre adresse électronique d’Air Canada un guide d'adhésion pour le volet CD, le REER collectif et le CELI collectif.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Après avoir reçu ce courriel comportant votre guide d’adhésion, veuillez faire ce qui suit :&lt;/strong&gt;&lt;/p&gt;</value>
+  </data>
+  <data name="Pension_CUP_summary" xml:space="preserve">
+    <value>Vous pouvez également obtenir un résumé des caractéristiques de votre régime de retraite en cliquant</value>
+  </data>
+  <data name="Pension_CUP_title" xml:space="preserve">
+    <value>Programme de retraite</value>
+  </data>
+  <data name="Pension_CUP_website" xml:space="preserve">
+    <value>Une fois que vous êtes inscrit, nous vous encourageons à naviguer dans le site Web du fournisseur de chaque régime de retraite, accessible par &lt;em&gt;Connex RH &gt; Retraite &gt; Régime PD (Alight) &lt;/em&gt;pour le volet PD et par &lt;em&gt;Connex RH &gt; Retraite &gt; Comptes CD / REER / CELI (Manuvie)&lt;/em&gt; pour le volet CD, le REER collectif et le CELI collectif. Vous avez accès à de nombreuses fonctionnalités dans les deux sites Web, notamment un guide de l’employé qui définit certains régimes de retraite et explique la façon dont une rente mensuelle est calculée dans le cadre du volet PD. Ce guide est accessible par&lt;em&gt; Connex RH &gt; Retraite &gt; Régime PD (Alight) &gt; Renseignements sur le régime &gt; Régime de retraite d’Air Canada – Composante hybride.&lt;/em&gt;</value>
+  </data>
+  <data name="Manulife_phone_number" xml:space="preserve">
+    <value>1 888 388-3288</value>
+  </data>
+  <data name="Manulife_phone_number-lp" xml:space="preserve">
+    <value>1 866 222-6268</value>
+  </data>
+  <data name="Pension_CAE_header" xml:space="preserve">
+    <value>&lt;b&gt;Où puis-je trouver des renseignements supplémentaires sur mon régime de retraite?&lt;/b&gt;</value>
+  </data>
+  <data name="Pension_CAE_link_title" xml:space="preserve">
+    <value>ici</value>
+  </data>
+  <data name="Pension_CAE_list1" xml:space="preserve">
+    <value>&lt;ol class="stylish"&gt;
+    &lt;li&gt;&lt;strong&gt;Vous inscrire en ligne&lt;/strong&gt; (volet CD) – Suivez les étapes indiquées dans le guide d’adhésion. Pendant que vous effectuez votre adhésion en ligne, vous passerez par les étapes 2, 3 et 4 ci-dessous.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Choisir votre niveau de cotisation&lt;/strong&gt; (volet CD) – Si vous ne faites aucune sélection, votre taux de cotisation par défaut sera le taux minimum (exception: pour les agents – Ventes et Service clientèle qui ne sont pas représentés par le syndicat d’Aéroplan, le taux par défaut sera toujours le taux maximum).&lt;/li&gt;
+&lt;b&gt;Taux de cotisation&lt;/b&gt;
+&lt;p&gt;Il s’agit du niveau des cotisations pour les deux volets. Tel que mentionné ci-dessus, le taux par défaut des cotisations salariales au volet CD (c.-à-d. si vous ne faites aucune sélection) est toujours le taux minimum (exception: pour les agents – Ventes et Service clientèle qui ne sont pas représentés par le syndicat d’Aéroplan, le taux par défaut sera toujours le taux maximum) :&lt;/p&gt;
+ &lt;table class="table table-bordered"  style="width: 100%;"&gt;
+		
+		&lt;colgroup&gt;
+        &lt;col style="width: 30%;"&gt;
+        &lt;col style="width: 15%;"&gt;
+        &lt;col style="width: 20%;"&gt;
+        &lt;col style="width: 30%;"&gt;
+    &lt;/colgroup&gt;
+			&lt;tr&gt;
+			&lt;td&gt;&lt;/td&gt;
+			&lt;th colspan="2" align="center"&gt;Cotisations salariales&lt;/th&gt;
+			&lt;th&gt;Cotisation de contrepartie de la Société (correspondant à un pourcentage des cotisations salariales)&lt;/th&gt;
+			&lt;/tr&gt;
+			&lt;tr&gt;
+			&lt;td&gt;&lt;/td&gt;
+			&lt;td&gt;Volet PD&lt;/td&gt;
+			&lt;td&gt;Volet CD&lt;/td&gt;
+			&lt;td&gt;Volet CD&lt;/td&gt;
+			&lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Moins de 2 ans de service continu&lt;/td&gt;
+                &lt;td&gt;2%&lt;/td&gt;
+				&lt;td&gt;1.5% or 2%&lt;/td&gt;
+				&lt;td&gt;100%&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Entre 2 et 5 ans de service continu&lt;/td&gt;
+                &lt;td&gt;2%&lt;/td&gt;
+				&lt;td&gt;1.5% or 2%&lt;/td&gt;
+				&lt;td&gt;137.5%&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Entre 5 et 15 ans de service continu&lt;/td&gt;
+                &lt;td&gt;2.5%&lt;/td&gt;
+				&lt;td&gt;1.5%, 2% or 2.5%&lt;/td&gt;
+				&lt;td&gt;175%&lt;/td&gt;
+				
+            &lt;/tr&gt;
+			&lt;tr&gt;
+                &lt;td&gt;Entre 15 et 35 ans de service continu&lt;/td&gt;
+                &lt;td&gt;3%&lt;/td&gt;
+				&lt;td&gt;1.5%, 2%, 2.5% or 3%&lt;/td&gt;
+				&lt;td&gt;175%&lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/table&gt;
+		&lt;br/&gt;
+    &lt;li&gt;&lt;strong&gt;Sélectionner vos options de placements &lt;/strong&gt; (volet CD) – Si vous ne faites aucune sélection, l’option par défaut s’appliquera, ce qui n’est pas nécessairement ce qui vous convient le mieux. Le système assumera également que vous souhaitez prendre votre retraite à 65 ans, ce qui n’est pas nécessairement votre intention.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Désigner un bénéficiaire&lt;/strong&gt; (volets PD et CD).  
+ &lt;p&gt; &lt;span  class="h4"&gt;&amp;#x2022;&lt;/span&gt; Dans le cas du volet CD, cette étape fait partie du processus d’adhésion décrit dans le guide d’adhésion. &lt;/p&gt;
+ &lt;p&gt; &lt;span  class="h4"&gt;&amp;#x2022;&lt;/span&gt; Dans le cas du volet PD, vous pouvez effectuer cette étape quelques jours après la date de votre embauche dans &lt;em&gt;Connex RH &gt; Retraite &gt; Régime PD (Alight) &gt; Désigner un bénéficiaire.&lt;/em&gt;&lt;/p&gt;
+&lt;/li&gt;
+ &lt;li&gt;&lt;strong&gt;Déterminer si vous souhaitez exclure vos revenus provenant d’heures supplémentaires de vos gains ouvrant droit à pension&lt;/strong&gt; (volets PD et CD) – Cette décision s’appliquera tout au long de votre carrière à Air Canada. Si vous souhaitez exclure vos revenus provenant d’heures supplémentaires de vos gains ouvrant droit à pension, vous n’avez qu’à signer et à retourner le &lt;a href="/Document/PensionBulletinCAEPage" target="_blank"&gt;formulaire&lt;/a&gt; joint au courriel envoyé par Manuvie. L’adresse de retour est indiquée sur le formulaire.&lt;/li&gt;
+    &lt;li&gt;&lt;strong&gt;Déterminer si vous souhaitez adhérer au REER collectif et au CELI collectif d’Air Canada - &lt;/strong&gt;  En plus du régime hybride, vous pouvez également cotiser au REER collectif et au CELI collectif d’Air Canada. La participation au REER collectif et au CELI collectif est facultative, et le guide d’adhésion contient des détails sur chacun de ces polices.&lt;/li&gt;
+    
+&lt;/ol&gt;</value>
+  </data>
+  <data name="Pension_CAE_list2_questions" xml:space="preserve">
+    <value>&lt;b&gt;Des questions?&lt;/b&gt;
+&lt;p&gt;Vous pouvez communiquer avec Alight au 1 855 354-6943 pour toute question au sujet du volet PD et avec Manuvie au 1 866 222-6268 pour le volet CD, le REER collectif et le CELI collectif.&lt;/p&gt;
+&lt;p&gt;En tout temps, vous pouvez également bénéficier de consultations &lt;strong&gt;gratuites&lt;/strong&gt; avec un conseiller financier certifié de Manuvie. Ce service est appelé BienPlanifier et est accessible à tous les employés d’Air Canada. Les détails sont fournis dans le guide d’adhésion.&lt;/p&gt;</value>
+  </data>
+  <data name="Pension_CAE_message" xml:space="preserve">
+    <value>Veuillez annoter votre calendrier pour vous assurer d’avoir reçu la trousse par courriel de la part de Manuvie. Si, dans le mois suivant la date de votre embauche, vous n’avez pas reçu le courriel de Manuvie, veuillez communiquer avec l’entreprise au 1 866 222-6268. Nous vous invitons à revenir à cette liste de contrôle une fois que vous avez reçu votre guide d’adhésion par courriel de la part de Manuvie pour vous assurer d’avoir effectué toutes les étapes ci-dessus.</value>
+  </data>
+  <data name="Pension_CAE_p1" xml:space="preserve">
+    <value>&lt;p&gt;Dès votre première journée comme employé représenté par Unifor, vous adhérerez au régime hybride du &lt;em&gt;Régime de retraite d’Air Canada – Préposés à l’Affectation et agents – Ventes et Service clientèle&lt;/em&gt;, qui comprend un volet à prestations déterminées (PD) et un volet à cotisations déterminées (CD). Vous pouvez également adhérer au REER collectif et au CELI collectif. Bien que la participation au régime hybride soit obligatoire, la participation au REER collectif et au CELI collectif est facultative. Chaque volet est géré séparément, et vous aurez la possibilité de choisir certains de vos investissements. Le volet PD est administré par Alight, tandis que le volet CD, le REER collectif et le CELI collectif est administré par Manuvie.&lt;/p&gt;
+&lt;p&gt;Dans le cadre du volet CD, du REER collectif et du CELI collectif, vous devez jouer un rôle actif dans la planification de votre retraite en sélectionnant un niveau de cotisation et en décidant comment vous voulez que votre argent soit investi. La Société versera au régime CD une cotisation équivalente à la vôtre : plus vous cotisez, plus la Société cotisera. Au moment de votre départ d’Air Canada (ou en tout temps pour le REER collectif et le CELI collectif), vous aurez droit à la valeur totale que vous aurez accumulée dans votre compte pour chacune des polices, en plus des prestations de retraite du volet PD.&lt;/p&gt;
+&lt;b&gt;Mesures importantes requises de votre part&lt;/b&gt;
+&lt;p&gt;Environ trois ou quatre semaines après la date de votre embauche, Manuvie vous enverra à votre adresse électronique d’Air Canada un guide d'adhésion pour le volet CD, le REER collectif et le CELI collectif, ainsi qu’un formulaire vous permettant d’exclure vos revenus provenant d’heures supplémentaires de vos gains ouvrant droit à pension&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Après avoir reçu ce courriel comportant votre guide d’adhésion, veuillez faire ce qui suit :&lt;/strong&gt;&lt;/p&gt;</value>
+  </data>
+  <data name="Pension_CAE_summary" xml:space="preserve">
+    <value>Vous pouvez également obtenir un résumé des caractéristiques de votre régime de retraite en cliquant</value>
+  </data>
+  <data name="Pension_CAE_title" xml:space="preserve">
+    <value>Programme de retraite</value>
+  </data>
+  <data name="Pension_CAE_website" xml:space="preserve">
+    <value>Une fois que vous êtes inscrit, nous vous encourageons à naviguer dans le site Web du fournisseur de chaque régime de retraite, accessible par &lt;em&gt;Connex RH &gt; Retraite &gt; Régime PD (Alight) &lt;/em&gt;pour le volet PD et par &lt;em&gt;Connex RH &gt; Retraite &gt; Comptes CD / REER / CELI (Manuvie)&lt;/em&gt; pour le volet CD, le REER collectif et le CELI collectif. Vous avez accès à de nombreuses fonctionnalités dans les deux sites Web, notamment un guide de l’employé qui définit certains régimes de retraite et explique la façon dont une rente mensuelle est calculée dans le cadre du volet PD. Ce guide est accessible par&lt;em&gt; Connex RH &gt; Retraite &gt; Régime PD (Alight) &gt; Renseignements sur le régime &gt; Régime de retraite d’Air Canada – Préposés à l’Affectation et agents – Ventes et Service clientèle – Volet hybride – Brochure de l’employé.&lt;/em&gt;</value>
+  </data>
+</root>

@@ -1,0 +1,105 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.32112.339
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{0F2309D5-D322-4810-B9C7-24011CD878BA}"
+	ProjectSection(SolutionItems) = preProject
+		.editorconfig = .editorconfig
+		NuGet.config = NuGet.config
+	EndProjectSection
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AirCanada.eHR.Onboarding.Proxy", "AirCanada.eHR.Onboarding.Proxy\AirCanada.eHR.Onboarding.Proxy.csproj", "{B1DE35B6-160D-4D06-9A34-0D35B5D1E99E}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AirCanada.eHR.Onboarding.Interfaces.Services", "AirCanada.eHR.Onboarding.Interfaces.Services\AirCanada.eHR.Onboarding.Interfaces.Services.csproj", "{74310037-36B4-4B05-AAFB-D61173635BFA}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AirCanada.eHR.Onboarding.Entities", "AirCanada.eHR.Onboarding.Entities\AirCanada.eHR.Onboarding.Entities.csproj", "{259A768D-B45F-4EB1-A5E4-A49FA2F32472}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AirCanada.eHR.Onboarding.Client", "AirCanada.eHR.Onboarding.Client\AirCanada.eHR.Onboarding.Client.csproj", "{419457EC-4B2A-4323-9124-1A95CBB4E640}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AirCanada.eHR.Onboarding.Server", "AirCanada.eHR.Onboarding.Server\AirCanada.eHR.Onboarding.Server.csproj", "{10F2C75E-0052-447C-8B01-B5673E70ACDB}"
+EndProject
+Project("{00D1A9C2-B5F0-4AF3-8072-F6C62B433612}") = "AirCanada.eHR.Onboarding.Database", "AirCanada.eHR.Onboarding.Database\AirCanada.eHR.Onboarding.Database.sqlproj", "{4E78C7D8-4527-443E-BB84-1E3601A675C2}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AirCanada.eHR.Onboarding.Data", "AirCanada.eHR.Onboarding.Data\AirCanada.eHR.Onboarding.Data.csproj", "{A11AD151-3548-40C1-B915-A1F9E5A7CDE3}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AirCanada.eHR.Onboarding.Services", "AirCanada.eHR.Onboarding.Services\AirCanada.eHR.Onboarding.Services.csproj", "{66BCC239-545B-4294-A155-F5A7B28C411F}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AirCanada.eHR.Onboarding.Interfaces.Data", "AirCanada.eHR.Onboarding.Interfaces.Data\AirCanada.eHR.Onboarding.Interfaces.Data.csproj", "{137EA6EA-8DA5-4CBA-BBAC-B4547001B479}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AirCanada.eHR.Onboarding.Tests", "AirCanada.eHR.Onboarding.Tests\AirCanada.eHR.Onboarding.Tests.csproj", "{ABD828FD-3769-4380-BC33-03BB209C67EF}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AirCanada.eHR.Onboarding.Interfaces.Proxy", "AirCanada.eHR.Onboarding.Interfaces.Proxy\AirCanada.eHR.Onboarding.Interfaces.Proxy.csproj", "{93D9839B-4FF1-405E-AD04-4C65EC4841D0}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AirCanada.eHR.Onboarding.FileStorage", "AirCanada.eHR.Onboarding.FileStorage\AirCanada.eHR.Onboarding.FileStorage.csproj", "{E6366FF8-F774-42A2-A2EE-9FA8F7845D1A}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AirCanada.eHR.Onboarding.Interfaces.FileStorage", "AirCanada.eHR.Onboarding.Interfaces.FileStorage\AirCanada.eHR.Onboarding.Interfaces.FileStorage.csproj", "{BD482284-7885-4ABF-AA82-1AEE42CE697A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B1DE35B6-160D-4D06-9A34-0D35B5D1E99E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B1DE35B6-160D-4D06-9A34-0D35B5D1E99E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B1DE35B6-160D-4D06-9A34-0D35B5D1E99E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B1DE35B6-160D-4D06-9A34-0D35B5D1E99E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{74310037-36B4-4B05-AAFB-D61173635BFA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{74310037-36B4-4B05-AAFB-D61173635BFA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{74310037-36B4-4B05-AAFB-D61173635BFA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{74310037-36B4-4B05-AAFB-D61173635BFA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{259A768D-B45F-4EB1-A5E4-A49FA2F32472}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{259A768D-B45F-4EB1-A5E4-A49FA2F32472}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{259A768D-B45F-4EB1-A5E4-A49FA2F32472}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{259A768D-B45F-4EB1-A5E4-A49FA2F32472}.Release|Any CPU.Build.0 = Release|Any CPU
+		{419457EC-4B2A-4323-9124-1A95CBB4E640}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{419457EC-4B2A-4323-9124-1A95CBB4E640}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{419457EC-4B2A-4323-9124-1A95CBB4E640}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{419457EC-4B2A-4323-9124-1A95CBB4E640}.Release|Any CPU.Build.0 = Release|Any CPU
+		{10F2C75E-0052-447C-8B01-B5673E70ACDB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{10F2C75E-0052-447C-8B01-B5673E70ACDB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{10F2C75E-0052-447C-8B01-B5673E70ACDB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{10F2C75E-0052-447C-8B01-B5673E70ACDB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4E78C7D8-4527-443E-BB84-1E3601A675C2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4E78C7D8-4527-443E-BB84-1E3601A675C2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4E78C7D8-4527-443E-BB84-1E3601A675C2}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{4E78C7D8-4527-443E-BB84-1E3601A675C2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4E78C7D8-4527-443E-BB84-1E3601A675C2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4E78C7D8-4527-443E-BB84-1E3601A675C2}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{A11AD151-3548-40C1-B915-A1F9E5A7CDE3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A11AD151-3548-40C1-B915-A1F9E5A7CDE3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A11AD151-3548-40C1-B915-A1F9E5A7CDE3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A11AD151-3548-40C1-B915-A1F9E5A7CDE3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{66BCC239-545B-4294-A155-F5A7B28C411F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{66BCC239-545B-4294-A155-F5A7B28C411F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{66BCC239-545B-4294-A155-F5A7B28C411F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{66BCC239-545B-4294-A155-F5A7B28C411F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{137EA6EA-8DA5-4CBA-BBAC-B4547001B479}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{137EA6EA-8DA5-4CBA-BBAC-B4547001B479}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{137EA6EA-8DA5-4CBA-BBAC-B4547001B479}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{137EA6EA-8DA5-4CBA-BBAC-B4547001B479}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ABD828FD-3769-4380-BC33-03BB209C67EF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ABD828FD-3769-4380-BC33-03BB209C67EF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ABD828FD-3769-4380-BC33-03BB209C67EF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ABD828FD-3769-4380-BC33-03BB209C67EF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{93D9839B-4FF1-405E-AD04-4C65EC4841D0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{93D9839B-4FF1-405E-AD04-4C65EC4841D0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{93D9839B-4FF1-405E-AD04-4C65EC4841D0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{93D9839B-4FF1-405E-AD04-4C65EC4841D0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E6366FF8-F774-42A2-A2EE-9FA8F7845D1A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E6366FF8-F774-42A2-A2EE-9FA8F7845D1A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E6366FF8-F774-42A2-A2EE-9FA8F7845D1A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E6366FF8-F774-42A2-A2EE-9FA8F7845D1A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BD482284-7885-4ABF-AA82-1AEE42CE697A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BD482284-7885-4ABF-AA82-1AEE42CE697A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BD482284-7885-4ABF-AA82-1AEE42CE697A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BD482284-7885-4ABF-AA82-1AEE42CE697A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7AA3E2B0-221E-4E87-BD96-8281A950832B}
+	EndGlobalSection
+EndGlobal

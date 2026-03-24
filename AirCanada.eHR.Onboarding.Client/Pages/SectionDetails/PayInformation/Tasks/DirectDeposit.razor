@@ -1,0 +1,31 @@
+﻿@inherits AirCanada.eHR.Onboarding.Client.Pages.ChecklistTaskDetails.ChecklistTaskBase;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.PayInformation.Resources;
+
+<EditForm Model="@ChecklistTask">
+    <TaskToComplete IsRequired="ChecklistTask.IsRequired" Title="@SectionResources.DirectDeposit_title">
+        <Checkbox>
+            <InputCheckbox type="checkbox" @bind-Value="IsComplete" />
+        </Checkbox>
+    </TaskToComplete>
+    <div class="task-content">
+        @((MarkupString)SectionResources.DirectDeposit_desc)
+        <div class="shadow-box mt-4 p-4">
+            <div class="shadow-box-content">
+                @((MarkupString)SectionResources.DirectDeposit_Instructions)
+                
+                <div class="row my-5">
+                    <img src="@SectionResources.DirectDeposit_BankingInfo_Image" class="col-md-6" />
+                    <div class="col-md-6">
+                        @((MarkupString)SectionResources.DirectDeposit_BankingInfo)
+                    </div>
+                </div>                
+
+                @((MarkupString)SectionResources.DirectDeposit_EmployeeResponsibility)
+        
+                <p class="text-center mt-4">
+                    <ExternalLink Page="@Constants.DirectDepositPage" class="btn btn-danger external-link external-site">@SectionResources.DirectDeposit_link_title</ExternalLink>
+                </p>
+            </div>
+        </div>
+    </div>
+</EditForm>

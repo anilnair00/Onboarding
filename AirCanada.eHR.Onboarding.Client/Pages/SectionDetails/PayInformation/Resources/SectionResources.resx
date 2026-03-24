@@ -1,0 +1,258 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="SectionTitle" xml:space="preserve">
+    <value>Pay information</value>
+  </data>
+  <data name="DirectDeposit_title" xml:space="preserve">
+    <value>Direct deposit</value>
+  </data>
+  <data name="DirectDeposit_desc" xml:space="preserve">
+    <value>&lt;p&gt;Click on the link herewith to provide your banking information and follow the instructions below.&lt;/p&gt;</value>
+  </data>
+  <data name="DirectDeposit_link_title" xml:space="preserve">
+    <value>Direct Deposit</value>
+  </data>
+  <data name="FederalAndProvincialTaxes_title" xml:space="preserve">
+    <value>Income taxes</value>
+  </data>
+  <data name="FederalAndProvincialTaxes_FederalTaxes_title" xml:space="preserve">
+    <value>Federal Income tax</value>
+  </data>
+  <data name="FederalAndProvincialTaxes_ProvincialTaxes_title" xml:space="preserve">
+    <value>Provincial Income tax</value>
+  </data>
+  <data name="FederalAndProvincialTaxes_FederalTaxes_desc" xml:space="preserve">
+    <value>&lt;p&gt;If you are eligible for a tax credit, you must also complete the Provincial/Territorial form (TD1).The TD1 identifies the different amounts which may be used to reduce your taxable income, should you be eligible for these amounts.&lt;/p&gt;</value>
+  </data>
+  <data name="FederalAndProvincialTaxes_ProvincialTaxes_desc" xml:space="preserve">
+    <value>&lt;p&gt;In addition to completing the Federal TD1, if you claim more than the basic personal amount, please also complete the Provincial TD1 that corresponds to your work location. If you are attending an Air Canada training at a location other than your province of work, you would complete the Provincial TD1 that corresponds to your training location. Employees working or training in Quebec must use the Revenu Québec Source Deductions Return form (TP-1015.3V).&lt;/p&gt;
+&lt;p&gt;Your provincial tax form needs to be completed only if you are entitled to a tax credit. Please note that the form to be completed must correspond to your work or training location. Find the forms you need in the following links:&lt;/p&gt;</value>
+  </data>
+  <data name="FederalAndProvincialTaxes_ProvincialTaxes_linkQuebec_title" xml:space="preserve">
+    <value>Quebec taxation site</value>
+  </data>
+  <data name="FederalAndProvincialTaxes_ProvincialTaxes_linkOtherProv_title" xml:space="preserve">
+    <value>Other provinces taxation site</value>
+  </data>
+  <data name="FederalAndProvincialTaxes_FederalTaxes_link_title" xml:space="preserve">
+    <value>Federal taxation site</value>
+  </data>
+  <data name="FederalAndProvincialTaxes_Upload" xml:space="preserve">
+    <value>Upload your tax forms </value>
+  </data>
+  <data name="FederalAndProvincialTaxes_FederalTaxes_link_href" xml:space="preserve">
+    <value />
+  </data>
+  <data name="FederalAndProvincialTaxes_ProvincialTaxes_linkQuebec_href" xml:space="preserve">
+    <value />
+  </data>
+  <data name="DirectDeposit_link_href" xml:space="preserve">
+    <value />
+  </data>
+  <data name="FederalAndProvincialTaxes_ProvincialTaxes_linkOtherProv_href" xml:space="preserve">
+    <value />
+  </data>
+  <data name="SectionWarning" xml:space="preserve">
+    <value>This section is important in order to receive your Pay information. Please ensure that all required documents are uploaded and you enter the correct information. It is your responsibility to provide your tax information prior to your first pay, otherwise the standard deductions will be taken.</value>
+  </data>
+  <data name="ViewPayStatements_title" xml:space="preserve">
+    <value>Pay statements</value>
+  </data>
+  <data name="ViewPayStatements_p1" xml:space="preserve">
+    <value>&lt;p&gt;You will have access to your pay statement through the Pay &amp; Compensation section of the HR Connex Portal.&lt;/p&gt;</value>
+  </data>
+  <data name="ViewPayStatements_link1_title" xml:space="preserve">
+    <value>HR Connex</value>
+  </data>
+  <data name="ViewPayStatements_link1_href" xml:space="preserve">
+    <value />
+  </data>
+  <data name="ViewPayStatements_p2" xml:space="preserve">
+    <value>&lt;p&gt;You can also get information on your different pay dates by opening the document here.&lt;/p&gt;</value>
+  </data>
+  <data name="ViewPayStatements_link2_title" xml:space="preserve">
+    <value>Pay dates</value>
+  </data>
+  <data name="ViewPayStatements_link2_href" xml:space="preserve">
+    <value />
+  </data>
+  <data name="TimebankManagementBankEOnly_title" xml:space="preserve">
+    <value>Timebank (mgmt band EOnly)</value>
+  </data>
+  <data name="TimebankManagementBankEOnly_link_title" xml:space="preserve">
+    <value>Timebank</value>
+  </data>
+  <data name="TimebankManagementBankEOnly_link_href" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Timebank_desc" xml:space="preserve">
+    <value>&lt;p&gt;Many Air Canada employees opt to manage their overtime and undertime via a Timebank instead of having immediate impact on their pay. If you choose to request a time bank, any overtime worked will be added to your time bank balance until you have reached the maximum number of hours limit, at which point the exceeded number of overtime hours worked will be paid out on the next paycheck. Same process applies for certain types of absences where undertime hours will be deducted from your time bank balance per default. When your time bank balance is empty, your pay will be impacted and hours will automatically be deducted from your paycheck.&lt;/p&gt;
+&lt;p&gt;Requesting a Timebank option is not mandatory and can be accessed at any time throughout your career.&lt;/p&gt;
+&lt;p&gt;To learn more about this program, you may click on the following link:&lt;/p&gt;</value>
+  </data>
+  <data name="Timebank_link_href" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Timebank_link_title" xml:space="preserve">
+    <value>link</value>
+  </data>
+  <data name="Timebank_title" xml:space="preserve">
+    <value>Timebank</value>
+  </data>
+  <data name="TimebankManagementBankEOnly_desc" xml:space="preserve">
+    <value>&lt;p&gt;Many Air Canada employees opt to manage their overtime and undertime via a Timebank instead of having immediate impact on their pay. If you choose to request a time bank, any overtime worked and approved by your Manager will be added to your time bank balance. If you wish to use the hours in your time bank to request time off, you may do so with your manager’s approval and subject to operational requirements.&lt;/p&gt;
+&lt;p&gt;The Canada Labour Code requires employers to pay overtime hours within three (3) months after the end of the pay period in which the overtime was worked. It was agreed that Air Canada would pay the balance of overtime hours at the end of each calendar year, provided that we obtain the employee’s consent, which you will need to provide when you create your timebank with the following link:&lt;/p&gt;</value>
+  </data>
+  <data name="TaxForms_FedTaxForm" xml:space="preserve">
+    <value>Federal tax forms</value>
+  </data>
+  <data name="TaxForms_ProvTaxForms" xml:space="preserve">
+    <value>Provincial tax forms</value>
+  </data>
+  <data name="TaxForms_submitSuccess" xml:space="preserve">
+    <value>Your information has been successfully submitted. If you have any questions, please contact: people.employes@aircanada.ca</value>
+  </data>
+  <data name="DirectDeposit_BankingInfo" xml:space="preserve">
+    <value>&lt;h3&gt;Banking Information&lt;/h3&gt;
+&lt;small&gt;The Bank Branch ID, Bank ID and Account Number can be obtained from your cheque. At the bottom of a cheque, there are three groups of numbers. The first group provides the cheque number, the second group contains the five digit branch ID, followed by the 3 digit bank ID, and the third group contains the account number.&lt;/small&gt;</value>
+  </data>
+  <data name="DirectDeposit_EmployeeResponsibility" xml:space="preserve">
+    <value>&lt;h3&gt;Employee's responsibility&lt;/h3&gt;
+&lt;ol&gt;
+	&lt;li class="mb-2"&gt;Ensure that the company has the correct information.&lt;/li&gt;
+	&lt;li&gt;When making changes to your bank information, always ensure that the account is not closed until a paycheque has been deposited in the new account.&lt;/li&gt;
+&lt;/ol&gt;</value>
+  </data>
+  <data name="DirectDeposit_Instructions" xml:space="preserve">
+    <value>&lt;h3&gt;Instructions on how to fill out the form:&lt;/h3&gt;
+&lt;ol class="stylish"&gt;
+	&lt;li&gt;Complete the &lt;b&gt;“Main Account”&lt;/b&gt; section with your banking information.&lt;/li&gt;
+	&lt;li&gt;If you wish to have amounts deposited in an additional account, indicate the amount or percentage under the deposit type field.&lt;/li&gt;
+	&lt;li&gt;If needed, complete the “Additional Account” section with your banking information. Once all fields have been filled out, click on &lt;b&gt;“Submit”&lt;/b&gt;.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;small&gt;&lt;strong&gt;Please note:&lt;/strong&gt; if you use two direct deposit accounts, a fee of $0.50 (plus applicable taxes RMD DEDUCTION IS NOT TAXABLE; FEE IS $0.50 FLAT) will be deducted per paycheque.&lt;/small&gt;</value>
+  </data>
+  <data name="DirectDeposit_BankingInfo_Image" xml:space="preserve">
+    <value>Images/05 payment info/image_paiment_cheque_EN.svg</value>
+  </data>
+  <data name="ViewPayStatements_CompensationImg" xml:space="preserve">
+    <value>Image_hrConnex_pay&amp;compensation@1x.png</value>
+  </data>
+</root>

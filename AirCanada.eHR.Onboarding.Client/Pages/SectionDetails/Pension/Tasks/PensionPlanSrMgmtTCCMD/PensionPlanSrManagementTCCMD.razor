@@ -1,0 +1,38 @@
+﻿@inherits AirCanada.eHR.Onboarding.Client.Pages.ChecklistTaskDetails.ChecklistTaskBase;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.Pension.Resources;
+@using AirCanada.eHR.Onboarding.Client.Helpers;
+
+<EditForm Model="@ChecklistTask">
+    <TaskToComplete IsRequired="ChecklistTask.IsRequired" Title="@SectionResources.Pension_SrManagement_TCC_title">
+        <Checkbox>
+            <InputCheckbox type="checkbox" @bind-Value="IsComplete" />
+        </Checkbox>
+    </TaskToComplete>
+    <div class="task-content">
+        @((MarkupString)SectionResources.Pension_SrManagement_TCC_p1)
+
+        @((MarkupString)SectionResources.Pension_SrManagement_TCC_MD_list1)
+
+        @((MarkupString)SectionResources.Pension_SrManagement_TCC_list2_header)
+
+        <div>
+            <div class="row align-items-center mt-2">
+                <div class="col-md-2 text-center mb-3"><img src="Images/07 pension/pension_icon_website.svg" /></div>
+                <div class="col-md-10">
+                    @((MarkupString)SectionResources.Pension_SrManagement_TCC_list2_website)
+                </div>
+            </div>
+            <div class="row align-items-center mt-2">
+                <div class="col-md-2 text-center mb-3"><img src="Images/07 pension/pension_icon_summary.svg" /></div>
+                <div class="col-md-10">
+                    @((MarkupString)SectionResources.Pension_SrManagement_TCC_list2_summary)
+                    <LocalDownloadLink Page="@(Constants.PensionSnrManagementSummaryTCCPage)" class="external-link external-site">@SectionResources.Pension_SrManagement_TCC_list2_summary_link_title</LocalDownloadLink>
+                </div>
+            </div>
+        </div>
+
+        <SaveTheDateMessage MessageText="@SectionResources.Pension_SrManagement_TCC_message" />
+
+        <AnyQuestions MessageText="@SectionResources.Pension_SrManagement_TCC_list2_questions" />
+    </div>
+</EditForm>

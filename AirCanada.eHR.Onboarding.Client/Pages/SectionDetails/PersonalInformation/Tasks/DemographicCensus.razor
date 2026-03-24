@@ -1,0 +1,21 @@
+﻿@inherits AirCanada.eHR.Onboarding.Client.Pages.ChecklistTaskDetails.ChecklistTaskBase;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.PersonalInformation.Resources;
+
+<EditForm Model="@ChecklistTask">
+    <TaskToComplete IsRequired="ChecklistTask.IsRequired" Title="@SectionResources.DemographicCensus_title">
+        <Checkbox>
+            <InputCheckbox type="checkbox" @bind-Value="IsComplete" />
+        </Checkbox>
+    </TaskToComplete>
+    <div class="task-content">
+        <img src="Images/03 Personal info/diversity_banner@1x.png" class=" img-fluid mb-4" />
+
+        @((MarkupString)SectionResources.DemographicCensus_p1)
+
+        <ExternalLink Page="@Constants.DemographicCensusPage" class="btn btn-danger external-link external-site mt-3 w-md-auto">
+            @SectionResources.DemographicCensus_btnStartSurvey
+        </ExternalLink>
+
+    </div>
+</EditForm>
+

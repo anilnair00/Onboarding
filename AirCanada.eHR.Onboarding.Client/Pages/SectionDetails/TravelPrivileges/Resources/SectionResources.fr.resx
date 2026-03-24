@@ -1,0 +1,614 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="SectionTitle" xml:space="preserve">
+    <value>Facilités de transport</value>
+  </data>
+  <data name="SectionDescription" xml:space="preserve">
+    <value>&lt;p&gt;En tant que membre du personnel d’Air Canada, une fois que vous avez accompli 6 mois (28 semaines) de service actif, vous, votre conjoint(e) ou conjoint(e) de fait, vos parents et les personnes à votre charge admissibles avez droit à des facilités de transport pour voyage personnel.&lt;/p&gt;
+
+&lt;p&gt;Si vous devez effectuer des déplacements de service, vous pourrez le faire à compter de votre deuxième jour de travail à Air Canada.&lt;/p&gt;
+
+&lt;p&gt;Les déplacements de service et les voyages personnels doivent être réservés au moyen du site des Facilités de transport, accessible à la page d’accueil du portail d’Air Canada à &lt;a target="_blank" href="https://acaeronet.aircanada.ca"&gt;acaeronet.aircanada.ca&lt;/a&gt;.&lt;/p&gt;</value>
+  </data>
+  <data name="ETSSignIn_title" xml:space="preserve">
+    <value>Configurez votre accès au site Web des Facilités de transport</value>
+  </data>
+  <data name="ETSSignIn_p1" xml:space="preserve">
+    <value>Pour configurer votre accès sécurisé à ce site Web, vous devrez créer un NIP en suivant les instructions dans le guide d’utilisation intitulé
+</value>
+  </data>
+  <data name="ETSSignIn_list" xml:space="preserve">
+    <value>&lt;ol class="stylish"&gt;
+&lt;li&gt;Allez dans Aéronet et cliquez sur Facilités de transport.&lt;/li&gt;
+&lt;li&gt;Vous serez invité à demander un NIP, qui vous sera envoyé par courriel.&lt;/li&gt;
+&lt;li&gt;Une fois que vous avez votre NIP, retournez sur la page d’accueil du portail ACaéronet  &lt;a href="https://acaeronet.aircanada.ca" target="_blank"&gt;(https://acaeronet.aircanada.ca).&lt;/a&gt;
+Sur la page d’accueil d’ACaéronet, cliquez sur le lien Nip du SFT.&lt;/li&gt;
+&lt;li&gt;Entrez votre matricule et le nouveau NIP temporaire que vous avez reçu, puis cliquez sur « Save » pour l’enregistrer. Vous devriez ensuite voir un message vous indiquant que le NIP a bien été enregistré. &lt;/li&gt;&lt;/ol&gt;</value>
+  </data>
+  <data name="ProfileFamilyMembers_message_submitted" xml:space="preserve">
+    <value>Votre état matrimonial et le nom des membres de votre famille ont été transmis avec succès. Si vous souhaitez modifier le nom des membres de votre famille, veuillez communiquer avec l’équipe des Services de voyage.</value>
+  </data>
+  <data name="ProfileFamilyMembers_message_information" xml:space="preserve">
+    <value>Dans la présente section, vous devrez fournir des documents à l’appui comme un acte de mariage, un affidavit relatif à la désignation de conjoint de fait ou un acte de naissance. Veuillez vous assurer de remplir tous ces documents (au besoin) avant de passer à cette section.</value>
+  </data>
+  <data name="ProfileFamilyMembers_familymembers_table_FN" xml:space="preserve">
+    <value>Prénom</value>
+  </data>
+  <data name="FamilyMemberType_Child" xml:space="preserve">
+    <value>Enfant</value>
+  </data>
+  <data name="FamilyMemberRelation_DAUGHTER" xml:space="preserve">
+    <value>Fille</value>
+  </data>
+  <data name="FamilyMemberType_Employee" xml:space="preserve">
+    <value>Employé</value>
+  </data>
+  <data name="FamilyMemberType_Parent" xml:space="preserve">
+    <value>Parent</value>
+  </data>
+  <data name="FamilyMemberType_Partner" xml:space="preserve">
+    <value>Partenaire</value>
+  </data>
+  <data name="FamilyMemberType_Spouse" xml:space="preserve">
+    <value>Conjoint(e)</value>
+  </data>
+  <data name="FamilyMemberRelation_CMLAW" xml:space="preserve">
+    <value>Conjoint(e) de fait</value>
+  </data>
+  <data name="FamilyMemberRelation_EMPLOYEE" xml:space="preserve">
+    <value>Employé</value>
+  </data>
+  <data name="FamilyMemberRelation_FATHER" xml:space="preserve">
+    <value>Père</value>
+  </data>
+  <data name="FamilyMemberRelation_FDAUGHTER" xml:space="preserve">
+    <value>Fille adoptive</value>
+  </data>
+  <data name="FamilyMemberRelation_FSON" xml:space="preserve">
+    <value>Fils adoptif</value>
+  </data>
+  <data name="FamilyMemberRelation_MOTHER" xml:space="preserve">
+    <value>Mère</value>
+  </data>
+  <data name="FamilyMemberRelation_NPARTNER" xml:space="preserve">
+    <value>Partenaire désigné</value>
+  </data>
+  <data name="FamilyMemberRelation_NDDAUGHTER" xml:space="preserve">
+    <value>Fille non à charge</value>
+  </data>
+  <data name="FamilyMemberRelation_NDSON" xml:space="preserve">
+    <value>Fils non à charge</value>
+  </data>
+  <data name="FamilyMemberRelation_SSPOUSE" xml:space="preserve">
+    <value>Conjoint de même sexe</value>
+  </data>
+  <data name="FamilyMemberRelation_SON" xml:space="preserve">
+    <value>Fils</value>
+  </data>
+  <data name="FamilyMemberRelation_SPOUSE" xml:space="preserve">
+    <value>Conjoint(e)</value>
+  </data>
+  <data name="FamilyMemberRelation_SCHILD" xml:space="preserve">
+    <value>Enfant d'un conjoint</value>
+  </data>
+  <data name="FamilyMemberRelation_SFATHER" xml:space="preserve">
+    <value>Beau-père</value>
+  </data>
+  <data name="FamilyMemberRelation_SMOTHER" xml:space="preserve">
+    <value>Belle-mère</value>
+  </data>
+  <data name="FamilyMemberRelation_WDAUGHTER" xml:space="preserve">
+    <value>Pupille (fille)</value>
+  </data>
+  <data name="FamilyMemberRelation_WSON" xml:space="preserve">
+    <value>Pupille (garçon)</value>
+  </data>
+  <data name="ProfileFamilyMembers_addfamilymember_modal_title" xml:space="preserve">
+    <value>Membres de la famille</value>
+  </data>
+  <data name="ProfileFamilyMembers_confirm_familymembers" xml:space="preserve">
+    <value>Si vous les confirmez, les noms des membres de votre famille suivants seront soumis. Si vous souhaitez modifier les noms des membres de votre famille plus tard, veuillez communiquer avec l’équipe des Services de voyage.</value>
+  </data>
+  <data name="ProfileFamilyMembers_confirm_nofamilymembers" xml:space="preserve">
+    <value>Vous n’avez ajouté aucun membre de votre famille. Si vous confirmez et souhaitez ajouter des membres de votre famille plus tard, veuillez communiquer avec l’équipe des Services de voyage.</value>
+  </data>
+  <data name="ProfileFamilyMembers_dependents_notice" xml:space="preserve">
+    <value>&lt;p&gt;&lt;small&gt;Veuillez noter que ce formulaire n’entraîne pas la mise à jour de vos personnes à charge admissibles dans le profil d’avantages sociaux (médicaux et dentaires). Vous devez mettre à jour votre profil sur &lt;span class="semi-bold"&gt;le site des participants de Manuvie.&lt;/span&gt;&lt;/small&gt;&lt;/p&gt;</value>
+  </data>
+  <data name="ProfileFamilyMembers_maritalstatus_header" xml:space="preserve">
+    <value>&lt;h4 class="mt-5"&gt;État matrimonial&lt;/h4&gt;
+&lt;p&gt;Veuillez sélectionner votre état matrimonial : &lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Célibataire :&lt;/b&gt; aucun document justificatif n’est requis.&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Marié :&lt;/b&gt; veuillez téléverser une copie de votre acte de mariage.&lt;/p&gt;
+&lt;p&gt;&lt;b&gt;Conjoint de fait :&lt;/b&gt; veuillez consulter le lien dans le coin supérieur droit cette section pour obtenir l’Affidavit relatif à la désignation d’un(e) conjoint(e) de fait (ACF420K)*.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;
+
+Le formulaire nécessite une signature par un commissaire à l’assermentation, un avocat ou un notaire. Une fois le formulaire signé et dûment rempli, veuillez le téléverser.&lt;/li&gt;&lt;/ul&gt;</value>
+  </data>
+  <data name="ProfileFamilyMembers_dialog_confirm_title" xml:space="preserve">
+    <value>Confirmer les membres de la famille</value>
+  </data>
+  <data name="ProfileFamilyMembers_title" xml:space="preserve">
+    <value>Profil de l’employé et membres de la famille admissibles aux facilités de transport </value>
+  </data>
+  <data name="ProfileFamilyMembers_maritalstatus_single" xml:space="preserve">
+    <value>Célibataire</value>
+  </data>
+  <data name="ProfileFamilyMembers_maritalstatus_married" xml:space="preserve">
+    <value>Marié(e)</value>
+  </data>
+  <data name="ProfileFamilyMembers_maritalstatus_commonlaw" xml:space="preserve">
+    <value>Conjoint(e) de fait</value>
+  </data>
+  <data name="ProfileFamilyMembers_maritalstatus_note" xml:space="preserve">
+    <value>* Le formulaire nécessite une signature par un commissaire à l’assermentation, un avocat ou un notaire. Une fois le formulaire signé et dûment rempli, veuillez le téléverser. </value>
+  </data>
+  <data name="ProfileFamilyMembers_familymembers_title" xml:space="preserve">
+    <value>Membres de la famille admissibles aux facilités de transport </value>
+  </data>
+  <data name="ProfileFamilyMembers_familymembers_tableheader" xml:space="preserve">
+    <value>Donnez le nom des membres de votre famille tel qu’indiqué sur leur passeport: votre conjoint, vos enfants à charge et vos parents qui pourraient être admissibles à vos facilités de transport.</value>
+  </data>
+  <data name="TravelEligibility_Title" xml:space="preserve">
+    <value>Admissibilité au voyage </value>
+  </data>
+  <data name="TravelEligibility_NewEmployee_title" xml:space="preserve">
+    <value>En tant que nouvel employé à Air Canada </value>
+  </data>
+  <data name="TravelEligibility_NewEmployee_desc" xml:space="preserve">
+    <value>&lt;p&gt;Les employés comptant six mois de service (28 semaines) sont admissibles aux facilités de transport pour eux-mêmes, leur conjoint de droit ou de fait, leurs parents et les personnes à charge admissibles. Les employés non mariés peuvent donner accès à leurs facilités de transport à un (1) partenaire de voyage. Pour connaître les conditions générales régissant ces facilités de transport, consultez la section Politiques du site Web des Facilités de transport.
+
+&lt;/p&gt;
+&lt;p&gt;Il se peut que l'on vous demande de voyager dans le cadre des affaires de l'entreprise qui sont disponibles à compter du deuxième jour de votre emploi chez Air Canada.&lt;/p&gt;
+&lt;p&gt;Les voyages d'affaires et personnels doivent être réservés sur le site Web Voyages des employés (ETS) qui se trouve sur la page d'accueil du portail d'Air Canada à l'adresse :&lt;a target="_blank" href="https://acaeronet.aircanada.ca"&gt;acaeronet.aircanada.ca&lt;/a&gt;&lt;/p&gt;
+
+&lt;div class="row my-4"&gt;
+    &lt;div class="col-md-3"&gt;
+        &lt;img src="Images/08 travel/Business travel 2.svg" alt="Déplacement de service" class="img-fluid" /&gt;
+    &lt;/div&gt;
+    &lt;div class="col-md-9"&gt;
+        &lt;p&gt;Déplacement de service (si nécessaire):&lt;/p&gt;
+        &lt;ul&gt;
+            &lt;li&gt;Places confirmées (passe avec privilège de réservation)&lt;/li&gt;
+            &lt;li&gt;Réservation sur le site Web des Facilités de transport dans les 21 jours précédant le départ&lt;/li&gt;
+            &lt;li&gt;Si les plans changent, il faut annuler le plus rapidement possible pour libérer les places&lt;/li&gt;
+        &lt;/ul&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+&lt;div class="row my-4"&gt;
+    &lt;div class="col-md-3"&gt;
+        &lt;img src="Images/08 travel/Go AC 2.svg" alt="Go AC – Confirmé" class="img-fluid" /&gt;
+    &lt;/div&gt;
+    &lt;div class="col-md-9"&gt;
+        &lt;p&gt;Go AC – Confirmé:&lt;/p&gt;
+        &lt;ul&gt;
+            &lt;li&gt;Places confirmées à prix réduit pour vous, votre famille et vos amis (voir les détails dans ETS)&lt;/li&gt;
+            &lt;li&gt;Générez les codes promotionnels sur le site Web des Facilités de transport&lt;/li&gt;
+            &lt;li&gt;Réservez à &lt;a target="_blank" href="https://aircanada.com"&gt;Air Canada&lt;/a&gt; à l’aide du code promotionnel pour obtenir la réduction&lt;/li&gt;
+        &lt;/ul&gt;
+    &lt;/div&gt;
+&lt;/div&gt;</value>
+  </data>
+  <data name="TravelEligibility_6months_title" xml:space="preserve">
+    <value>Après une période d'attente de 6 mois</value>
+  </data>
+  <data name="TravelEligibility_6months_desc" xml:space="preserve">
+    <value>&lt;p&gt;Après 6 mois (28 semaines) de votre date d'embauche chez Air Canada, vous serez admissible aux privilèges de voyage d'agrément pour vous-même et les personnes admissibles inscrites sur votre profil de voyage d'employé pour les vols exploités par Air Canada (y compris Air Canada Rouge et Air Canada Express). Une description détaillée des termes et conditions de ces privilèges se trouve sur le site des voyages des employés (ETS).&lt;/p&gt;
+&lt;p&gt;De plus, à l'issue de vingt-huit (28) semaines de service, vous aurez droit à des privilèges de voyage avec d'autres compagnies aériennes (OAL).&lt;/p&gt;
+
+&lt;div class="row my-4"&gt;
+    &lt;div class="col-md-3"&gt;
+        &lt;img src="Images/08 travel/Leisure travel 2.svg" alt="Voyage d’agrément" class="img-fluid" /&gt;
+    &lt;/div&gt;
+    &lt;div class="col-md-9"&gt;
+        &lt;p&gt;Voyage d’agrément:&lt;/p&gt;
+        &lt;ul&gt;
+            &lt;li&gt;Voyage selon disponibilités&lt;/li&gt;
+            &lt;li&gt;Inscrivez-vous pour le vol sur le site Web des Facilités de transport&lt;/li&gt;
+        &lt;/ul&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div class="row my-4"&gt;
+    &lt;div class="col-md-3"&gt;
+        &lt;img src="Images/08 travel/OAL 2.svg" alt="Voyage avec un autre transporteur" class="img-fluid" /&gt;
+    &lt;/div&gt;
+    &lt;div class="col-md-9"&gt;
+        &lt;p&gt;Voyage avec un autre transporteur:&lt;/p&gt;
+        &lt;ul&gt;
+            &lt;li&gt;Voyage selon disponibilités avec les transporteurs Star Alliance et d’autres transporteurs&lt;/li&gt;
+            &lt;li&gt;Inscrivez-vous pour le vol sur le site Web des Facilités de transport &gt; Vol &gt; Billetterie pour autre transporteur&lt;/li&gt;
+   &lt;li&gt;Vous êtes tenu de respecter en tout temps le code d’éthique, le code vestimentaire et la réglementation concernant les bagages. Pour plus amples renseignements, veuillez consulter le site Web des Facilités de transport.&lt;/li&gt;
+        &lt;/ul&gt;
+    &lt;/div&gt;
+&lt;/div&gt;</value>
+  </data>
+  <data name="TravelEligibility_Terms_title" xml:space="preserve">
+    <value>Conditions générales des facilités de transport </value>
+  </data>
+  <data name="ProfileFamilyMembers_familymembers_addmember" xml:space="preserve">
+    <value>Ajouter un membre</value>
+  </data>
+  <data name="ProfileFamilyMembers_familymembers_familymembertypes" xml:space="preserve">
+    <value>Type de membre de la famille</value>
+  </data>
+  <data name="ProfileFamilyMembers_familymembers_table_Birthcert" xml:space="preserve">
+    <value>Certificat de naissance</value>
+  </data>
+  <data name="ProfileFamilyMembers_familymembers_table_DOB" xml:space="preserve">
+    <value>Date de naissance</value>
+  </data>
+  <data name="ProfileFamilyMembers_familymembers_table_gender" xml:space="preserve">
+    <value>Sexe</value>
+  </data>
+  <data name="ProfileFamilyMembers_familymembers_table_LN" xml:space="preserve">
+    <value>Nom</value>
+  </data>
+  <data name="ProfileFamilyMembers_familymembers_table_relation" xml:space="preserve">
+    <value>Relation</value>
+  </data>
+  <data name="ProfileFamilyMembers_maritalstatus_note_link_title" xml:space="preserve">
+    <value>conjoint(e) de fait (ACF420K)*</value>
+  </data>
+  <data name="ProfileFamilyMembers_maritalstatus_upload_marriage_cert" xml:space="preserve">
+    <value>Veuillez téléverser une copie de votre acte de mariage</value>
+  </data>
+  <data name="ProfileFamilyMembers_gender_Male" xml:space="preserve">
+    <value>Homme</value>
+  </data>
+  <data name="ProfileFamilyMembers_gender_Female" xml:space="preserve">
+    <value>Femme</value>
+  </data>
+  <data name="ProfileFamilyMembers_deleteFamilyMemberMessage" xml:space="preserve">
+    <value>Voulez-vous vraiment supprimer le membre de votre famille nommé {0} ?*</value>
+  </data>
+  <data name="ProfileFamilyMembers_maritalstatus_title" xml:space="preserve">
+    <value>État matrimonial</value>
+  </data>
+  <data name="ProfileFamilyMembers_maritalstatus_setbeforecompleting" xml:space="preserve">
+    <value>Veuillez indiquer votre état matrimonial avant de réaliser cette tâche</value>
+  </data>
+  <data name="ProfileFamilyMembers_maritalstatus_marriagecert_required" xml:space="preserve">
+    <value>Vous avez indiqué être marié(e). Veuillez téléverser votre certificat de mariage</value>
+  </data>
+  <data name="ProfileFamilyMembers_maritalstatus_upload_affidavit" xml:space="preserve">
+    <value>Remplissez et téléversez l'Affidavit relatif à la désignation d’un(e) </value>
+  </data>
+  <data name="ProfileFamilyMembers_familymembers_table_MarriageCommonLaw" xml:space="preserve">
+    <value>Certificat de mariage ou formulaire de conjoint(e) de fait</value>
+  </data>
+  <data name="TravelEligibility_Terms_desc" xml:space="preserve">
+    <value>&lt;p&gt;Si vous devez effectuer des déplacements de service, vous pourrez le faire à compter de votre deuxième jour de travail à Air Canada.&lt;/p&gt;
+&lt;p&gt;Les déplacements de service et les voyages personnels doivent être réservés au moyen du site des Facilités de transport, accessible à la page d’accueil du portail d’Air Canada à &lt;a target="_blank" href="https://acaeronet.aircanada.ca"&gt;acaeronet.aircanada.ca&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Vous êtes tenu de respecter en tout temps le code d’éthique, le code vestimentaire et la réglementation concernant les bagages. Pour plus amples renseignements, veuillez consulter le site Web des Facilités de transport.&lt;/p&gt;
+&lt;p&gt;Si vous êtes curieux de voir les avantages dont vous pouvez profiter grâce aux facilités de transport, jetez un coup d’œil à l’aperçu ci-dessous!&lt;/p&gt;
+
+Nombre illimité de passes selon disponibilités en classe économique pour :
+&lt;ul&gt;
+	&lt;li&gt;Vous (priorité C2)&lt;/li&gt;
+	&lt;li&gt;Votre conjoint de droit ou de fait (priorité C2)&lt;/li&gt;
+	&lt;li&gt;Vos enfants à charge (priorité C2)&lt;/li&gt;
+	&lt;li&gt;Vos parents (priorité C3)&lt;/li&gt;
+	&lt;li&gt;Classe économique si disponible&lt;/li&gt;
+&lt;/ul&gt;
+
+Une allocation annuelle de passes avec surclassement pour :
+&lt;ul&gt;
+	&lt;li&gt;Vous&lt;/li&gt;
+	&lt;li&gt;Votre conjoint ou conjoint de fait&lt;/li&gt;
+	&lt;li&gt;Chaque enfant à charge (accompagné)&lt;/li&gt;
+	&lt;li&gt;
+		Votre partenaire désigné (accompagné)
+		&lt;ul&gt;
+			&lt;li&gt;Partenaire de voyage (accompagné)&lt;/li&gt;
+		&lt;/ul&gt;
+	&lt;/li&gt;
+	&lt;li&gt;Économique Privilège ou Classe affaires si disponible&lt;/li&gt;
+&lt;/ul&gt;
+
+Allocation annuelle de passes de voyage selon disponibilités parmi :
+&lt;ul&gt;
+	&lt;li&gt;
+		Partenaire de voyage désigné pour les employés célibataires/enfants non à charge (priorité C5)
+		&lt;ul&gt;
+			&lt;li&gt;Peut voyager seul&lt;/li&gt;
+            &lt;li&gt;Ne peut pas amener de compagnon&lt;/li&gt;
+		&lt;/ul&gt;
+	&lt;/li&gt;
+	&lt;li&gt;
+		Partenaire de voyage (priorité C2)
+		&lt;ul&gt;
+			&lt;li&gt;Ne peut pas voyager seul, doit être accompagné&lt;/li&gt;
+			&lt;li&gt;Peut voyager lorsqu’accompagné par l’employé, le conjoint ou le conjoint de fait&lt;/li&gt;
+		&lt;/ul&gt;
+	&lt;/li&gt;
+&lt;/ul&gt;</value>
+  </data>
+  <data name="ProfileFamilyMembers_maritalstatus_effectiveDate" xml:space="preserve">
+    <value>Date d’entrée en vigueur</value>
+  </data>
+  <data name="ProfileFamilyMembers_familymembers_table_MN" xml:space="preserve">
+    <value>Deuxième prénom</value>
+  </data>
+  <data name="ProfileFamilyMembers_maritalstatus_CommonLawForm_required" xml:space="preserve">
+    <value>Vous avez indiqué être conjoint(e) de fait. Veuillez téléverser votre formulaire pour les conjoints de fait.</value>
+  </data>
+  <data name="ProfileFamilyMembers_familymembers_table_EmployeeId" xml:space="preserve">
+    <value>Matricule</value>
+  </data>
+  <data name="SubmissionDate" xml:space="preserve">
+    <value>Date de soumission</value>
+  </data>
+  <data name="SubmissionSearch_title" xml:space="preserve">
+    <value>Demandes état matrimonial</value>
+  </data>
+  <data name="SubmissionStatus" xml:space="preserve">
+    <value>Statut</value>
+  </data>
+  <data name="SubmissionSearch_search_button_text" xml:space="preserve">
+    <value>Rechercher</value>
+  </data>
+  <data name="ETSSignIn_ActivatingAccessTitle" xml:space="preserve">
+    <value>&lt;b&gt;Activer l'accès à ETS:&lt;/b&gt;</value>
+  </data>
+  <data name="ETSSignIn_UserGuideTitle" xml:space="preserve">
+    <value>Création et réinitialisation du NIP – Facilités de transport – Guide d’utilisation</value>
+  </data>
+  <data name="SectionDescriptionTCC" xml:space="preserve">
+    <value>&lt;p&gt;Les employés comptant six mois de service (28 semaines) sont admissibles aux facilités de transport pour eux-mêmes, leur conjoint de droit ou de fait, leurs parents et les personnes à charge admissibles. Les employés non mariés peuvent donner accès à leurs facilités de transport à un (1) partenaire de voyage. Pour connaître les conditions générales régissant ces facilités de transport, consultez la section Politiques du site Web des Facilités de transport.&lt;/p&gt;
+
+&lt;p&gt;Si vous devez effectuer des déplacements de service, vous pourrez le faire à compter de votre deuxième jour de travail à Air Canada.&lt;/p&gt;
+
+&lt;p&gt;Les déplacements de service et les voyages personnels doivent être réservés au moyen du site des Facilités de transport, accessible à la page d’accueil du portail d’Air Canada à &lt;a target="_blank"  href="https://acaeronet.aircanada.ca"&gt;acaeronet.aircanada.ca&lt;/a&gt;.&lt;/p&gt;</value>
+  </data>
+  <data name="TravelEligibilityTcc_6months_desc" xml:space="preserve">
+    <value>&lt;p&gt;Après 6 mois (28 semaines) de votre date d'embauche chez Air Canada, vous serez admissible aux privilèges de voyage d'agrément pour vous-même et les personnes admissibles inscrites sur votre profil de voyage d'employé pour les vols exploités par Air Canada (y compris Air Canada Rouge et Air Canada Express). Une description détaillée des termes et conditions de ces privilèges se trouve sur le site des voyages des employés (ETS).&lt;/p&gt;
+&lt;p&gt;De plus, à l'issue de vingt-huit (28) semaines de service, vous aurez droit à des privilèges de voyage avec d'autres compagnies aériennes (OAL).&lt;/p&gt;
+
+&lt;div class="row my-4"&gt;
+    &lt;div class="col-md-3"&gt;
+        &lt;img src="Images/08 travel/Leisure travel 2.svg" alt="Voyage d’agrément" class="img-fluid" /&gt;
+    &lt;/div&gt;
+    &lt;div class="col-md-9"&gt;
+        &lt;p&gt;Voyage d’agrément:&lt;/p&gt;
+        &lt;ul&gt;
+            &lt;li&gt;Voyage selon disponibilités&lt;/li&gt;
+            &lt;li&gt;Inscrivez-vous pour le vol sur le site Web des Facilités de transport&lt;/li&gt;
+        &lt;/ul&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div class="row my-4"&gt;
+    &lt;div class="col-md-3"&gt;
+        &lt;img src="Images/08 travel/OAL 2.svg" alt="Voyage avec un autre transporteur" class="img-fluid" /&gt;
+    &lt;/div&gt;
+    &lt;div class="col-md-9"&gt;
+        &lt;p&gt;Voyage avec un autre transporteur:&lt;/p&gt;
+        &lt;ul&gt;
+            &lt;li&gt;Voyage selon disponibilités avec les transporteurs Star Alliance et d’autres transporteurs&lt;/li&gt;
+            &lt;li&gt;Inscrivez-vous pour le vol sur le site Web des Facilités de transport &gt; Vol &gt; Billetterie pour autre transporteur&lt;/li&gt;
+   &lt;li&gt;Vous êtes tenu de respecter en tout temps le code d’éthique, le code vestimentaire et la réglementation concernant les bagages. Pour plus amples renseignements, veuillez consulter le site Web des Facilités de transport.&lt;/li&gt;
+        &lt;/ul&gt;
+    &lt;/div&gt;
+&lt;/div&gt;</value>
+  </data>
+  <data name="TravelEligibilityTcc_6months_title" xml:space="preserve">
+    <value>Après une période d'attente de 6 mois</value>
+  </data>
+  <data name="TravelEligibilityTcc_NewEmployee_desc" xml:space="preserve">
+    <value>&lt;p&gt;Les employés comptant six mois de service (28 semaines) sont admissibles aux facilités de transport pour eux-mêmes, leur conjoint de droit ou de fait, leurs parents et les personnes à charge admissibles. Les employés non mariés peuvent donner accès à leurs facilités de transport à un (1) partenaire de voyage. Pour connaître les conditions générales régissant ces facilités de transport, consultez la section Politiques du site Web des Facilités de transport.
+
+&lt;/p&gt;
+&lt;p&gt;Il se peut que l'on vous demande de voyager dans le cadre des affaires de l'entreprise qui sont disponibles à compter du deuxième jour de votre emploi chez Air Canada.&lt;/p&gt;
+&lt;p&gt;Les voyages d'affaires et personnels doivent être réservés sur le site Web Voyages des employés (ETS) qui se trouve sur la page d'accueil du portail d'Air Canada à l'adresse :&lt;a target="_blank" href="https://acaeronet.aircanada.ca"&gt;acaeronet.aircanada.ca&lt;/a&gt;&lt;/p&gt;
+
+&lt;div class="row my-4"&gt;
+    &lt;div class="col-md-3"&gt;
+        &lt;img src="Images/08 travel/Business travel 2.svg" alt="Déplacement de service" class="img-fluid" /&gt;
+    &lt;/div&gt;
+    &lt;div class="col-md-9"&gt;
+        &lt;p&gt;Déplacement de service (si nécessaire):&lt;/p&gt;
+        &lt;ul&gt;
+            &lt;li&gt;Places confirmées (passe avec privilège de réservation)&lt;/li&gt;
+            &lt;li&gt;Réservation sur le site Web des Facilités de transport dans les 21 jours précédant le départ&lt;/li&gt;
+            &lt;li&gt;Si les plans changent, il faut annuler le plus rapidement possible pour libérer les places&lt;/li&gt;
+        &lt;/ul&gt;
+    &lt;/div&gt;
+&lt;/div&gt;
+&lt;div class="row my-4"&gt;
+    &lt;div class="col-md-3"&gt;
+        &lt;img src="Images/08 travel/Go AC 2.svg" alt="Go AC – Confirmé" class="img-fluid" /&gt;
+    &lt;/div&gt;
+    &lt;div class="col-md-9"&gt;
+        &lt;p&gt;Go AC – Confirmé:&lt;/p&gt;
+        &lt;ul&gt;
+            &lt;li&gt;Places confirmées à prix réduit pour vous, votre famille et vos amis (voir les détails dans ETS)&lt;/li&gt;
+            &lt;li&gt;Générez les codes promotionnels sur le site Web des Facilités de transport&lt;/li&gt;
+            &lt;li&gt;Réservez à &lt;a target="_blank" href="https://aircanada.com"&gt;Air Canada&lt;/a&gt; à l’aide du code promotionnel pour obtenir la réduction&lt;/li&gt;
+        &lt;/ul&gt;
+    &lt;/div&gt;
+&lt;/div&gt;</value>
+  </data>
+  <data name="TravelEligibilityTcc_NewEmployee_title" xml:space="preserve">
+    <value>En tant que nouvel employé à Air Canada </value>
+  </data>
+  <data name="TravelEligibilityTcc_Terms_desc" xml:space="preserve">
+    <value>&lt;p&gt;Si vous devez effectuer des déplacements de service, vous pourrez le faire à compter de votre deuxième jour de travail à Air Canada.&lt;/p&gt;
+&lt;p&gt;Les déplacements de service et les voyages personnels doivent être réservés au moyen du site des Facilités de transport, accessible à la page d’accueil du portail d’Air Canada à &lt;a target="_blank" href="https://acaeronet.aircanada.ca"&gt;acaeronet.aircanada.ca&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Vous êtes tenu de respecter en tout temps le code d’éthique, le code vestimentaire et la réglementation concernant les bagages. Pour plus amples renseignements, veuillez consulter le site Web des Facilités de transport.&lt;/p&gt;
+&lt;p&gt;Si vous êtes curieux de voir les avantages dont vous pouvez profiter grâce aux facilités de transport, jetez un coup d’œil à l’aperçu ci-dessous!&lt;/p&gt;
+
+Nombre illimité de passes selon disponibilités en classe économique pour :
+&lt;ul&gt;
+	&lt;li&gt;Vous (priorité C2)&lt;/li&gt;
+	&lt;li&gt;Votre conjoint de droit ou de fait (priorité C2)&lt;/li&gt;
+	&lt;li&gt;Vos enfants à charge (priorité C2)&lt;/li&gt;
+	&lt;li&gt;Vos parents (priorité C3)&lt;/li&gt;
+	&lt;li&gt;Classe économique si disponible&lt;/li&gt;
+&lt;/ul&gt;
+
+Une allocation annuelle de passes avec surclassement pour :
+&lt;ul&gt;
+	&lt;li&gt;Vous&lt;/li&gt;
+	&lt;li&gt;Votre conjoint ou conjoint de fait&lt;/li&gt;
+	&lt;li&gt;Chaque enfant à charge (accompagné)&lt;/li&gt;
+	&lt;li&gt;
+		Votre partenaire désigné (accompagné)
+		&lt;ul&gt;
+			&lt;li&gt;Partenaire de voyage (accompagné)&lt;/li&gt;
+		&lt;/ul&gt;
+	&lt;/li&gt;
+	&lt;li&gt;Économique Privilège ou Classe affaires si disponible&lt;/li&gt;
+&lt;/ul&gt;
+
+Allocation annuelle de passes de voyage selon disponibilités parmi :
+&lt;ul&gt;
+	&lt;li&gt;
+		Partenaire de voyage désigné pour les employés célibataires/enfants non à charge (priorité C5)
+		&lt;ul&gt;
+			&lt;li&gt;Peut voyager seul&lt;/li&gt;
+            &lt;li&gt;Ne peut pas amener de compagnon&lt;/li&gt;
+		&lt;/ul&gt;
+	&lt;/li&gt;
+	&lt;li&gt;
+		Partenaire de voyage (priorité C2)
+		&lt;ul&gt;
+			&lt;li&gt;Ne peut pas voyager seul, doit être accompagné&lt;/li&gt;
+			&lt;li&gt;Peut voyager lorsqu’accompagné par l’employé, le conjoint ou le conjoint de fait&lt;/li&gt;
+		&lt;/ul&gt;
+	&lt;/li&gt;
+&lt;/ul&gt;</value>
+  </data>
+  <data name="TravelEligibilityTcc_Terms_title" xml:space="preserve">
+    <value>Conditions générales des facilités de transport </value>
+  </data>
+  <data name="TravelEligibilityTcc_Title" xml:space="preserve">
+    <value>Admissibilité aux déplacements – Aperçu</value>
+  </data>
+  <data name="FamilyMemberType_NDepChild" xml:space="preserve">
+    <value>Enfants non a charge (inclus enfant non à charge (beaux-enfants))</value>
+  </data>
+  <data name="ETSSignIn_UserShortGuide" xml:space="preserve">
+    <value>Pour configurer votre accès sécurisé à ce site Web, allez dans Aéronet et cliquez sur Voyager.</value>
+  </data>
+  <data name="ETSSignIn_UserShortGuideImg" xml:space="preserve">
+    <value>ETS_aeronet_travel-fr@1x.png</value>
+  </data>
+</root>

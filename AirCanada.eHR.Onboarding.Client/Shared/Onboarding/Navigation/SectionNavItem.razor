@@ -1,0 +1,8 @@
+﻿<div class="section-nav mb-3 rounded-lg row @(IsLocked ? "section-locked" : "section-unlocked") @(IsSelected ? "section-selected" : "") @(IsSectionCompleted ? "section-completed" : "")">
+    <div class="section-onboarding-section col-11 @(IsLocked ? "section-locked" : "section-unlocked") @(IsSelected ? "section-selected" : "") @(IsSectionCompleted ? "section-completed" : "")">
+        <Section ChecklistSection="Section" IsLocked="IsLocked" />
+    </div>
+    <div class="section-right-chevron col-1 @(IsLocked ? "section-locked" : "section-unlocked") @(IsSelected ? "section-selected" : "") @(IsSectionCompleted ? "section-completed" : "")">
+        <img src="Images/00 General/section_arrow_menu.svg" />
+    </div>
+</div>

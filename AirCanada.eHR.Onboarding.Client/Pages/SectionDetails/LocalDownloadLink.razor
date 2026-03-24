@@ -1,0 +1,5 @@
+﻿@inherits Microsoft.AspNetCore.Components.Routing.NavLink;
+
+<button @attributes="@AdditionalAttributes" class="@CssClass btn btn-link" style="display: contents" target="_blank" @onclick="DownloadDocument">
+    @ChildContent
+</button>

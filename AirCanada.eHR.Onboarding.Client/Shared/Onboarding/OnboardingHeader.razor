@@ -1,0 +1,61 @@
+﻿@using AirCanada.eHR.Onboarding.Client.Resources
+@using AirCanada.eHR.Onboarding.Client.Helpers;
+
+@inject IStringLocalizer<Resource> Localizer
+
+<div class="container-fluid onboarding-header mb-5">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-8">
+                <div class="d-flex">
+                    <img class="employee-header-icon mr-3" src="Images/00 General/employee_name _icon_30x30.svg" alt="Air Canada" />
+                    <div class="d-flex flex-column">
+                        <div class="d-flex">
+                            <span class="onboarding-header-employee-name">@Resource.Hi @EmployeeName</span>
+                        </div>
+                        <span class="onboarding-header-greetings">@Resource.WelcomeToCheckList</span>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                @if (IsSmallMode)
+                {
+                    <div class="row mt-3">
+                        <div class="col-7">
+                            <div><b>@Resource.CheckListProgress</b></div>
+                            <div><small>@CompletedTasks @Resource.Of @TotalTasks @Resource.Tasks</small></div>
+                        </div>
+                        <div class="col-5">
+                            <RadzenChart>
+                                <RadzenDonutSeries Radius="35" InnerRadius="28" Data="@donutProgress" CategoryProperty="Tasks" ValueProperty="Completed">
+                                    <TitleTemplate>
+                                        <div class="rz-donut-content">
+                                            <b>@PercentProgress %</b>
+                                        </div>
+                                    </TitleTemplate>
+                                </RadzenDonutSeries>
+                                <RadzenLegend Visible="false" />
+                                <RadzenChartTooltipOptions Visible="false" />
+                            </RadzenChart>
+                        </div>
+                    </div>
+                }
+                else
+                {
+                    <div class="total-progress d-flex flex-column">
+                        <div class="d-flex justify-content-between">
+                            <div class="pt-2">@Resource.CheckListProgress</div>
+                            <div class="progress-percent">@PercentProgress %</div>
+                        </div>
+                        <div>
+                            <RadzenProgressBar Value="PercentProgress" ShowValue="false"></RadzenProgressBar>
+                        </div>
+                        <div class="align-self-end">
+                            @CompletedTasks @Resource.Of @TotalTasks @Resource.Tasks
+                        </div>
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+</div>

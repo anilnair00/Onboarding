@@ -1,0 +1,250 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="SectionTitle" xml:space="preserve">
+    <value>Governance documents</value>
+  </data>
+  <data name="ACLanguages_title" xml:space="preserve">
+    <value>Air Canada's official languages obligations</value>
+  </data>
+  <data name="ACLanguages_p1" xml:space="preserve">
+    <value>&lt;p&gt;Air Canada is committed to serving our passengers in the official language of their choice and to build an exemplary workplace respectful of Canada's linguistic duality.&lt;/p&gt;
+&lt;p&gt;Please review Air Canada's Official Languages Policy as well as our obligations and commitments to official languages to understand how they apply to your work functions and your rights at Air Canada.&lt;/p&gt;</value>
+  </data>
+  <data name="ACLanguages_message" xml:space="preserve">
+    <value>&lt;span&gt;By clicking the box of this section, &lt;b&gt;I certify I reviewed and acknowledged the Official Languages Policy and our obligations and commitments to official languages.&lt;/b&gt;&lt;/span&gt;</value>
+  </data>
+  <data name="ACLanguages_official_download_title" xml:space="preserve">
+    <value>Review Air Canada's Official Languages
+Policy</value>
+  </data>
+  <data name="PolicySuspension_title" xml:space="preserve">
+    <value>Policy Suspension</value>
+  </data>
+  <data name="PolicySuspension_p1" xml:space="preserve">
+    <value>&lt;p&gt;During your employment at Air Canada, you may be subject, in exceptional circumstances, to an administrative suspension. This means that the Company has the right, when reasonable and justified, to interrupt the performance of your work for a relatively short or fixed period.&lt;/p&gt;
+                &lt;p&gt;An administrative suspension will only be imposed when there is a legitimate business interest to justify this action. For example, an administrative suspension may be imposed when a workplace investigation warrants that an employee be removed from the workplace.&lt;/p&gt;
+                At the time of suspension, Air Canada will provide you with a written notice explaining:
+                &lt;ol&gt;
+                    &lt;li&gt;The basis for the administrative suspension;&lt;/li&gt;
+                    &lt;li&gt;The duration of the administrative suspension;&lt;/li&gt;
+                    &lt;li&gt;The return to work date; and&lt;/li&gt;
+                    &lt;li&gt;Whether the administrative suspension is paid or unpaid.&lt;/li&gt;
+                &lt;/ol&gt;
+                &lt;p&gt;The Company commits to act in good faith when imposing and managing administrative suspensions&lt;/p&gt;</value>
+  </data>
+  <data name="SafetyManagementSystem_title" xml:space="preserve">
+    <value>Safety Management System</value>
+  </data>
+  <data name="SafetyManagementSystem_p1" xml:space="preserve">
+    <value>&lt;p&gt;Safety is paramount at Air Canada and is the primary consideration in decision-making at all levels of the organization. For employees, an approach of “safety first, always” governs all activities.&lt;/p&gt;
+&lt;p&gt;Please read the “Safety Management System (SMS)” information sheet to get an understanding of the structure, policies, and procedures associated with SMS.&lt;/p&gt;
+&lt;p&gt;Upon completion, employees are encouraged to visit the “Safety” tab on ACeronet to familiarize themselves with Safety Policies, Publications and Safety Reporting Systems.&lt;/p&gt;</value>
+  </data>
+  <data name="SafetyManagementSystem_message" xml:space="preserve">
+    <value>&lt;span&gt;By clicking the box of this section &lt;b&gt;I certify I have reviewed and acknowledged the Safety management system.&lt;/b&gt;&lt;/span&gt;</value>
+  </data>
+  <data name="SafetyManagementSystem_download_title" xml:space="preserve">
+    <value>Review Safety Management System</value>
+  </data>
+  <data name="SafetyManagementSystem_download_href" xml:space="preserve">
+    <value />
+  </data>
+  <data name="PolicySuspension_message" xml:space="preserve">
+    <value>&lt;span&gt;By clicking the box of this section, &lt;b&gt;I certify I reviewed and acknowledged the Policy suspension.&lt;/b&gt;&lt;/span&gt;</value>
+  </data>
+  <data name="EmploymentEligibilityUS_content" xml:space="preserve">
+    <value>Lorem ipsum ...</value>
+  </data>
+  <data name="NewJerseyMassachusetts_title" xml:space="preserve">
+    <value>NewJersey State Notice Massachusetts Based Employees</value>
+  </data>
+  <data name="NewJerseyMassachusetts_content" xml:space="preserve">
+    <value>Lorem ipsum ...</value>
+  </data>
+  <data name="NewJerseyResidents_title" xml:space="preserve">
+    <value>NewJersey State Notice US NewJersey Residents Only</value>
+  </data>
+  <data name="NewJerseyResidents_content" xml:space="preserve">
+    <value>Lorem ipsum ...</value>
+  </data>
+  <data name="WorkplaceSexualHarassment_title" xml:space="preserve">
+    <value>Mandatory Workplace Harassment and Violence Prevention training</value>
+  </data>
+  <data name="WorkplaceSexualHarassment_content" xml:space="preserve">
+    <value>&lt;p&gt;The Canadian government amended the Canada Labour Code, expanding on the existing Prevention of Harassment and Violence Framework. Under this new legislation and as part of our obligations as a federally regulated employer we have developed a mandatory harassment and violence prevention training package that all Canada-based employees must complete.&lt;/p&gt;</value>
+  </data>
+  <data name="EmploymentEligibilityUS_title" xml:space="preserve">
+    <value>Employment Eligibility US</value>
+  </data>
+  <data name="WorkplaceSexualHarassment_href" xml:space="preserve">
+    <value>https://aircanada.sharepoint.com/sites/Aeronet/en-ca/Branches/HR-RH/WVHP/Pages/Harassment-Violence-Prevention-in-the-Workplace.aspx</value>
+  </data>
+  <data name="WorkplaceSexualHarassment_info" xml:space="preserve">
+    <value>&lt;p&gt;When you have finished, you may close the window to continue with the onboarding process.
+&lt;strong&gt;Please note that this online training takes about an hour to complete.&lt;/strong&gt;&lt;/p&gt;</value>
+  </data>
+  <data name="WorkplaceSexualHarassment_startTraining" xml:space="preserve">
+    <value>Start training</value>
+  </data>
+  <data name="TravelPrivilegesPolicy_acknowledge" xml:space="preserve">
+    <value>By clicking the box of this section, I acknowledge I have read and understood the Standby Travel Playbook – Travel 101 document.</value>
+  </data>
+  <data name="TravelPrivilegesPolicy_content" xml:space="preserve">
+    <value>&lt;p&gt;Please click on the Standby Travel Playbook – Travel 101 button to read and familiarize yourself with all you need to know about your travel privileges. Also, take time to read in more detail, the Employee Travel privilege policies found on the Employee Travel Website.&lt;/p&gt;
+&lt;p&gt;Click the checkbox to acknowledge you have read and understood the Standby Travel Playbook – Travel 101 document. Ensure acknowledgement before continuing on to the next step.&lt;/p&gt;
+&lt;p&gt;If you have any questions about the Standby Travel Playbook or any other questions concerning your employee travel privileges please send an email to &lt;a href="mailto:actravel.voyageac@aircanada.ca"&gt;actravel.voyageac@aircanada.ca&lt;/a&gt;&lt;/p&gt;</value>
+  </data>
+  <data name="TravelPrivilegesPolicy_href" xml:space="preserve">
+    <value>https://ehr.aircanada.ca/ehrKiosk/NewHireCheckList/PDFViewer.aspx?pg=NHC&amp;fn=ets-travel-guide-101-en.pdf&amp;linkID=</value>
+  </data>
+  <data name="TravelPrivilegesPolicy_title" xml:space="preserve">
+    <value>Travel Privileges Policy</value>
+  </data>
+  <data name="TravelPrivilegesPolicy_playbook" xml:space="preserve">
+    <value>Standby Travel Playbook – Travel 101</value>
+  </data>
+  <data name="ACLanguages_commitment_download_href" xml:space="preserve">
+    <value>https://aircanada.sharepoint.com/sites/languages-langues/SitePages/officiallanguages-languesofficielles.aspx#our-obligations-and-commitments</value>
+  </data>
+  <data name="ACLanguages_commitment_download_title" xml:space="preserve">
+    <value>and our obligations and commitments to official languages.</value>
+  </data>
+  <data name="ACLanguages_official_download_href" xml:space="preserve">
+    <value>https://aircanada.sharepoint.com/sites/languages-langues/SitePages/officiallanguages-languesofficielles.aspx#air-canada%E2%80%99s-official-languages-policy</value>
+  </data>
+  <data name="AbsenteeismAttendance_title" xml:space="preserve">
+    <value>Absenteeism and Attendance Standards</value>
+  </data>
+  <data name="AbsenteeismAttendance_acknowledge" xml:space="preserve">
+    <value>&lt;span&gt;By clicking the box of this section,&lt;b&gt; I certify I reviewed and acknowledged the Attendance
+Policy.&lt;/b&gt;&lt;/span&gt;</value>
+  </data>
+  <data name="AbsenteeismAttendance_Click" xml:space="preserve">
+    <value>click here</value>
+  </data>
+  <data name="AbsenteeismAttendance_content" xml:space="preserve">
+    <value>&lt;p&gt;Air Canada is committed to supporting the health and well-being of our employees. As part of our benefits package, we provide sick days to ensure that our staff can take necessary time off for their health.&lt;/p&gt;
+&lt;p&gt;Air Canada relies heavily on our workforce to attend work as scheduled. We expect all employees to use these sick days responsibly. Misuse of these benefits, such as using a sick day in ways not provided by the Attendance Policy can impact team productivity and workplace morale.&lt;/p&gt;
+Please </value>
+  </data>
+  <data name="AbsenteeismAttendance_content1" xml:space="preserve">
+    <value> to review our HR Attendance Policy.</value>
+  </data>
+</root>

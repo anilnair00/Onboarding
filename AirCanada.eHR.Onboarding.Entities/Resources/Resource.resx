@@ -1,0 +1,300 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="CertificationTypeRequired" xml:space="preserve">
+    <value>Please select a certification type.</value>
+  </data>
+  <data name="CommentsLength" xml:space="preserve">
+    <value>Comments accept maximum 255 characters</value>
+  </data>
+  <data name="CommentsRegex" xml:space="preserve">
+    <value>Comments accept only alphanumeric characters.</value>
+  </data>
+  <data name="CommentsRequired" xml:space="preserve">
+    <value>Comments is mandatory.</value>
+  </data>
+  <data name="CompanyLength" xml:space="preserve">
+    <value>Company Name accept maximum 50 characters.</value>
+  </data>
+  <data name="CompanyRequired" xml:space="preserve">
+    <value>Company Name is mandatory.</value>
+  </data>
+  <data name="CompanySelectRequired" xml:space="preserve">
+    <value>Please select a company.</value>
+  </data>
+  <data name="CountryLength" xml:space="preserve">
+    <value>Country accept maximum 50 characters.</value>
+  </data>
+  <data name="CountryRequired" xml:space="preserve">
+    <value>Country is mandatory.</value>
+  </data>
+  <data name="DescriptionLength" xml:space="preserve">
+    <value>Description accept maximum 50 characters.</value>
+  </data>
+  <data name="DescriptionRequired" xml:space="preserve">
+    <value>Deccription is mandatory.</value>
+  </data>
+  <data name="DetailsLength" xml:space="preserve">
+    <value>Details accept maximum 500 characters.</value>
+  </data>
+  <data name="DetailsRegex" xml:space="preserve">
+    <value>Details accept only alphanumeric characters.</value>
+  </data>
+  <data name="DetailsRequired" xml:space="preserve">
+    <value>Details is mandatory.</value>
+  </data>
+  <data name="EducationTypeRequired" xml:space="preserve">
+    <value>Please select a education type.</value>
+  </data>
+  <data name="EndDateRequired" xml:space="preserve">
+    <value>End date is mandatory</value>
+  </data>
+  <data name="EndDateValidation" xml:space="preserve">
+    <value>End date should come after start date.</value>
+  </data>
+  <data name="EndMonthRequired" xml:space="preserve">
+    <value>Please select end month.</value>
+  </data>
+  <data name="EndMonthValidation" xml:space="preserve">
+    <value>End month should be greater than start month.</value>
+  </data>
+  <data name="EndYearRequired" xml:space="preserve">
+    <value>Please select end year.</value>
+  </data>
+  <data name="EndYearValidation" xml:space="preserve">
+    <value>End year should be greater than start year.</value>
+  </data>
+  <data name="ExpiryDateValidation" xml:space="preserve">
+    <value>Expiry date should come after issue date.</value>
+  </data>
+  <data name="ExpiryMonthRequired" xml:space="preserve">
+    <value>Please select expiry month.</value>
+  </data>
+  <data name="ExpiryMonthValidation" xml:space="preserve">
+    <value>Expiry month should be greater than issue month.</value>
+  </data>
+  <data name="ExpiryYearRequired" xml:space="preserve">
+    <value>Please select expiry year.</value>
+  </data>
+  <data name="ExpiryYearValidation" xml:space="preserve">
+    <value>Expiry year should be greater than issue year.</value>
+  </data>
+  <data name="FormatRequired" xml:space="preserve">
+    <value>Please select a format.</value>
+  </data>
+  <data name="IssueDateRequired" xml:space="preserve">
+    <value>Issue date is mandatory.</value>
+  </data>
+  <data name="IssueMonthRequired" xml:space="preserve">
+    <value>Please select a issue month.</value>
+  </data>
+  <data name="IssueYearRequired" xml:space="preserve">
+    <value>Please select a issue year.</value>
+  </data>
+  <data name="JobRoleLength" xml:space="preserve">
+    <value>Job Title accept maximum 50 characters.</value>
+  </data>
+  <data name="JobRoleRequired" xml:space="preserve">
+    <value>Job Title is mandatory.</value>
+  </data>
+  <data name="LicenseLength" xml:space="preserve">
+    <value>License accept maximum 50 characters.</value>
+  </data>
+  <data name="LicenseRegex" xml:space="preserve">
+    <value>License accept only alphanumeric characters.</value>
+  </data>
+  <data name="LicenseRequired" xml:space="preserve">
+    <value>License is mandatory.</value>
+  </data>
+  <data name="LocationLength" xml:space="preserve">
+    <value>Location accept maximum 50 characters.</value>
+  </data>
+  <data name="LocationRequired" xml:space="preserve">
+    <value>Location is mandatory.</value>
+  </data>
+  <data name="OrganizationLength" xml:space="preserve">
+    <value>Organization accept maximum 50 characters.</value>
+  </data>
+  <data name="OrganizationRequired" xml:space="preserve">
+    <value>Organization is mandatory.</value>
+  </data>
+  <data name="ProgramLength" xml:space="preserve">
+    <value>Program accept maximum 50 characters.</value>
+  </data>
+  <data name="ProgramRegex" xml:space="preserve">
+    <value>Program accept only alphanumeric characters.</value>
+  </data>
+  <data name="ProgramRequired" xml:space="preserve">
+    <value>Program is mandatory.</value>
+  </data>
+  <data name="ProjectNameLength" xml:space="preserve">
+    <value>Title description accept maximum 50 characters.</value>
+  </data>
+  <data name="ProjectNameRequired" xml:space="preserve">
+    <value>Title description is mandatory.</value>
+  </data>
+  <data name="ProjectOverviewLength" xml:space="preserve">
+    <value>Details accept maximum 500 characters.</value>
+  </data>
+  <data name="ProjectOverviewRequired" xml:space="preserve">
+    <value>Details is mandatory.</value>
+  </data>
+  <data name="RoleTypeRequired" xml:space="preserve">
+    <value>Please select a role type.</value>
+  </data>
+  <data name="SchoolLength" xml:space="preserve">
+    <value>School/Institution accept maximum 50 characters.</value>
+  </data>
+  <data name="SchoolRegex" xml:space="preserve">
+    <value>School accept only alphanumeric characters.</value>
+  </data>
+  <data name="SchoolRequired" xml:space="preserve">
+    <value>School/Institution is mandatory.</value>
+  </data>
+  <data name="SourceLength" xml:space="preserve">
+    <value>Source accept maximum 50 characters.</value>
+  </data>
+  <data name="SourceRegex" xml:space="preserve">
+    <value>Source accept only alphanumeric characters.</value>
+  </data>
+  <data name="SourceRequired" xml:space="preserve">
+    <value>Source is mandatory.</value>
+  </data>
+  <data name="SpecializationLength" xml:space="preserve">
+    <value>Specialization/Course Title/Description accept maximum 50 characters.</value>
+  </data>
+  <data name="SpecializationRequired" xml:space="preserve">
+    <value>Specialization/Course Title/Description is mandatory.</value>
+  </data>
+  <data name="StartDateRequired" xml:space="preserve">
+    <value>Start date is mandatory.</value>
+  </data>
+  <data name="StartMonthRequired" xml:space="preserve">
+    <value>Please select start month.</value>
+  </data>
+  <data name="StartYearRequired" xml:space="preserve">
+    <value>Please select start year.</value>
+  </data>
+  <data name="TextRegex" xml:space="preserve">
+    <value>Only text is allowed.</value>
+  </data>
+  <data name="ValidDateMessage" xml:space="preserve">
+    <value>Please fill a valid date.</value>
+  </data>
+</root>

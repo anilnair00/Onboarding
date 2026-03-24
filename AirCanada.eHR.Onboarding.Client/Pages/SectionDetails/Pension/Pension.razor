@@ -1,0 +1,72 @@
+﻿@page "/pension"
+@inherits SectionDetailBase;
+@using AirCanada.eHR.Onboarding.Client.Helpers;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.Pension.Tasks.PensionPlanSrMgmt;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.Pension.Tasks.PensionPlanExecs;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.Pension.Tasks.PensionPlanSrMgmtMD;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.Pension.Tasks.PensionPlanSrMgmtTCCMD;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.Pension.Tasks.PensionPlanTCC;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.Pension.Tasks.PensionPlanSrMgmtTCC;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.Pension.Tasks.PensionPlanCALDA;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.Pension.Tasks.PensionPlanCAWCAICFO;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.Pension.Tasks.PensionPlanCUP;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.Pension.Tasks.PensionPlanCAE;
+@using AirCanada.eHR.Onboarding.Client.Resources;
+@using AirCanada.eHR.Onboarding.Client.Shared.Onboarding;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.Pension.Tasks;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.Pension.Tasks.PensionPlan;
+@using AirCanada.eHR.Onboarding.Client.Shared.Onboarding.Navigation;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.Pension.Resources;
+@using AirCanada.eHR.Onboarding.Entities;
+
+<SectionDetailsHeader Title="@SectionResources.SectionTitle" />
+
+@foreach (var task in ChecklistSection.Tasks.OrderBy(t => t.SortOrder))
+{
+    if (task.Task == SectionTasks.PensionPlan)
+    {
+        <PensionPlan />
+    }
+    if (task.Task == SectionTasks.PensionPlanSrManagement)
+    {
+        <PensionPlanSrManagement />
+    }
+    if (task.Task == SectionTasks.PensionPlanExecs)
+    {
+        <PensionPlanExecs />
+    }
+    if (task.Task == SectionTasks.PensionPlanTCC)
+    {
+        <PensionPlanTCC />
+    }
+    if (task.Task == SectionTasks.PensionPlanSrManagementTCC)
+    {
+        <PensionPlanSrManagementTCC />
+    }
+    if (task.Task == SectionTasks.PensionPlanSrManagementMD)
+    { 
+        <PensionPlanSrManagementMD />
+    }
+    if (task.Task == SectionTasks.PensionPlanSrManagementTCCMD)
+    {
+        <PensionPlanSrManagementTCCMD></PensionPlanSrManagementTCCMD>
+    }
+    if (task.Task == SectionTasks.PensionPlanCALDA)
+    {
+        <PensionPlanCALDA></PensionPlanCALDA>
+    }
+    if (task.Task == SectionTasks.PensionPlanCAWCAICFO)
+    {
+        <PensionPlanCAWCAICFO></PensionPlanCAWCAICFO>
+    }
+    if (task.Task == SectionTasks.PensionPlanCUP)
+    {
+        <PensionPlanCUP></PensionPlanCUP>
+    }
+    if (task.Task == SectionTasks.PensionPlanCAE)
+    {
+        <PensionPlanCAE></PensionPlanCAE>
+    }
+}
+
+<NavigationButtons Section="@Sections.Pension"></NavigationButtons>

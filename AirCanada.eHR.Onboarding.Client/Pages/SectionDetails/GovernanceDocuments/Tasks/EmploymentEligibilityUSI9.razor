@@ -1,0 +1,13 @@
+﻿@inherits AirCanada.eHR.Onboarding.Client.Pages.ChecklistTaskDetails.ChecklistTaskBase;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.GovernanceDocuments.Resources;
+
+<EditForm Model="@ChecklistTask">
+    <TaskToComplete IsRequired="ChecklistTask.IsRequired" Title="@SectionResources.EmploymentEligibilityUS_title">
+        <Checkbox>
+            <InputCheckbox type="checkbox" @bind-Value="IsComplete" />
+        </Checkbox>
+    </TaskToComplete>
+    <div class="task-content d-flex">
+        @((MarkupString)(string)Localizer[SectionResources.EmploymentEligibilityUS_content])
+    </div>
+</EditForm>

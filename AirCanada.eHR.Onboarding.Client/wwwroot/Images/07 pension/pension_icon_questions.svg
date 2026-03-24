@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="90px" height="90px" viewBox="0 0 90 90" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>icon_help_16x16</title>
+    <g id="6.-Mockups---Desktop-EN" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="05-pension" transform="translate(-1373.000000, -2054.000000)" fill="#4B4F54" fill-rule="nonzero">
+            <g id="icon_help_16x16" transform="translate(1373.000000, 2054.000000)">
+                <path d="M40.5,72 L49.5,72 L49.5,63 L40.5,63 L40.5,72 Z M45,0 C20.25,0 0,20.25 0,45 C0,69.75 20.25,90 45,90 C69.75,90 90,69.75 90,45 C90,20.25 69.75,0 45,0 Z M45,81 C25.3125,81 9,64.6875 9,45 C9,25.3125 25.3125,9 45,9 C64.6875,9 81,25.3125 81,45 C81,45 81,45 81,45 C81,64.6875 64.6875,81 45,81 Z M45,18 C34.875,18 27,25.875 27,36 L36,36 C36,30.9375 39.9375,27 45,27 C50.0625,27 54,30.9375 54,36 C54,45 40.5,43.875 40.5,58.5 L49.5,58.5 C49.5,48.375 63,47.25 63,36 C63,25.875 55.125,18 45,18 L45,18 Z" id="Shape"></path>
+            </g>
+        </g>
+    </g>
+</svg>

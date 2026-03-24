@@ -1,0 +1,57 @@
+﻿@page "/governancedocuments"
+@inherits SectionDetailBase;
+@using AirCanada.eHR.Onboarding.Client.Helpers;
+@using AirCanada.eHR.Onboarding.Client.Resources;
+@using AirCanada.eHR.Onboarding.Client.Shared.Onboarding;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.GovernanceDocuments.Tasks;
+@using AirCanada.eHR.Onboarding.Client.Shared.Onboarding.Navigation;
+@using AirCanada.eHR.Onboarding.Entities;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.GovernanceDocuments.Resources;
+
+<SectionDetailsHeader Title="@SectionResources.SectionTitle" />
+
+@foreach (var task in ChecklistSection.Tasks.OrderBy(t => t.SortOrder))
+{
+    if (task.Task == SectionTasks.SafetyManagementSystem)
+    {
+        <SafetyManagementSystem />
+    }
+    else if (task.Task == SectionTasks.ACLanguages)
+    {
+        <ACLanguages />
+    } 
+    else if (task.Task == SectionTasks.MandatoryWorkplaceHarassmentViolencePrevention)
+    {
+        <MandatoryWorkplaceTraining />        
+    }
+    else if (task.Task == SectionTasks.PolicySuspension)
+    {
+        <PolicySuspension />
+    }
+    else if (task.Task == SectionTasks.EmploymentEligibilityUSI9)
+    {
+        <EmploymentEligibilityUSI9 />
+    }
+    else if (task.Task == SectionTasks.NewJerseyStateNoticeMassachusettsBasedEmployees)
+    {
+        <NewJerseyStateNoticeMassachusettsBasedEmployees />
+    }
+    else if (task.Task == SectionTasks.NewJerseyStateNoticeUSNewJerseyResidentsOnly)
+    {
+        <NewJerseyStateNoticeUSNewJerseyResidentsOnly />
+    }
+    else if (task.Task == SectionTasks.WorkplaceSexualHarassmentActNewYorkCity)
+    {
+        <WorkplaceSexualHarassmentActNewYorkCity />
+    }
+    else if (task.Task == SectionTasks.TravelPrivilegesPolicy)
+    {
+        <TravelPrivilegesPolicy />
+    }
+    else if (task.Task == SectionTasks.AbsenteeismAndAttendanceStandards)
+    {
+        <AbsenteeismAttendance />
+    }
+}
+
+<NavigationButtons Section="@Sections.GovernanceDocuments"></NavigationButtons>

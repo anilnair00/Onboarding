@@ -1,0 +1,30 @@
+﻿@using AirCanada.eHR.Onboarding.Client.Helpers;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.TravelPrivileges.Resources;
+@using AirCanada.eHR.Onboarding.Client.Resources
+@using AirCanada.eHR.Onboarding.Entities.Personal
+
+@if(MaritalStatus == MaritalStatuses.Married)
+{
+    <p class="semi-bold text-small mt-2">@SectionResources.ProfileFamilyMembers_maritalstatus_upload_marriage_cert</p>
+}
+@if(MaritalStatus == MaritalStatuses.CommonLaw)
+{
+    <p class="semi-bold text-small mt-2">
+        @SectionResources.ProfileFamilyMembers_maritalstatus_upload_affidavit
+        <ExternalLink Page="@(Constants.CommonLawFormDownloadPage + Localization.CurrentLocale)" class="external-link document-download">@SectionResources.ProfileFamilyMembers_maritalstatus_note_link_title</ExternalLink>
+    </p>
+    <small>
+        @SectionResources.ProfileFamilyMembers_maritalstatus_note
+    </small>
+}
+
+<p class="my-4">
+    <CustomInputFileUpload
+        OnFileUpload="UploadFile"
+        SuccessImagePath="Images/06 benefits/table_checkmarck.svg"
+        Placeholder="@Resource.NoFileSelected"
+        AcceptFiles=""
+        IsRequired="true"
+        FileName="@Attachment?.FileName"
+        AllowRewrite="@AllowRewrite" />
+</p>

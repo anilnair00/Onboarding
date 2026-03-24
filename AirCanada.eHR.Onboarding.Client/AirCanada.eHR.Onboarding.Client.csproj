@@ -1,0 +1,267 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.BlazorWebAssembly">
+
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+		<BlazorWebAssemblyLoadAllGlobalizationData>true</BlazorWebAssemblyLoadAllGlobalizationData>
+		<BlazorWebAssemblyEnableLinking>false</BlazorWebAssemblyEnableLinking>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="AirCanada.Core.DependencyInjection" Version="2.0.1" />
+		<PackageReference Include="AirCanada.eHR.Core.UI" Version="0.6.2" />
+		<PackageReference Include="AirCanada.eHR.Core.UI.Entities" Version="0.1.4" />
+		<PackageReference Include="BlazorPro.BlazorSize" Version="2.3.0" />
+		<PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly" Version="8.0.16" />
+		<PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly.Authentication" Version="8.0.16" />
+		<PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly.DevServer" Version="8.0.16" PrivateAssets="all" />
+		<PackageReference Include="Microsoft.AspNetCore.WebUtilities" Version="8.0.16" />
+		<PackageReference Include="Microsoft.Extensions.Http" Version="8.0.0" />
+		<PackageReference Include="Microsoft.Extensions.Localization" Version="8.0.16" />
+		<PackageReference Include="Microsoft.Extensions.Logging.Configuration" Version="8.0.0" />
+		<PackageReference Include="Newtonsoft.Json" Version="13.0.2" />
+		<PackageReference Include="Radzen.Blazor" Version="4.8.4" />
+		<PackageReference Include="System.Linq.Dynamic.Core" Version="1.6.4" />
+		<PackageReference Include="System.Net.Http.Json" Version="8.0.0" />
+		<PackageReference Include="System.Text.Json" Version="8.0.5" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\AirCanada.eHR.Onboarding.Proxy\AirCanada.eHR.Onboarding.Proxy.csproj" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<Compile Update="Pages\Admin\Resources\Resource.Designer.cs">
+		  <DesignTime>True</DesignTime>
+		  <AutoGen>True</AutoGen>
+		  <DependentUpon>Resource.resx</DependentUpon>
+		</Compile>
+		<Compile Update="Pages\SectionDetails\BenefitsPrograms\Resources\SectionResources.Designer.cs">
+			<DesignTime>True</DesignTime>
+			<AutoGen>True</AutoGen>
+			<DependentUpon>SectionResources.resx</DependentUpon>
+		</Compile>
+		<Compile Update="Pages\SectionDetails\Completed\Resources\SectionResources.Designer.cs">
+			<DependentUpon>SectionResources.resx</DependentUpon>
+			<DesignTime>True</DesignTime>
+			<AutoGen>True</AutoGen>
+		</Compile>
+		<Compile Update="Pages\SectionDetails\EmployeeIdCard\Resources\SectionResources.Designer.cs">
+			<DependentUpon>SectionResources.resx</DependentUpon>
+			<DesignTime>True</DesignTime>
+			<AutoGen>True</AutoGen>
+		</Compile>
+		<Compile Update="Pages\SectionDetails\GovernanceDocuments\Resources\SectionResources.Designer.cs">
+			<DependentUpon>SectionResources.resx</DependentUpon>
+			<DesignTime>True</DesignTime>
+			<AutoGen>True</AutoGen>
+		</Compile>
+		<Compile Update="Pages\SectionDetails\Onboarding\Resources\SectionResources.Designer.cs">
+			<DependentUpon>SectionResources.resx</DependentUpon>
+			<DesignTime>True</DesignTime>
+			<AutoGen>True</AutoGen>
+		</Compile>
+		<Compile Update="Pages\SectionDetails\Onboarding\Tasks\CodeOfConduct - Copy - Copy.razor.cs">
+			<DependentUpon>CodeOfConduct - Copy.razor.cs</DependentUpon>
+		</Compile>
+		<Compile Update="Pages\SectionDetails\Onboarding\Tasks\CodeOfConduct - Copy.razor.cs">
+			<DependentUpon>CodeOfConduct.razor.cs</DependentUpon>
+		</Compile>
+		<Compile Update="Pages\SectionDetails\Onboarding\Tasks\HrPrivacyPolicy - Copy - Copy.razor.cs">
+			<DependentUpon>HrPrivacyPolicy - Copy.razor.cs</DependentUpon>
+		</Compile>
+		<Compile Update="Pages\SectionDetails\Onboarding\Tasks\HrPrivacyPolicy - Copy.razor.cs">
+			<DependentUpon>HrPrivacyPolicy.razor.cs</DependentUpon>
+		</Compile>
+		<Compile Update="Pages\SectionDetails\PayInformation\Resources\SectionResources.Designer.cs">
+			<DependentUpon>SectionResources.resx</DependentUpon>
+			<DesignTime>True</DesignTime>
+			<AutoGen>True</AutoGen>
+		</Compile>
+		<Compile Update="Pages\SectionDetails\Pension\Resources\SectionResources.Designer.cs">
+			<DependentUpon>SectionResources.resx</DependentUpon>
+			<DesignTime>True</DesignTime>
+			<AutoGen>True</AutoGen>
+		</Compile>
+		<Compile Update="Pages\SectionDetails\PersonalInformation\Resources\SectionResources.Designer.cs">
+			<DependentUpon>SectionResources.resx</DependentUpon>
+			<DesignTime>True</DesignTime>
+			<AutoGen>True</AutoGen>
+		</Compile>
+		<Compile Update="Pages\SectionDetails\Shine\Resources\SectionResources.Designer.cs">
+		  <DesignTime>True</DesignTime>
+		  <AutoGen>True</AutoGen>
+		  <DependentUpon>SectionResources.resx</DependentUpon>
+		</Compile>
+		<Compile Update="Pages\SectionDetails\Start\Resources\SectionResources.Designer.cs">
+			<DependentUpon>SectionResources.resx</DependentUpon>
+			<DesignTime>True</DesignTime>
+			<AutoGen>True</AutoGen>
+		</Compile>
+		<Compile Update="Pages\SectionDetails\TravelPrivileges\Resources\SectionResources.Designer.cs">
+			<DependentUpon>SectionResources.resx</DependentUpon>
+			<DesignTime>True</DesignTime>
+			<AutoGen>True</AutoGen>
+		</Compile>
+		<Compile Update="Pages\SectionDetails\Uniform\Resources\SectionResources.Designer.cs">
+			<DependentUpon>SectionResources.resx</DependentUpon>
+			<DesignTime>True</DesignTime>
+			<AutoGen>True</AutoGen>
+		</Compile>
+		<Compile Update="Resources\Resource.Designer.cs">
+			<DependentUpon>Resource.resx</DependentUpon>
+			<DesignTime>True</DesignTime>
+			<AutoGen>True</AutoGen>
+		</Compile>
+	</ItemGroup>
+
+	<ItemGroup>
+		<Content Update="wwwroot\css\app.css">
+			<ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+			<CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+		</Content>
+		<Content Update="wwwroot\css\bootstrap\bootstrap.min.css">
+			<ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+			<CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+		</Content>
+		<Content Update="wwwroot\css\bootstrap\bootstrap.min.css.map">
+			<ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+			<CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+		</Content>
+		<Content Update="wwwroot\css\open-iconic\FONT-LICENSE">
+			<ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+			<CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+		</Content>
+		<Content Update="wwwroot\css\open-iconic\font\css\open-iconic-bootstrap.min.css">
+			<ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+			<CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+		</Content>
+		<Content Update="wwwroot\css\open-iconic\font\fonts\open-iconic.eot">
+			<ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+			<CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+		</Content>
+		<Content Update="wwwroot\css\open-iconic\font\fonts\open-iconic.otf">
+			<ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+			<CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+		</Content>
+		<Content Update="wwwroot\css\open-iconic\font\fonts\open-iconic.svg">
+			<ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+			<CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+		</Content>
+		<Content Update="wwwroot\css\open-iconic\font\fonts\open-iconic.ttf">
+			<ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+			<CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+		</Content>
+		<Content Update="wwwroot\css\open-iconic\font\fonts\open-iconic.woff">
+			<ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+			<CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+		</Content>
+		<Content Update="wwwroot\css\open-iconic\font\fonts\opensans-bold-webfont.woff">
+			<ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+			<CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+		</Content>
+		<Content Update="wwwroot\css\open-iconic\font\fonts\opensans-bold-webfont.woff2">
+			<ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+			<CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+		</Content>
+		<Content Update="wwwroot\css\open-iconic\font\fonts\OpenSans-Bold.ttf">
+			<ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+			<CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+		</Content>
+		<Content Update="wwwroot\css\open-iconic\font\fonts\opensans-regular-webfont.woff">
+			<ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+			<CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+		</Content>
+		<Content Update="wwwroot\css\open-iconic\font\fonts\opensans-regular-webfont.woff2">
+			<ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+			<CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+		</Content>
+		<Content Update="wwwroot\css\open-iconic\font\fonts\OpenSans-Regular.ttf">
+			<ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+			<CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+		</Content>
+		<Content Update="wwwroot\css\open-iconic\font\fonts\opensans-semibold-webfont.woff">
+			<ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+			<CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+		</Content>
+		<Content Update="wwwroot\css\open-iconic\font\fonts\opensans-semibold-webfont.woff2">
+			<ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+			<CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+		</Content>
+		<Content Update="wwwroot\css\open-iconic\font\fonts\OpenSans-SemiBold.ttf">
+			<ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+			<CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+		</Content>
+		<Content Update="wwwroot\css\open-iconic\ICON-LICENSE">
+			<ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+			<CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+		</Content>
+		<Content Update="wwwroot\css\open-iconic\README.md">
+			<ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+			<CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+		</Content>
+		<Content Update="wwwroot\favicon.ico">
+			<ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+			<CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+		</Content>
+	</ItemGroup>
+
+	<ItemGroup>
+		<EmbeddedResource Update="Pages\SectionDetails\BenefitsPrograms\Resources\SectionResources.resx">
+			<Generator>PublicResXFileCodeGenerator</Generator>
+			<LastGenOutput>SectionResources.Designer.cs</LastGenOutput>
+		</EmbeddedResource>
+		<EmbeddedResource Update="Pages\SectionDetails\Completed\Resources\SectionResources.resx">
+			<LastGenOutput>SectionResources.Designer.cs</LastGenOutput>
+			<Generator>PublicResXFileCodeGenerator</Generator>
+		</EmbeddedResource>
+		<EmbeddedResource Update="Pages\SectionDetails\EmployeeIdCard\Resources\SectionResources.resx">
+			<LastGenOutput>SectionResources.Designer.cs</LastGenOutput>
+			<Generator>PublicResXFileCodeGenerator</Generator>
+		</EmbeddedResource>
+		<EmbeddedResource Update="Pages\SectionDetails\GovernanceDocuments\Resources\SectionResources.resx">
+			<LastGenOutput>SectionResources.Designer.cs</LastGenOutput>
+			<Generator>PublicResXFileCodeGenerator</Generator>
+		</EmbeddedResource>
+		<EmbeddedResource Update="Pages\SectionDetails\Onboarding\Resources\SectionResources.resx">
+			<LastGenOutput>SectionResources.Designer.cs</LastGenOutput>
+			<Generator>PublicResXFileCodeGenerator</Generator>
+		</EmbeddedResource>
+		<EmbeddedResource Update="Pages\SectionDetails\PayInformation\Resources\SectionResources.resx">
+			<LastGenOutput>SectionResources.Designer.cs</LastGenOutput>
+			<Generator>PublicResXFileCodeGenerator</Generator>
+		</EmbeddedResource>
+		<EmbeddedResource Update="Pages\SectionDetails\Pension\Resources\SectionResources.resx">
+			<LastGenOutput>SectionResources.Designer.cs</LastGenOutput>
+			<Generator>PublicResXFileCodeGenerator</Generator>
+		</EmbeddedResource>
+		<EmbeddedResource Update="Pages\SectionDetails\PersonalInformation\Resources\SectionResources.resx">
+			<LastGenOutput>SectionResources.Designer.cs</LastGenOutput>
+			<Generator>PublicResXFileCodeGenerator</Generator>
+		</EmbeddedResource>
+		<EmbeddedResource Update="Pages\SectionDetails\Shine\Resources\SectionResources.resx">
+		  <Generator>PublicResXFileCodeGenerator</Generator>
+		  <LastGenOutput>SectionResources.Designer.cs</LastGenOutput>
+		</EmbeddedResource>
+		<EmbeddedResource Update="Pages\SectionDetails\Start\Resources\SectionResources.resx">
+			<LastGenOutput>SectionResources.Designer.cs</LastGenOutput>
+			<Generator>PublicResXFileCodeGenerator</Generator>
+		</EmbeddedResource>
+		<EmbeddedResource Update="Pages\SectionDetails\TravelPrivileges\Resources\SectionResources.resx">
+			<LastGenOutput>SectionResources.Designer.cs</LastGenOutput>
+			<Generator>PublicResXFileCodeGenerator</Generator>
+		</EmbeddedResource>
+		<EmbeddedResource Update="Pages\SectionDetails\Uniform\Resources\SectionResources.resx">
+			<LastGenOutput>SectionResources.Designer.cs</LastGenOutput>
+			<Generator>PublicResXFileCodeGenerator</Generator>
+		</EmbeddedResource>
+		<EmbeddedResource Update="Pages\Admin\Resources\Resource.resx">
+			<LastGenOutput>Resource.Designer.cs</LastGenOutput>
+			<Generator>PublicResXFileCodeGenerator</Generator>
+		</EmbeddedResource>
+		<EmbeddedResource Update="Resources\Resource.resx">
+			<LastGenOutput>Resource.Designer.cs</LastGenOutput>
+			<Generator>PublicResXFileCodeGenerator</Generator>
+		</EmbeddedResource>
+	</ItemGroup>
+
+</Project>

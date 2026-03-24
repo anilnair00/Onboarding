@@ -1,0 +1,150 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="SectionTitle" xml:space="preserve">
+    <value>**Benefits programs**</value>
+  </data>
+  <data name="StyledInformation_NavigateSections" xml:space="preserve">
+    <value>Vous pouvez parcourir les sections en cliquant sur les boutons de la barre latérale à gauche. Une fois dans la section, assurez-vous de terminer les tâches et de cocher la case appropriée pour que le tout soit pris en compte dans votre progression générale.</value>
+  </data>
+  <data name="WelcomeMgmtAts" xml:space="preserve">
+    <value>&lt;p&gt;Les différentes sections de la Liste de contrôle d’arrivée d’un nouvel employé vous aideront à vous familiariser avec les différents programmes et politiques destinés à nos employés, ainsi qu’à prendre des décisions sur la façon dont vous et les membres de votre famille pouvez bénéficier du statut de membre de la famille Air Canada.&lt;/p&gt;
+&lt;p&gt;Assurez-vous d’avoir votre matricule de l’employé à portée de la main pour remplir tous les documents nécessaires. Veuillez également prendre le temps de vous familiariser avec notre Code d’éthique, notre régime collectif d’assurance, notre régime de retraite et les renseignements sur la paie. Et, bien sûr, avec les renseignements sur nos facilités de transport.&lt;/p&gt;</value>
+  </data>
+  <data name="DisclaimerMgmtAts" xml:space="preserve">
+    <value>&lt;p&gt;&lt;small&gt;Protection des renseignements personnels : Air Canada recueille les renseignements personnels de ses employés pour les différents besoins de la relation de travail et notamment pour la gestion du registre de paie, des avantages sociaux et des facilités de transport. Les renseignements personnels recueillis se limitent à ceux qui sont nécessaires pour répondre à ces besoins. Air Canada a l’obligation de se conformer à la Loi sur la protection des renseignements personnels et les documents électroniques pour la collecte, l’utilisation, la divulgation et la conservation des renseignements personnels.&lt;/small&gt;&lt;/p&gt;</value>
+  </data>
+  <data name="WelcomeRetiree" xml:space="preserve">
+    <value>&lt;p&gt;Félicitations pour votre adhésion au programme de départ progressif à la retraite.&lt;/p&gt;&lt;p&gt;Veuillez consulter votre Convention collective pour savoir en quoi votre profil des Ressources humaines sera touché par votre départ progressif à la retraite.&lt;/p&gt;</value>
+  </data>
+  <data name="NewHire_Body" xml:space="preserve">
+    <value>&lt;p&gt;Vous recevez la présente communication parce que vous remplissez actuellement la liste de contrôle pour les nouveaux employés.&lt;/p&gt;
+
+&lt;p&gt;Cette liste de contrôle a été mise à jour depuis votre dernière session et comporte désormais une interface plus conviviale. Tous les renseignements entrés, ainsi que votre progression, ont été sauvegardés et transférés, ce qui vous permet de reprendre votre session là où vous l’aviez laissée.&lt;/p&gt;
+
+&lt;p&gt;Si vous avez des questions, veuillez communiquer avec le Centre d’excellence des Ressources humaines au &lt;b&gt;1 833 847-3675&lt;/b&gt; et sélectionnez l’option pour le &lt;b&gt;processus d’intégration.&lt;/b&gt;&lt;/p&gt;</value>
+  </data>
+  <data name="NewHire_Title" xml:space="preserve">
+    <value>      Attention 
+</value>
+  </data>
+  <data name="NewHire_Ok" xml:space="preserve">
+    <value>OK</value>
+  </data>
+</root>

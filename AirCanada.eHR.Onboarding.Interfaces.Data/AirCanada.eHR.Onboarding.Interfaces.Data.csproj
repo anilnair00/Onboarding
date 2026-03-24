@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AirCanada.eHR.Platform.Security.Entities" Version="1.0.9" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AirCanada.eHR.Onboarding.Entities\AirCanada.eHR.Onboarding.Entities.csproj" />
+  </ItemGroup>
+
+</Project>

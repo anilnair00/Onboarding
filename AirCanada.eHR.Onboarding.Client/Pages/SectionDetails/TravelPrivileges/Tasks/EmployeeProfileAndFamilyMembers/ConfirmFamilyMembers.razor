@@ -1,0 +1,79 @@
+﻿@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.TravelPrivileges.Resources;
+@using AirCanada.eHR.Onboarding.Client.Resources;
+@inject IStringLocalizer<SectionResources> SectionLocalizer
+
+@if (FamilyMembers.Any())
+{
+    <StyledMessage MessageMode="@CommonUIConstants.StyledMessageMode.Information">
+        @((MarkupString)SectionResources.ProfileFamilyMembers_confirm_familymembers)
+    </StyledMessage>
+
+    <table class="table table-responsive travel-family-members mb-5">
+        <thead>
+            <tr>
+                <th>@SectionResources.ProfileFamilyMembers_familymembers_table_FN</th>
+                <th>@SectionResources.ProfileFamilyMembers_familymembers_table_MN</th>
+                <th>@SectionResources.ProfileFamilyMembers_familymembers_table_LN</th>
+                <th>@SectionResources.ProfileFamilyMembers_familymembers_table_relation</th>
+                <th>@SectionResources.ProfileFamilyMembers_familymembers_table_DOB</th>
+                <th>@SectionResources.ProfileFamilyMembers_familymembers_table_gender</th>
+                <th>@SectionResources.ProfileFamilyMembers_familymembers_table_Attachments</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+        @foreach (var member in FamilyMembers)
+        {
+            <tr>
+                <td>@member.FirstName</td>
+                <td>@member.MiddleName</td>
+                <td>@member.LastName</td>
+                <td>@SectionLocalizer[$"FamilyMemberRelation_{member.Relation}"]</td>
+                <td>@member.DateOfBirth.ToShortDateString()</td>
+                <td>@SectionLocalizer[$"ProfileFamilyMembers_gender_{member.Gender}"]</td>
+                <td class="text-center">
+                    @if (member.Attachment != null)
+                    {
+                        <img src="Images/06 benefits/table_checkmarck.svg" />
+                    }
+                </td>
+                <td class="pr-0">
+                    <span class="edit-btn float-left mr-2 ml-2" @onclick="(() => OnEditMember(member))"></span>
+                    <span class="remove-btn float-left" @onclick="(() => OnDeleteMember(member))"></span>                    
+                </td>
+            </tr>
+        }
+        </tbody>
+    </table>
+}
+else
+{
+    <StyledMessage MessageMode="@CommonUIConstants.StyledMessageMode.Warning">
+        @((MarkupString)SectionResources.ProfileFamilyMembers_confirm_nofamilymembers)
+    </StyledMessage>
+}
+
+<div class="blazor-modal-footer px-0">
+    <button type="button" class="btn btn-secondary float-left" @onclick="() => OnModalClose.InvokeAsync(this)">@Resource.CancelButtonText</button>
+    <button type="button" class="btn btn-primary float-right" @onclick="() => OnSubmitMemberAsync()" disabled="@(!_SubmitEnabled)">
+        <span>@Resource.ConfirmButtonText</span>
+        <span class="spinner-border spinner-border-sm @(_SubmitEnabled ? "hidden" : "")" role="status" aria-hidden="true" />
+    </button>
+</div>
+
+<Modal Title="@SectionResources.ProfileFamilyMembers_addfamilymember_modal_title" IsOpen="_isFamilyMemberModalOpen" OnClose="CancelModal">
+    <ModalBody>
+        <FamilyMemberModal OnModalClose="CancelModal" FamilyMember="_familyMember" FamilyMemberSave="((member) => OnFamilyMemberSave(member))" />
+    </ModalBody>
+    <ModalFooter>
+    </ModalFooter>
+</Modal>
+
+<ConfirmDialog @ref="DeleteConfirmation"
+               ConfirmationChanged="OnConfirmDelete"
+               ConfirmationTitle="@Resource.DeleteConfirmDialogTitle"
+               ConfirmationMessage="@String.Format(SectionResources.ProfileFamilyMembers_deleteFamilyMemberMessage, _DeleteMemberName)"
+               DeleteButtonTitle="@Resource.DeleteButtonText"
+               CancelButtonTitle="@Resource.CancelButtonText">
+</ConfirmDialog>
+

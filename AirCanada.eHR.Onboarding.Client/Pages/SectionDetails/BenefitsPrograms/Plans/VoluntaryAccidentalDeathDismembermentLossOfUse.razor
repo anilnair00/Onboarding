@@ -1,0 +1,25 @@
+﻿@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.BenefitsPrograms.Resources;
+@using AirCanada.eHR.Onboarding.Entities;
+@inject IStringLocalizer<SectionResources> Localizer
+
+
+<Modal IsOpen="IsOpen" OnClose="OnClose" Title="@SectionResources.Plans_VoluntaryAccidentalDeathDismembermentLossOfUse_title">
+    <ModalBody>
+        <div class="row">
+            <div class="col-md-3"><img src="images/06 benefits/image_benefit_other plans.svg" /></div>
+            <div class="col-md-9">
+                @((MarkupString)SectionResources.Plans_VoluntaryAccidentalDeathDismembermentLossOfUse_desc)
+            </div>
+        </div>
+    </ModalBody>
+    <ModalFooter>
+        <div class="row">
+            <div class="col-md-4 offset-md-3 px-1 mb-2">
+                <KbArticle class="btn btn-danger btn-block external-link external-site" DocumentType="KbDocumentTypes.Form" Document="@Constants.VolunatryADDEnrollment">@SectionResources.BenefitsPrograms_PlanPopup_EnrolmentForm</KbArticle>
+            </div>
+            <div class="col-md-4 offset-md-1 px-1 mb-2">
+                <KbArticle class="btn btn-danger btn-block external-link external-site" DocumentType="KbDocumentTypes.Form" Document="@Constants.VolunatryADDPremiums">@SectionResources.BenefitsPrograms_PlanPopup_Premiums</KbArticle>
+            </div>
+        </div>
+    </ModalFooter>
+</Modal>

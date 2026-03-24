@@ -1,0 +1,19 @@
+﻿@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.TravelPrivileges.Resources;
+
+<h5 class="mt-5 mb-4">@SectionResources.TravelEligibilityTcc_Title</h5>
+
+<RadzenAccordion Multiple="true">
+    <Items>
+        <RadzenAccordionItem Text="@SectionResources.TravelEligibilityTcc_NewEmployee_title">
+            @((MarkupString)SectionResources.TravelEligibilityTcc_NewEmployee_desc)
+        </RadzenAccordionItem>
+
+        <RadzenAccordionItem Text="@SectionResources.TravelEligibilityTcc_6months_title">
+            @((MarkupString)SectionResources.TravelEligibilityTcc_6months_desc)
+        </RadzenAccordionItem>
+
+        <RadzenAccordionItem Text="@SectionResources.TravelEligibilityTcc_Terms_title">
+            @((MarkupString)SectionResources.TravelEligibilityTcc_Terms_desc)
+        </RadzenAccordionItem>
+    </Items>
+</RadzenAccordion>

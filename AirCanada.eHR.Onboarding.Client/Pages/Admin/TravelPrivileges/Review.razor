@@ -1,0 +1,90 @@
+﻿@page "/admin/travelprivileges/review/{SubmissionId}"
+@using AirCanada.eHR.Onboarding.Client.Resources;
+@using AdminSectionResources = AirCanada.eHR.Onboarding.Client.Pages.Admin.Resources.Resource
+@using PersonalSectionResources = AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.PersonalInformation.Resources.SectionResources
+@using TravelSectionResources = AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.TravelPrivileges.Resources.SectionResources
+@using AirCanada.eHR.Onboarding.Entities.Travel
+
+@inject IStringLocalizer<TravelSectionResources> SectionLocalizer
+
+<a href="admin" class="btn btn-link">@((MarkupString)AdminSectionResources.BackToList)</a>
+
+@if (SubmissionDetails != null)
+{
+<h5 class="text-right mb-4">
+    @TravelSectionResources.SubmissionStatus: 
+    <span class="text-status-@(SubmissionDetails.Status?.ToLower()) text-capitalize">@SubmissionDetails.Status?.ToLower()</span>
+    <img src="Images/@(SubmissionDetails.Status)_ico.svg" alt="@SubmissionDetails.Status Icon" />
+</h5>
+
+<div class="card grouped">
+   <div class="card-body m-0 pl-5">
+        <h2 class="mb-4">
+            <img class="employee-header-icon mt-2 mr-3" src="Images/marital_status_ico.svg" alt="@TravelSectionResources.SubmissionReview_Employee_title" style="height: 15px;" />
+            @TravelSectionResources.SubmissionReview_Employee_title
+        </h2>
+
+        <CustomDisplayField Label="@TravelSectionResources.FamilyMemberType_Employee" Text="@SubmissionDetails.EmployeeId" LabelCssClas="col-md-4" TextCssClass="col-md-8" CssClass="row form-group" DisplayCopyIcon="false" />
+        <CustomDisplayField Label="@PersonalSectionResources.PersonalInfo_card_fullName" Text="@SubmissionDetails.Name" LabelCssClas="col-md-4" TextCssClass="col-md-8" CssClass="row form-group" DisplayCopyIcon="false" />
+        <CustomDisplayField Label="@TravelSectionResources.ProfileFamilyMembers_maritalstatus_title" Text="@SubmissionDetails.MaritalStatus" LabelCssClas="col-md-4" TextCssClass="col-md-8" CssClass="row form-group" DisplayCopyIcon="false" />
+        <CustomDisplayField Label="@TravelSectionResources.ProfileFamilyMembers_maritalstatus_effectiveDate" Text="@SubmissionDetails.MaritalStatusEffectiveDate?.ToShortDateString()" LabelCssClas="col-md-4" TextCssClass="col-md-8" CssClass="row form-group" DisplayCopyIcon="false" />
+        <CustomDisplayField Label="@TravelSectionResources.SubmissionDate" Text="@SubmissionDetails.SubmissionDate.ToLocalTime().ToString("yyyy-MM-dd hh:mm tt")" LabelCssClas="col-md-4" TextCssClass="col-md-8" CssClass="row form-group" DisplayCopyIcon="false" />
+
+        @if (SubmissionDetails.MaritalStatusDocument != null)
+        {
+            <div class="row form-group">
+                <div class="col-md-4">@TravelSectionResources.ProfileFamilyMembers_familymembers_table_Attachments</div>
+                <div class="col-md-8">
+                    <button class="btn btn-link text-danger p-0" @onclick="() => DownloadFile(SubmissionDetails.MaritalStatusDocument.Id)">
+                        @SubmissionDetails.MaritalStatusDocument.FileName
+                    </button>
+                </div>
+            </div>
+        }
+  </div>
+
+@if (SubmissionDetails.Dependents != null && SubmissionDetails.Dependents.Any())
+{
+    int i = 0;
+
+    @foreach (var member in SubmissionDetails.Dependents)
+    {
+        i++;
+        
+        <div class="card-body m-0 pl-5">
+            <h2 class="mb-4">
+                <img class="employee-header-icon mt-2 mr-3" src="Images/00 General/employee_name _icon_30x30.svg" alt="@TravelSectionResources.SubmissionReview_Dependent_title @i" style="height: 15px;" />
+                @TravelSectionResources.SubmissionReview_Dependent_title @i
+            </h2>
+
+            <CustomDisplayField Label="@TravelSectionResources.ProfileFamilyMembers_familymembers_table_relation" Text="@SectionLocalizer[$"FamilyMemberRelation_{@member.Relation}"]" LabelCssClas="col-md-4" TextCssClass="col-md-8" CssClass="row form-group" DisplayCopyIcon="false" />
+            <CustomDisplayField Label="@TravelSectionResources.ProfileFamilyMembers_familymembers_table_LN" Text="@member.LastName" LabelCssClas="col-md-4" TextCssClass="col-md-8" CssClass="row form-group" DisplayCopyIcon="true" />
+            <CustomDisplayField Label="@TravelSectionResources.ProfileFamilyMembers_familymembers_table_MN" Text="@member.MiddleName" LabelCssClas="col-md-4" TextCssClass="col-md-8" CssClass="row form-group" DisplayCopyIcon="true" />
+            <CustomDisplayField Label="@TravelSectionResources.ProfileFamilyMembers_familymembers_table_FN" Text="@member.FirstName" LabelCssClas="col-md-4" TextCssClass="col-md-8" CssClass="row form-group" DisplayCopyIcon="true" />
+            <CustomDisplayField Label="@TravelSectionResources.ProfileFamilyMembers_familymembers_table_DOB" Text="@member.DateOfBirth.ToShortDateString()" LabelCssClas="col-md-4" TextCssClass="col-md-8" CssClass="row form-group" DisplayCopyIcon="false" />
+            <CustomDisplayField Label="@TravelSectionResources.ProfileFamilyMembers_familymembers_table_gender" Text="@SectionLocalizer[$"ProfileFamilyMembers_gender_{@member.Gender}"]" LabelCssClas="col-md-4" TextCssClass="col-md-8" CssClass="row form-group" DisplayCopyIcon="false" />
+
+            @if (member.Attachment != null)
+            {
+                <div class="row form-group">
+                    <div class="col-md-4">@TravelSectionResources.ProfileFamilyMembers_familymembers_table_Attachments</div>
+                    <div class="col-md-8">
+                        <button class="btn btn-link text-danger p-0" @onclick="() => DownloadFile(member.Attachment.Id)">@member.Attachment.FileName</button>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+}
+
+    @if (SubmissionDetails.Status == SubmissionStatuses.Pending.Code)
+    {
+    <div class="card-footer row m-0">
+        <p class="col-md-9 my-3 px-0">@TravelSectionResources.SubmissionReview_Footer</p>
+        <div class="col-md-3 text-center mt-3">
+            <button class="btn btn-primary" @onclick="ApproveSubmission">@TravelSectionResources.SubmissionReview_ApproveButton</button>
+        </div>
+    </div>
+    }
+</div>
+}

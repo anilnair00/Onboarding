@@ -1,0 +1,20 @@
+﻿@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.BenefitsPrograms.Resources;
+@using AirCanada.eHR.Onboarding.Entities;
+@inject IStringLocalizer<SectionResources> Localizer
+
+
+<Modal IsOpen="IsOpen" OnClose="OnClose" Title="@SectionResources.Plans_BetterFitLifeAndAccidentalInsurancePlan_title">
+    <ModalBody>
+        <div class="row">
+            <div class="col-md-3"><img src="images/06 benefits/image_benefit_other plans.svg" /></div>
+            <div class="col-md-9">
+                @((MarkupString)SectionResources.Plans_BetterFitLifeAndAccidentalInsurancePlan_desc)
+            </div>
+        </div>
+    </ModalBody>
+    <ModalFooter>
+        <div class="text-center mb-2">
+            <KbArticle class="btn btn-danger external-link mt-3 external-site" DocumentType="KbDocumentTypes.Form" Document="@Constants.BetterFitLifeAndAccidentalInsPlan">@SectionResources.BenefitsPrograms_PlanPopup_ReadEmployeeHandbook</KbArticle>
+        </div>
+    </ModalFooter>
+</Modal>

@@ -1,0 +1,39 @@
+﻿@page "/benefitsprograms"
+@inherits SectionDetailBase;
+@using AirCanada.eHR.Onboarding.Client.Shared.Onboarding;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.BenefitsPrograms.Resources;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.BenefitsPrograms.Tasks;
+@using AirCanada.eHR.Onboarding.Client.Shared.Onboarding.Navigation;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.BenefitsPrograms.Plans;
+@using AirCanada.eHR.Onboarding.Entities;
+
+<SectionDetailsHeader Title="@SectionResources.SectionTitle" />
+
+<WarningLondonProject />
+
+@foreach (var task in ChecklistSection.Tasks.OrderBy(t => t.SortOrder))
+{
+    if (task.Task == SectionTasks.BetterFitPrograms)
+    {
+        <BenefitProgramDesc></BenefitProgramDesc>
+    }
+
+    if (task.Task == SectionTasks.BenefitsTempMgmt)
+    {
+        <BenefitProgramDesc></BenefitProgramDesc>
+    }
+
+    if (task.Task == SectionTasks.BenefitsIAMAW)
+    {
+        <BenefitProgramDesc></BenefitProgramDesc>
+    }
+
+    if (task.Task == SectionTasks.BenefitsUniforAcpaCaldaCupe)
+    {
+        <BenefitProgramDesc></BenefitProgramDesc>
+    }
+}
+
+<BenefitsPlans />
+
+<NavigationButtons Section="@Sections.BenefitsPrograms"></NavigationButtons>

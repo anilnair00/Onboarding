@@ -1,0 +1,22 @@
+﻿@inherits AirCanada.eHR.Onboarding.Client.Pages.ChecklistTaskDetails.ChecklistTaskBase;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.EmployeeIdCard.Resources;
+
+<EditForm Model="@ChecklistTask">
+    <TaskToComplete IsRequired="ChecklistTask.IsRequired" Title="@SectionResources.EmployeeIdCard_title">
+        <Checkbox>
+            <InputCheckbox type="checkbox" @bind-Value="IsComplete" />
+        </Checkbox>
+    </TaskToComplete>
+    <div class="task-content">
+        <img class="employeeid_card" src="Images/04 Employee ID/image_employeeID_card@3x.png" />
+
+        @((MarkupString)SectionResources.EmployeeIdCard_p1)
+        @((MarkupString)SectionResources.EmployeeIdCard_list)
+        @((MarkupString)SectionResources.EmployeeIdCard_p2)
+        @((MarkupString)SectionResources.EmployeeIdCard_p3)
+
+        <img class="employeeid_photo" src="Images/04 Employee ID/image_employeeID_photo@3x.png" />
+
+        <div class="my-4"><ExternalLink Page="@Constants.EmployeeIdCardPage" class="btn btn-danger external-link external-site">@SectionResources.UploadYourPhoto</ExternalLink></div>
+    </div>
+</EditForm>

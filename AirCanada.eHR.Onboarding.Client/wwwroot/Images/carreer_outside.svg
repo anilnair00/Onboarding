@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="24px" height="24px" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>icons/24px/carreer_outside</title>
+    <g id="7.-Mockups" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Professional-info" transform="translate(-497.000000, -615.000000)" fill="#010101" fill-rule="nonzero">
+            <g id="icons/24px/carreer_outside" transform="translate(497.000000, 615.000000)">
+                <rect id="Rectangle" x="5.06063158" y="11.0592" width="1.43157895" height="2.73163636"></rect>
+                <rect id="Rectangle" x="5.06063158" y="16.5216" width="1.43157895" height="2.7312"></rect>
+                <rect id="Rectangle" x="5.06063158" y="5.59636364" width="1.43157895" height="2.7312"></rect>
+                <rect id="Rectangle" x="9.45347368" y="16.5216" width="1.43157895" height="2.7312"></rect>
+                <rect id="Rectangle" x="9.45347368" y="11.0592" width="1.43157895" height="2.73163636"></rect>
+                <rect id="Rectangle" x="9.45347368" y="5.59636364" width="1.43157895" height="2.7312"></rect>
+                <rect id="Rectangle" x="17.6378947" y="14.2084364" width="2.80084211" height="1.48363636"></rect>
+                <rect id="Rectangle" x="17.6378947" y="17.8498909" width="2.80084211" height="1.48363636"></rect>
+                <path d="M15.7183158,23.7010909 L20.8513684,23.7010909 C22.4138947,23.7010909 23.6858947,22.3828364 23.6858947,20.7630545 L23.6858947,9.90938182 L15.7178947,9.90807273 L15.7178947,0.330327273 L0.229052632,0.330327273 L0.229052632,23.7015273 L14.2867368,23.7015273 L15.7183158,23.7015273 L15.7183158,23.7010909 Z M22.2543158,11.3930182 L22.2543158,20.7630545 C22.2543158,21.5650909 21.6244211,22.2174545 20.8513684,22.2174545 L15.7183158,22.2174545 L15.7183158,11.3912727 L22.2543158,11.3930182 Z M1.66063158,22.2174545 L1.66063158,1.81396364 L14.2863158,1.81396364 L14.2863158,9.90763636 L14.2863158,22.2170182 L1.66063158,22.2170182 L1.66063158,22.2174545 Z" id="Shape"></path>
+            </g>
+        </g>
+    </g>
+</svg>

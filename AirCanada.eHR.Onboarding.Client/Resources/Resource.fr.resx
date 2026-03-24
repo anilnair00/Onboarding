@@ -1,0 +1,412 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AccessDeniedMessage" xml:space="preserve">
+    <value>Vous n’avez pas l’autorisation d’accéder à cette page. Veuillez communiquer avec le soutien technique du Carrefour eRH pour faire une demande d’accès.</value>
+  </data>
+  <data name="AccessDeniedPage" xml:space="preserve">
+    <value>Accès refusé</value>
+  </data>
+  <data name="AccessDeniedPageTitle" xml:space="preserve">
+    <value>Accès refusé</value>
+  </data>
+  <data name="AddButtonText" xml:space="preserve">
+    <value>Ajouter</value>
+  </data>
+  <data name="AirCanada" xml:space="preserve">
+    <value>Air Canada</value>
+  </data>
+  <data name="April" xml:space="preserve">
+    <value>Avril</value>
+    <comment>Month name</comment>
+  </data>
+  <data name="August" xml:space="preserve">
+    <value>Août</value>
+    <comment>Month name</comment>
+  </data>
+  <data name="CancelButtonText" xml:space="preserve">
+    <value>Annuler</value>
+  </data>
+  <data name="Country" xml:space="preserve">
+    <value>Province/Pays</value>
+  </data>
+  <data name="DataSave" xml:space="preserve">
+    <value>Enregistrement en cours</value>
+  </data>
+  <data name="December" xml:space="preserve">
+    <value>Décembre</value>
+    <comment>Month name</comment>
+  </data>
+  <data name="DeleteConfirmationMessage" xml:space="preserve">
+    <value>Voulez-vous vraiment supprimer ceci?</value>
+  </data>
+  <data name="DeleteConfirmDialogTitle" xml:space="preserve">
+    <value>Confirmer la suppression</value>
+  </data>
+  <data name="Description" xml:space="preserve">
+    <value>Description</value>
+  </data>
+  <data name="EndDate" xml:space="preserve">
+    <value>Date de fin</value>
+    <comment>Professional page's form input label name</comment>
+  </data>
+  <data name="EndDateValidation" xml:space="preserve">
+    <value>Veuillez indiquer une date de fin</value>
+  </data>
+  <data name="ExpiryDate" xml:space="preserve">
+    <value>Date d’expiration</value>
+  </data>
+  <data name="February" xml:space="preserve">
+    <value>Février</value>
+    <comment>Month name</comment>
+  </data>
+  <data name="Format" xml:space="preserve">
+    <value>Format</value>
+  </data>
+  <data name="Home" xml:space="preserve">
+    <value>Connex RH</value>
+  </data>
+  <data name="January" xml:space="preserve">
+    <value>Janvier</value>
+    <comment>Month name</comment>
+  </data>
+  <data name="July" xml:space="preserve">
+    <value>Juillet</value>
+    <comment>Month name</comment>
+  </data>
+  <data name="June" xml:space="preserve">
+    <value>Juin</value>
+    <comment>Month name</comment>
+  </data>
+  <data name="LoaderText" xml:space="preserve">
+    <value>Chargement en cours...</value>
+  </data>
+  <data name="March" xml:space="preserve">
+    <value>Mars</value>
+    <comment>Month name</comment>
+  </data>
+  <data name="May" xml:space="preserve">
+    <value>Mai</value>
+    <comment>Month name</comment>
+  </data>
+  <data name="ModifyButtonText" xml:space="preserve">
+    <value>Modifier</value>
+  </data>
+  <data name="Month" xml:space="preserve">
+    <value>Mois</value>
+    <comment>Professional page's form input label name</comment>
+  </data>
+  <data name="Months" xml:space="preserve">
+    <value>Mois</value>
+  </data>
+  <data name="NextButtonText" xml:space="preserve">
+    <value>Suivant</value>
+  </data>
+  <data name="November" xml:space="preserve">
+    <value>Novembre</value>
+    <comment>Month name</comment>
+  </data>
+  <data name="October" xml:space="preserve">
+    <value>Octobre</value>
+    <comment>Month name</comment>
+  </data>
+  <data name="Organization" xml:space="preserve">
+    <value>Organisation</value>
+  </data>
+  <data name="PageNotFoundMessage" xml:space="preserve">
+    <value>Désolé, il n’y a rien à cette adresse.</value>
+  </data>
+  <data name="September" xml:space="preserve">
+    <value>Septembre</value>
+    <comment>Month name</comment>
+  </data>
+  <data name="StartDate" xml:space="preserve">
+    <value>Date de début</value>
+    <comment>Professional page's form input label name</comment>
+  </data>
+  <data name="StartDateValidation" xml:space="preserve">
+    <value>Veuillez indiquer une date de début</value>
+  </data>
+  <data name="UnAuthorizedMessage" xml:space="preserve">
+    <value>Vous n’êtes pas autorisé à accéder à cette ressource.</value>
+  </data>
+  <data name="UpdateButtonText" xml:space="preserve">
+    <value>Mettre à jour</value>
+  </data>
+  <data name="Year" xml:space="preserve">
+    <value>Année</value>
+    <comment>Professional page's form input label name</comment>
+  </data>
+  <data name="YearComparisonMessage" xml:space="preserve">
+    <value>L’année de fin ne peut pas précéder l’année de début</value>
+  </data>
+  <data name="Years" xml:space="preserve">
+    <value>Années</value>
+  </data>
+  <data name="Hi" xml:space="preserve">
+    <value>Bonjour</value>
+  </data>
+  <data name="WelcomeToCheckList" xml:space="preserve">
+    <value>Bienvenue à Air Canada! Voici votre liste de contrôle d’intégration.</value>
+  </data>
+  <data name="Of" xml:space="preserve">
+    <value>de</value>
+  </data>
+  <data name="CheckListProgress" xml:space="preserve">
+    <value>Progression de la liste de contrôle</value>
+  </data>
+  <data name="Tasks" xml:space="preserve">
+    <value>tâches</value>
+  </data>
+  <data name="OnboardingSectionTitle" xml:space="preserve">
+    <value>Intégration</value>
+  </data>
+  <data name="OnboardingSectionSubtitle" xml:space="preserve">
+    <value>Bienvenue à Air Canada!</value>
+  </data>
+  <data name="BenefitsProgramsSectionTitle" xml:space="preserve">
+    <value>Régimes d’avantages sociaux</value>
+  </data>
+  <data name="BenefitsProgramsSectionSubtitle" xml:space="preserve">
+    <value>Examinez tous les Régimes d’avantages sociaux</value>
+  </data>
+  <data name="GovernanceDocumentsSectionTitle" xml:space="preserve">
+    <value>Documents de gouvernance</value>
+  </data>
+  <data name="GovernanceDocumentsSectionSubtitle" xml:space="preserve">
+    <value>Documents importants à lire</value>
+  </data>
+  <data name="PayInformationSectionTitle" xml:space="preserve">
+    <value>Renseignements sur la paie</value>
+  </data>
+  <data name="PayInformationSectionSubtitle" xml:space="preserve">
+    <value>Ajoutez les renseignements sur la paie et fiscaux</value>
+  </data>
+  <data name="PensionSectionTitle" xml:space="preserve">
+    <value>Programme de retraite</value>
+  </data>
+  <data name="PensionSectionSubtitle" xml:space="preserve">
+    <value>Examinez les renseignements relatifs au programme de retraite</value>
+  </data>
+  <data name="PersonalInformationSectionTitle" xml:space="preserve">
+    <value>Renseignements personnels</value>
+  </data>
+  <data name="PersonalInformationSectionSubtitle" xml:space="preserve">
+    <value>Examinez vos renseignements</value>
+  </data>
+  <data name="TravelPrivilegesSectionTitle" xml:space="preserve">
+    <value>Facilités de transport</value>
+  </data>
+  <data name="TravelPrivilegesSectionSubtitle" xml:space="preserve">
+    <value>Déplacements de service et voyages d’agrément</value>
+  </data>
+  <data name="UniformSectionTitle" xml:space="preserve">
+    <value>Programme des uniformes</value>
+  </data>
+  <data name="UniformSectionSubtitle" xml:space="preserve">
+    <value>Demandez votre uniforme</value>
+  </data>
+  <data name="Start" xml:space="preserve">
+    <value>Commencer</value>
+  </data>
+  <data name="OnboardingCompletedTitle" xml:space="preserve">
+    <value>Félicitations!</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Fermer</value>
+  </data>
+  <data name="HelpModalTitle" xml:space="preserve">
+    <value>Besoin d’aide? Nous sommes là pour vous!</value>
+  </data>
+  <data name="HelpModalBody" xml:space="preserve">
+    <value>Communiquez avec l’équipe des Services aux employés au &lt;b&gt;1 833 847-EMPL(3675)&lt;/b&gt; ou par courriel à &lt;b&gt;people.employes@aircanada.ca&lt;/b&gt;.&lt;br&gt;&lt;br&gt;Ses membres vous répondront du lundi au vendredi, entre 8 h et 18 h, heure de l’Est (à l'exception des jours fériés chômés publics canadiens).</value>
+  </data>
+  <data name="EmployeeIdCardSectionTitle" xml:space="preserve">
+    <value>Carte d’identité d’employé</value>
+  </data>
+  <data name="EmployeeIdCardSectionSubtitle" xml:space="preserve">
+    <value>Demandez votre carte</value>
+  </data>
+  <data name="BenefitsPrograms_PlanPopup_ReadEmployeeHandbook" xml:space="preserve">
+    <value>Lire le guide de l’employé</value>
+  </data>
+  <data name="DeleteButtonText" xml:space="preserve">
+    <value>Supprimer</value>
+  </data>
+  <data name="btnSectionNavNext" xml:space="preserve">
+    <value>Suivant</value>
+  </data>
+  <data name="btnSectionNavPrev" xml:space="preserve">
+    <value>Précédent</value>
+  </data>
+  <data name="btnSave" xml:space="preserve">
+    <value>Enregistrer</value>
+  </data>
+  <data name="StartingTheApplication" xml:space="preserve">
+    <value>Lancement de l'application ...</value>
+  </data>
+  <data name="Acaeronet" xml:space="preserve">
+    <value>Acaéronet</value>
+  </data>
+  <data name="HrConnex" xml:space="preserve">
+    <value>Connex RH</value>
+  </data>
+  <data name="Help" xml:space="preserve">
+    <value>Aide</value>
+  </data>
+  <data name="MobileBackToNavigation" xml:space="preserve">
+    <value>Début</value>
+  </data>
+  <data name="Upload" xml:space="preserve">
+    <value>Téléverser</value>
+  </data>
+  <data name="DownloadDocument" xml:space="preserve">
+    <value>Télécharger le document</value>
+  </data>
+  <data name="Logout" xml:space="preserve">
+    <value>Fin de session</value>
+  </data>
+  <data name="LastUpdateTime" xml:space="preserve">
+    <value>Dernière mise à jour</value>
+  </data>
+  <data name="RefreshInformation" xml:space="preserve">
+    <value>Actualiser les renseignements</value>
+  </data>
+  <data name="MandatoryTask" xml:space="preserve">
+    <value>Obligatoire pour continuer</value>
+  </data>
+  <data name="btnSubmit" xml:space="preserve">
+    <value>Soumettre</value>
+  </data>
+  <data name="NoFileSelected" xml:space="preserve">
+    <value>Aucun fichier sélectionné</value>
+  </data>
+  <data name="ShineSectionSubtitle" xml:space="preserve">
+    <value>Programme de reconnaissance</value>
+  </data>
+  <data name="ShineSectionTitle" xml:space="preserve">
+    <value>Brille</value>
+  </data>
+  <data name="ConfirmButtonText" xml:space="preserve">
+    <value>Confirmer</value>
+  </data>
+  <data name="BenefitsProgramsSectionSubtitle_LP" xml:space="preserve">
+    <value>Examinez les rensignements relatifs aux avantages sociaux</value>
+  </data>
+</root>

@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Operations Version="1.0" xmlns="http://schemas.microsoft.com/sqlserver/dac/Serialization/2012/02">
+  <Operation Name="Rename Refactor" Key="f69a64a6-4a64-4b37-80a0-57b6782f1ed6" ChangeDateTime="02/04/2022 15:42:49">
+    <Property Name="ElementName" Value="[Checklist].[Attachment].[DocumentType]" />
+    <Property Name="ElementType" Value="SqlSimpleColumn" />
+    <Property Name="ParentElementName" Value="[Checklist].[Attachment]" />
+    <Property Name="ParentElementType" Value="SqlTable" />
+    <Property Name="NewName" Value="AttachmentType" />
+  </Operation>
+</Operations>

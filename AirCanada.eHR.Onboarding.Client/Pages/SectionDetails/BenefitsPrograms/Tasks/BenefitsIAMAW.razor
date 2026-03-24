@@ -1,0 +1,28 @@
+﻿@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.BenefitsPrograms.Resources;
+@inherits AirCanada.eHR.Onboarding.Client.Pages.ChecklistTaskDetails.ChecklistTaskBase;
+
+<EditForm Model="@ChecklistTask">
+    <TaskToComplete IsRequired="ChecklistTask.IsRequired" Title="@SectionTitle">
+        <Checkbox>
+            <InputCheckbox type="checkbox" @bind-Value="IsComplete" />
+        </Checkbox>
+    </TaskToComplete>
+
+    <TempContent EndDate="@(DateTime.Parse("2024-02-10"))">
+        <Content>
+            <div class="task-content">
+                <h3>IAM_IAC_IAF</h3>
+
+                After six months of continuous service, you will be eligible to the Air Canada BetterFit program.Once you are eligible to benefits an email notification will be sent from Air Canada Group Benefits to your Air Canada email address.This email will provide you with information related to the program and enrolment instructions.
+
+                In the interim, if you wish to learn more about this program you may consult the BetterFit Decision Guide.
+            </div>
+        </Content>
+    </TempContent>
+
+    <TempContent StartDate="@(DateTime.Parse("2024-02-10"))">
+        <div class="task-content">
+            @((MarkupString)SectionResources.BenefitsPrograms_IAM_IAC_IAF_LP_desc)
+        </div>
+    </TempContent>
+</EditForm>

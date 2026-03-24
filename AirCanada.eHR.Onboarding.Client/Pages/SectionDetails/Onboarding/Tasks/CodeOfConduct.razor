@@ -1,0 +1,22 @@
+﻿@inherits AirCanada.eHR.Onboarding.Client.Pages.ChecklistTaskDetails.ChecklistTaskBase;
+@using AirCanada.eHR.Onboarding.Client.Helpers
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.Onboarding.Resources;
+
+<EditForm Model="@ChecklistTask">
+    <TaskToComplete IsRequired="ChecklistTask.IsRequired" Title="@SectionResources.CodeOfConduct_title">
+        <Checkbox>
+            <InputCheckbox type="checkbox" @bind-Value="IsComplete" />
+        </Checkbox>
+    </TaskToComplete>
+    <div class="task-content">
+        @((MarkupString)SectionResources.CodeOfConduct_p1)
+
+        <div class="my-4"><ExternalLink Page="@(Constants.EthicsPage + Localization.CurrentLocale)" class="external-link external-site">@SectionResources.CodeOfConduct_download</ExternalLink></div>
+        
+        @((MarkupString)SectionResources.CodeOfConduct_p2)
+
+        <StyledMessage MessageMode="@CommonUIConstants.StyledMessageMode.Information">
+            @((MarkupString)SectionResources.CodeOfConduct_message)
+        </StyledMessage>
+    </div>
+</EditForm>

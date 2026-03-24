@@ -1,0 +1,13 @@
+﻿@if (!IsMinimized)
+{
+    @foreach (var section in AppState.ChecklistSections.Where(s => s.Tasks.Any(t => t.IsToComplete)).OrderBy(s => s.SortOrder))
+    {
+        <div @onclick="@(() => Navigate(section))">
+            <SectionNavItem Section="section"
+            IsSelected="SelectedSection == section.Section"
+            IsLocked="SelectedSection != section.Section && AppState.IsSectionLocked(section.Section)"></SectionNavItem>
+        </div>
+    }
+}
+
+

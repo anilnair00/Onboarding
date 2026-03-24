@@ -1,0 +1,25 @@
+﻿@page "/Document/{FileKey}"
+
+@code {
+    @using AirCanada.eHR.Onboarding.Interfaces.Proxy.Files
+
+    [Parameter]
+    public string FileKey { get; set; }
+
+    public string FullFileKey => $"{FileKey + Localization.CurrentLocale}";
+
+    [Inject]
+    public IDocumentService DocumentService { get; set; }
+
+    [Inject]
+    private IJSRuntime JSRuntime { get; set; }
+
+    protected override async Task OnInitializedAsync()
+    {
+        var fileContent = await DocumentService.DownloadDocumentAsync(FullFileKey);
+
+        await JSRuntime.InvokeVoidAsync("openAsFile", fileContent);
+
+        await base.OnInitializedAsync();
+    }
+}

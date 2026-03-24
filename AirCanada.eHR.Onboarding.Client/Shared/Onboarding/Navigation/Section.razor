@@ -1,0 +1,15 @@
+﻿<div class="d-flex flex-column">
+    <div class="d-flex">
+        <img src="@Icon" class="section-icon" />
+        <div class="section-title-subtitle mt-3 ml-2 mb-0">
+            <div class="section-title">@Title</div>
+            <small class="section-subtitle">@Subtitle</small>
+        </div>
+    </div>
+    <div class="row mb-2">
+        <div class="col-2">@CompletedTasks/@TotalTasks</div>
+        <div class="col-10 section-progress pt-2 pl-0">
+            <RadzenProgressBar Value="@PercentProgress" ShowValue="false"></RadzenProgressBar>
+        </div>
+    </div>
+</div>

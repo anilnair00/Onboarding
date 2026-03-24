@@ -1,0 +1,58 @@
+﻿@using AirCanada.eHR.Onboarding.Client.Resources;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.TravelPrivileges.Resources;
+@using AirCanada.eHR.Onboarding.Entities.Travel
+@inject IStringLocalizer<SectionResources> SectionLocalizer
+
+<EditForm Model="@FamilyMember" OnValidSubmit="@OnSave">
+    <DataAnnotationsValidator />
+    <div>
+        <div class="form-group">
+            <StringInputSelect Label="@SectionResources.ProfileFamilyMembers_familymembers_familymembertypes" @bind-Value="@FamilyMemberType"
+                               class="@(_IsRequiredNotSetFamilyMemberType ? "w-100 invalid input-validate" : "w-100")" Data="@FamilyMemberTypeData"/>
+        </div>
+        <div class="form-group">
+            <StringInputSelect Label="@SectionResources.ProfileFamilyMembers_familymembers_table_relation" @bind-Value="@FamilyMember.Relation"
+                               ValidationFor="@(()=>FamilyMember.Relation)" Data="FamilyMemberRelationData" />
+        </div>
+        <div class="form-group">
+            <CustomInputText @bind-Value="@FamilyMember.FirstName" ValidationFor="@(()=>FamilyMember.FirstName)" Label="@SectionResources.ProfileFamilyMembers_familymembers_table_FN" Id="FirstName" MaxLength="50" />
+        </div>
+        <div class="form-group">
+            <CustomInputText @bind-Value="@FamilyMember.MiddleName" ValidationFor="@(()=>FamilyMember.MiddleName)" Label="@SectionResources.ProfileFamilyMembers_familymembers_table_MN" Id="FirstName" MaxLength="50" />
+        </div>
+        <div class="form-group">
+            <CustomInputText @bind-Value="@FamilyMember.LastName" ValidationFor="@(()=>FamilyMember.LastName)" Label="@SectionResources.ProfileFamilyMembers_familymembers_table_LN" Id="LastName" MaxLength="50" />
+        </div>
+        <div class="form-group">
+            <CustomDateTimePicker Value="@DateOfBirth" MaxValue="DateTime.Today" Required="true"
+                Placeholder="@SectionResources.ProfileFamilyMembers_familymembers_table_DOB"
+                OnValueChanged="(d) => DateOfBirth = d.GetValueOrDefault()"/>
+        </div>
+        <div class="form-group">
+            <StringInputSelect Label="@SectionResources.ProfileFamilyMembers_familymembers_table_gender" @bind-Value="@FamilyMember.Gender"
+                               Data="@FamilyMemberGenderData" />
+        </div>        
+        @if (IsFileUploadRequired)
+        {
+            <CustomInputFileUpload
+                OnFileUpload="OnFileUploadChange"
+                Placeholder="@(FamilyMemberType == "Child" || FamilyMemberType == "NDepChild" ? SectionResources.ProfileFamilyMembers_familymembers_table_Birthcert : SectionResources.ProfileFamilyMembers_familymembers_table_MarriageCommonLaw)"
+                AcceptFiles="image/*"
+                IsRequired="true" FileName="@FamilyMember.Attachment?.FileName"
+                AllowRewrite="true" />
+        }
+    </div>
+    <div class="blazor-modal-footer px-0">
+        <button type="button" class="btn btn-secondary float-left" @onclick="() => OnModalClose.InvokeAsync(this)">@Resource.CancelButtonText</button>
+        @if (!_isSubmitting)
+        {
+            <button type="submit" class="btn btn-primary float-right" disabled="@(DisableSave(context))">@Resource.btnSave</button>
+        }
+        else
+        {
+            <button type="button" class="btn btn-loading float-right" disabled>@Resource.DataSave<span><img src="Images/btn_loader.gif" /></span></button>
+        }
+    </div>
+</EditForm>
+
+

@@ -1,0 +1,40 @@
+﻿@page "/travelprivileges"
+@inherits SectionDetailBase;
+@using AirCanada.eHR.Onboarding.Client.Helpers;
+@using AirCanada.eHR.Onboarding.Client.Resources;
+@using AirCanada.eHR.Onboarding.Client.Shared.Onboarding;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.TravelPrivileges.Tasks;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.TravelPrivileges.Tasks.EmployeeProfileAndFamilyMembers;
+@using AirCanada.eHR.Onboarding.Client.Shared.Onboarding.Navigation;
+@using AirCanada.eHR.Onboarding.Entities;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.TravelPrivileges.Resources;
+
+<SectionDetailsHeader Title="@SectionResources.SectionTitle" />
+
+@foreach (var task in ChecklistSection.Tasks.OrderBy(t => t.SortOrder))
+{
+    if (task.Task == SectionTasks.ETSSignIn)
+    {
+        <ETSSignIn />
+    }
+    if (task.Task == SectionTasks.ETSSignInTCC)
+    {
+        <ETSSignInTcc />
+    }
+    if (task.Task == SectionTasks.EmployeeProfileAndFamilyMembers)
+    {
+        <EmployeeProfileAndFamilyMembers />
+    }
+    if (task.Task == SectionTasks.TravelEligibility)
+    {
+        <TravelEligibility />
+    }
+    if (task.Task == SectionTasks.TravelEligibilityTCC)
+    {
+        <TravelEligibilityTcc />
+    }
+}
+
+<NavigationButtons Section="@Sections.TravelPrivileges"></NavigationButtons>
+
+

@@ -1,0 +1,19 @@
+﻿@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.BenefitsPrograms.Resources;
+@using AirCanada.eHR.Onboarding.Entities;
+
+
+<Modal IsOpen="IsOpen" OnClose="OnClose" Title="@SectionResources.Plans_BasicGroupLifeInsurance_title">
+    <ModalBody>
+        <div class="row">
+            <div class="col-md-3"><img src="images/06 benefits/image_benefit_other plans.svg" /></div>
+            <div class="col-md-9">
+                @((MarkupString)SectionResources.Plans_BasicGroupLifeInsurance_desc)
+            </div>
+        </div>
+    </ModalBody>
+    <ModalFooter>
+        <div class="text-center mb-2">
+            <KbArticle class="btn btn-danger external-link mt-3 external-site" DocumentType="KbDocumentTypes.Form" Document="@Constants.BasicGroupLifeIns">@SectionResources.BenefitsPrograms_PlanPopup_EnrolmentForm</KbArticle>
+        </div>
+    </ModalFooter>
+</Modal>

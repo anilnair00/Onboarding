@@ -1,0 +1,436 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="SectionTitle" xml:space="preserve">
+    <value>Régimes d’avantages sociaux</value>
+  </data>
+  <data name="BetterfitProgramsDesc_p1" xml:space="preserve">
+    <value>&lt;p&gt;En ce qui a trait à votre santé, Air Canada s’engage à s’assurer de la tranquillité d’esprit et de la protection financière de votre famille et de vous-même.&lt;/p&gt;
+&lt;p&gt;Le programme Avantages sur mesure vous permet de choisir le niveau de protection qui convient le mieux à vos besoins et à ceux des personnes à votre charge admissibles. L’outil d’adhésion libre du programme Avantages sur mesure sera accessible peu après votre date d’embauche. Lorsqu’il sera activé, vous recevrez une invitation, à l’aide votre adresse électronique d’Air Canada, à accéder à l’outil. Vous aurez 30 jours pour terminer votre adhésion.&lt;/p&gt;</value>
+  </data>
+  <data name="BetterfitProgramsDesc_table1_Health" xml:space="preserve">
+    <value>Santé</value>
+  </data>
+  <data name="BetterfitProgramsDesc_table1_Dental" xml:space="preserve">
+    <value>Soins dentaires</value>
+  </data>
+  <data name="BetterfitProgramsDesc_table1_Insurance" xml:space="preserve">
+    <value>Assurance de base en cas de décès ou de mutilation par accident</value>
+  </data>
+  <data name="BetterfitProgramsDesc_table_ComfortSlim" xml:space="preserve">
+    <value>Confort modique</value>
+  </data>
+  <data name="BetterfitProgramsDesc_table_Comfort" xml:space="preserve">
+    <value>Confort</value>
+  </data>
+  <data name="BetterfitProgramsDesc_table_ComfortPlus" xml:space="preserve">
+    <value>Confort plus</value>
+  </data>
+  <data name="BetterfitProgramsDesc_p2" xml:space="preserve">
+    <value>&lt;p&gt;Nous vous recommandons de passer en revue le Guide d’aide à la décision du programme Avantages sur mesure avant d’effectuer votre inscription, car il vous présente les différentes options du régime.&lt;/p&gt;
+&lt;p&gt;Si vous ne terminez pas votre adhésion pendant cette période, vous serez inscrit par défaut à la protection individuelle de l’option Confort modique pour le régime d’assurance maladie complémentaire, le régime de soins dentaires, l’assurance vie collective de base et l’assurance de base en cas de décès ou de mutilation par accident. Le cas échéant, tous les crédits flexibles excédentaires seront versés dans le compte gestion-santé (CGS). Votre prochaine occasion de modifier votre protection sera pendant la prochaine période d’adhésion libre annuelle.&lt;/p&gt;
+&lt;p&gt;Veuillez noter que vous ne serez pas automatiquement inscrit au régime d’assurance invalidité, option Confort plus. Cette adhésion ne peut être modifiée ni annulée. Les primes sont entièrement payées par l’employé selon un pourcentage de votre salaire.&lt;/p&gt;</value>
+  </data>
+  <data name="BetterfitProgramsDesc_p3" xml:space="preserve">
+    <value>&lt;p&gt;&lt;b&gt;Protection familiale&lt;/b&gt;&lt;/p&gt;</value>
+  </data>
+  <data name="BetterfitProgramsDesc_p4" xml:space="preserve">
+    <value>Si vous demandez la protection familiale pour les régimes d’assurance maladie complémentaire et de soins dentaires, vous devez ajouter les personnes à votre charge à votre profil d’avantages sociaux au moyen du</value>
+  </data>
+  <data name="BetterfitProgramsDesc_p4_download_title" xml:space="preserve">
+    <value>Profil SécurIndemnité – Personne à charge</value>
+  </data>
+  <data name="BetterfitProgramsDesc_p5" xml:space="preserve">
+    <value>&lt;p&gt;&lt;b&gt;Protection d’assurance vie&lt;/b&gt; &lt;/p&gt;
+&lt;p&gt;Régime collectif d’assurance vie de base (obligatoire)&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Vous serez automatiquement inscrit à cette protection, adhésion qui ne peut être ni modifiée ni annulée.&lt;/li&gt;
+&lt;li&gt;Pour désigner un bénéficiaire pour ce régime, vous devez remplir et soumettre l’Inscription à l’assurance vie collective de base (ACF852), qui se trouve plus bas.&lt;/li&gt;
+&lt;li&gt;Faute de formulaire de désignation de bénéficiaire, votre succession est votre bénéficiaire par défaut.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Assurance de base en cas de décès ou de mutilation par accident&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Votre bénéficiaire est la personne que vous avez désignée pour votre régime collectif d’assurance vie de base.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Régime d’assurance vie complémentaire (facultatif)&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Vous pouvez souscrire une protection d’assurance vie jusqu’à 400 000 $ et jusqu’à 100 000 $ pour votre conjoint. &lt;/li&gt;
+&lt;li&gt;Si votre adhésion est reçue dans les 31 jours suivant la date de votre embauche, vous n’aurez pas à remplir le formulaire de preuve d’assurabilité; votre protection sera automatiquement approuvée. Une adhésion reçue après le 32e jour suivant la date d’embauche requiert de remplir le formulaire de preuve d’assurabilité.&lt;/li&gt;
+&lt;li&gt;Pour demander la protection ci-dessus et en consulter les primes, veuillez vous reporter à l’Adhésion au régime d’assurance vie complémentaire plus bas.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Régime facultatif d’assurance contre les accidents (décès, mutilation et perte d’usage)&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Vous pouvez souscrire une protection jusqu’à 500 000 $.&lt;/li&gt;
+&lt;li&gt;Pour demander la protection ci-dessus et en consulter les primes, veuillez vous reporter au formulaire d’adhésion au régime facultatif d’assurance contre les accidents (décès, mutilation et perte d’usage) plus bas.&lt;/li&gt;
+&lt;/ul&gt;</value>
+  </data>
+  <data name="BetterfitProgramsDesc_table_Comfort_desc" xml:space="preserve">
+    <value>Juste milieu; peut nécessiter des crédits flexibles supplémentaires et des retenues sur le salaire</value>
+  </data>
+  <data name="BetterfitProgramsDesc_table_ComfortPlus_desc" xml:space="preserve">
+    <value>Protection plus complète que celle du régime actuel; nécessite des crédits flexibles supplémentaires ou des retenues sur le salaire</value>
+  </data>
+  <data name="BetterfitProgramsDesc_table_ComfortSlim_desc" xml:space="preserve">
+    <value>Prix inférieur. Libère des crédits flexibles pouvant être utilisés à d’autres fins</value>
+  </data>
+  <data name="BetterfitProgramsDesc_table_OptOut_desc" xml:space="preserve">
+    <value>Vous pouvez choisir de vous retirer de certains régimes et utiliser vos crédits flexibles à d’autres fins</value>
+  </data>
+  <data name="BetterfitProgramsDesc_table_OptOut" xml:space="preserve">
+    <value>Retrait</value>
+  </data>
+  <data name="BetterfitProgramsDesc_table2_DentalPlan" xml:space="preserve">
+    <value>Régime de soins dentaires</value>
+  </data>
+  <data name="BetterfitProgramsDesc_table2_DisabilityPlan" xml:space="preserve">
+    <value>Régime d’assurance invalidité</value>
+  </data>
+  <data name="BetterfitProgramsDesc_table2_HealthPlan" xml:space="preserve">
+    <value>Régime d’assurance maladie complémentaire</value>
+  </data>
+  <data name="BetterfitProgramsDesc_table2_LifeInsurancePlan" xml:space="preserve">
+    <value>Régime d’assurance vie</value>
+  </data>
+  <data name="BetterfitProgramsDesc_table2_ADDPlan" xml:space="preserve">
+    <value>Régime d’assurance en cas de décès ou de mutilation par accident (ADMA)</value>
+  </data>
+  <data name="BetterfitProgramsDesc_title" xml:space="preserve">
+    <value>Programme Avantages sur mesure</value>
+  </data>
+  <data name="BenefitsPrograms_PlanPopup_ReadEmployeeHandbook" xml:space="preserve">
+    <value>Guide de l’employé</value>
+  </data>
+  <data name="Plans_BetterFitSupplementaryHealthPlan_title" xml:space="preserve">
+    <value>Le Régime d’assurance maladie complémentaire – Avantages sur mesure</value>
+  </data>
+  <data name="Plans_GroupDisabilityIncomeProtection_desc" xml:space="preserve">
+    <value>&lt;p&gt;Le Régime collectif de protection de revenu en cas d’invalidité d’Air Canada est conçu pour vous prémunir contre la perte de revenu si vous devez vous absenter du travail pour une courte ou une longue durée en raison d’une maladie ou d’une invalidité. Veuillez noter que vous ne serez pas automatiquement inscrit au régime d’assurance invalidité, option Confort plus. Cette adhésion ne peut être modifiée ni annulée. Les primes sont entièrement payées par l’employé selon un pourcentage de votre salaire. &lt;/p&gt;
+&lt;p&gt;Vous trouverez dans le guide de l’employé une description complète de toutes les dispositions admissibles et des renseignements sur les avantages sociaux.&lt;p/&gt;</value>
+  </data>
+  <data name="Plans_BetterFitDentalPlan_desc" xml:space="preserve">
+    <value>&lt;p&gt;Vous trouverez dans le guide de l’employé une description complète de toutes les dispositions admissibles, des renseignements sur les avantages sociaux et une foire aux questions.&lt;/p&gt;</value>
+  </data>
+  <data name="Plans_BetterFitDentalPlan_title" xml:space="preserve">
+    <value>Avantages sur mesure – Régime de soins dentaires</value>
+  </data>
+  <data name="Plans_GroupDisabilityIncomeProtection_title" xml:space="preserve">
+    <value>Régime collectif de protection du revenu en cas d’invalidité</value>
+  </data>
+  <data name="Plans_BetterFitLifeAndAccidentalInsurancePlan_title" xml:space="preserve">
+    <value>Avantages sur mesure – Régime d’assurance vie et contre les accidents</value>
+  </data>
+  <data name="Plans_BetterFitLifeAndAccidentalInsurancePlan_desc" xml:space="preserve">
+    <value>&lt;p&gt;Vous trouverez dans le guide de l’employé une description complète de toutes les dispositions admissibles, des renseignements sur les avantages sociaux et une foire aux questions.
+&lt;/p&gt;</value>
+  </data>
+  <data name="Plans_BasicGroupLifeInsurance_title" xml:space="preserve">
+    <value>Adhésion à l’Assurance vie collective de base ACF852</value>
+  </data>
+  <data name="Plans_BasicGroupLifeInsurance_desc" xml:space="preserve">
+    <value>&lt;p&gt;Vous êtes automatiquement inscrit à l’Assurance vie collective de base, adhésion qui ne peut être ni modifiée ni annulée.&lt;/p&gt;
+&lt;p&gt;Pour désigner un bénéficiaire pour ce régime, vous devez remplir et soumettre l’Inscription à l’assurance vie collective de base (ACF852). Faute de formulaire de désignation de bénéficiaire, votre succession est votre bénéficiaire par défaut. &lt;/p&gt;</value>
+  </data>
+  <data name="Plans_SupplementalLifeInsurance_title" xml:space="preserve">
+    <value>Adhésion au Régime d’assurance vie complémentaire</value>
+  </data>
+  <data name="Plans_SupplementalLifeInsurance_desc" xml:space="preserve">
+    <value>&lt;p&gt;Pour demander la protection, vous devez remplir et soumettre l’Adhésion au régime d’assurance vie complémentaire.&lt;/p&gt;
+&lt;p&gt;Veuillez vous assurer de consulter les primes, entièrement payées par l’employé.&lt;/p&gt;</value>
+  </data>
+  <data name="Plans_BetterFitSupplementaryHealthPlan_desc" xml:space="preserve">
+    <value>&lt;p&gt;Vous trouverez dans le guide de l’employé une description complète de toutes les dispositions admissibles, des renseignements sur les avantages sociaux et une foire aux questions.&lt;/p&gt;</value>
+  </data>
+  <data name="Plans_VoluntaryAccidentalDeathDismembermentLossOfUse_title" xml:space="preserve">
+    <value>Adhésion au Régime facultatif d’assurance contre les accidents (décès, mutilation et perte d’usage) ACF881</value>
+  </data>
+  <data name="Plans_VoluntaryAccidentalDeathDismembermentLossOfUse_desc" xml:space="preserve">
+    <value>&lt;p&gt;Pour demander la protection, vous devez remplir et soumettre le formulaire d’adhésion à l’Assurance contre les accidents (décès, mutilation et perte d’usage). &lt;/p&gt;
+&lt;p&gt;Veuillez vous assurer de consulter les primes, entièrement payées par l’employé. &lt;/p&gt;</value>
+  </data>
+  <data name="Plans_BetterFitDecisionGuide_title" xml:space="preserve">
+    <value>Guide d’aide à la décision – Avantages sur mesure</value>
+  </data>
+  <data name="Plans_BetterFitDecisionGuide_desc" xml:space="preserve">
+    <value>&lt;p&gt;Le Guide d’aide à la décision donne un aperçu du programme Avantages sur mesure. Il comprend des renseignements utiles sur les différents régimes d’avantages offerts.&lt;/p&gt;</value>
+  </data>
+  <data name="Plans_List_BasicGroupLifeInsurance_title" xml:space="preserve">
+    <value>Assurance vie collective de base</value>
+  </data>
+  <data name="Plans_List_BetterFitDecisionGuide_title" xml:space="preserve">
+    <value>Guide d’aide à la décision du programme Avantages sur mesure</value>
+  </data>
+  <data name="Plans_List_BetterFitDentalPlan_title" xml:space="preserve">
+    <value>Régime de soins dentaires – Avantages sur mesure</value>
+  </data>
+  <data name="Plans_List_BetterFitLifeAndAccidentalInsurancePlan_title" xml:space="preserve">
+    <value>Régime d’assurance vie et contre les accidents – Avantages sur mesure</value>
+  </data>
+  <data name="Plans_List_BetterFitSupplementaryHealthPlan_title" xml:space="preserve">
+    <value>Régime d’assurance maladie complémentaire – Avantages sur mesure</value>
+  </data>
+  <data name="Plans_List_GroupDisabilityIncomeProtection_title" xml:space="preserve">
+    <value>Régime collectif de protection du revenu en cas d’invalidité</value>
+  </data>
+  <data name="Plans_List_VoluntaryAccidentalDeathDismembermentLossOfUse_title" xml:space="preserve">
+    <value>Régime facultatif d’assurance contre les accidents (décès mutilation et perte d’usage)</value>
+  </data>
+  <data name="BetterFit" xml:space="preserve">
+    <value />
+  </data>
+  <data name="Plans_List_SupplementalLifeInsurance_title" xml:space="preserve">
+    <value>Régime d’assurance vie complémentaire</value>
+  </data>
+  <data name="BenefitsPrograms_PlanPopup_EnrolmentForm" xml:space="preserve">
+    <value>Formulaire d'adhésion</value>
+  </data>
+  <data name="BenefitsPrograms_PlanPopup_Premiums" xml:space="preserve">
+    <value>Primes</value>
+  </data>
+  <data name="BenefitsPrograms_PlanPopup_ReadEmployeeGuide" xml:space="preserve">
+    <value>Guide de l’employé</value>
+  </data>
+  <data name="BetterfitPrograms_HRConnex_Message" xml:space="preserve">
+    <value>&lt;b&gt;Important:&lt;/b&gt; Veuillez vous assurer d’avoir une &lt;b&gt;session active dans Connex RH&lt;/b&gt; avant d’ouvrir le fichier PDF. Si vous n’avez pas une session active, veuillez ouvrir une session, puis revenez pour cliquer de nouveau sur le lien.</value>
+  </data>
+  <data name="BenefitsPrograms_MGMT_ATS_Temp_desc" xml:space="preserve">
+    <value>&lt;p&gt;Suivant votre date d'embauche, les Avantages collectifs d’Air Canada vous enverront un avis à votre adresse électronique d’Air Canada. Ce courriel comprendra un sommaire de vos avantages sociaux et les directives d’adhésion.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Protection d’assurance vie&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;Vous pouvez adhérer aux régimes facultatifs suivants:&lt;/p&gt;
+
+&lt;p&gt;Régime d’assurance vie complémentaire (facultatif)&lt;/p&gt;
+&lt;ul&gt;
+    &lt;li&gt;Vous pouvez souscrire une protection d’assurance vie jusqu’à 400 000 $ et jusqu’à 100 000 $ pour votre conjoint.&lt;/li&gt;
+    &lt;li&gt;Si votre adhésion est reçue dans les 31 jours suivant la date de votre embauche, vous n’aurez pas à remplir le formulaire de preuve d’assurabilité; votre protection sera automatiquement approuvée. Une adhésion reçue après le 32e jour suivant la date d’embauche requiert de remplir le formulaire de preuve d’assurabilité.&lt;/li&gt;
+    &lt;li&gt;Pour demander la protection ci-dessus et en consulter les primes, veuillez vous reporter à l’Adhésion au régime d’assurance vie complémentaire plus bas.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;Régime facultatif d’assurance contre les accidents (décès, mutilation et perte d’usage)&lt;/p&gt;
+&lt;ul&gt;
+    &lt;li&gt;Vous pouvez souscrire une protection jusqu’à 500 000 $.&lt;/li&gt;
+    &lt;li&gt;Pour demander la protection ci-dessus et en consulter les primes, veuillez vous reporter au formulaire d’adhésion au régime facultatif d’assurance contre les accidents (décès, mutilation et perte d’usage) plus bas.&lt;/li&gt;
+&lt;/ul&gt;</value>
+  </data>
+  <data name="BenefitsPrograms_MGMT_ATS_Temp_title" xml:space="preserve">
+    <value>Régime d’assurance maladie complémentaire et soins dentaires</value>
+  </data>
+  <data name="BenefitsPrograms_Unifor_ACPA_CALDA_CUPE_desc1" xml:space="preserve">
+    <value>&lt;p&gt;En ce qui a trait à votre santé, Air Canada s’engage à s’assurer de la tranquillité d’esprit et de la protection financière de votre famille et de vous-même.&lt;/p&gt;
+
+
+</value>
+  </data>
+  <data name="BenefitsPrograms_Unifor_ACPA_CALDA_CUPE_title" xml:space="preserve">
+    <value>Régimes d’avantages sociaux</value>
+  </data>
+  <data name="Plans_List_DentalPlan_title" xml:space="preserve">
+    <value>Régime de soins dentaires</value>
+  </data>
+  <data name="Plans_List_LifeAndAccidentalInsurancePlan_title" xml:space="preserve">
+    <value>Régime d’assurance vie et contre les accidents</value>
+  </data>
+  <data name="Plans_List_SupplementaryHealthPlan_title" xml:space="preserve">
+    <value>Régime d’assurance maladie complémentaire</value>
+  </data>
+  <data name="Plans_DentalPlan_desc" xml:space="preserve">
+    <value>&lt;p&gt;Vous trouverez dans le guide de l’employé une description complète de toutes les dispositions admissibles, des renseignements sur les avantages sociaux et une foire aux questions.&lt;/p&gt;</value>
+  </data>
+  <data name="Plans_DentalPlan_title" xml:space="preserve">
+    <value>Régime de soins dentaires</value>
+  </data>
+  <data name="Plans_LifeAndAccidentalInsurancePlan_desc" xml:space="preserve">
+    <value>&lt;p&gt;Vous trouverez dans le guide de l’employé une description complète de toutes les dispositions admissibles, des renseignements sur les avantages sociaux et une foire aux questions.
+&lt;/p&gt;</value>
+  </data>
+  <data name="Plans_LifeAndAccidentalInsurancePlan_title" xml:space="preserve">
+    <value>Régime d’assurance vie et contre les accidents</value>
+  </data>
+  <data name="Plans_SupplementaryHealthPlan_desc" xml:space="preserve">
+    <value>&lt;p&gt;Vous trouverez dans le guide de l’employé une description complète de toutes les dispositions admissibles, des renseignements sur les avantages sociaux et une foire aux questions.&lt;/p&gt;</value>
+  </data>
+  <data name="Plans_SupplementaryHealthPlan_title" xml:space="preserve">
+    <value>Régime d’assurance maladie complémentaire</value>
+  </data>
+  <data name="Plans_GroupDisabilityIncomeProtection_CALDA_ACPA_desc" xml:space="preserve">
+    <value>&lt;p&gt;Le Régime collectif de protection de revenu en cas d’invalidité d’Air Canada est conçu pour vous prémunir contre la perte de revenu si vous devez vous absenter du travail pour une courte ou une longue durée en raison d’une maladie ou d’une invalidité. Cette protection est fournie par Air Canada.&lt;/p&gt;</value>
+  </data>
+  <data name="Plans_List_GroupDisabilityIncomeProtection_CALDA_ACPA_title" xml:space="preserve">
+    <value>Régime collectif de protection du revenu en cas d’invalidité</value>
+  </data>
+  <data name="BenefitsPrograms_Unifor_ACPA_CALDA_CUPE_desc2" xml:space="preserve">
+    <value>Vous êtes automatiquement inscrit à la protection individuelle pour les régimes d'assurance maladie et de soins dentaires. Si vous souhaitez modifier votre protection à une protection familiale, vous devrez accéder à votre</value>
+  </data>
+  <data name="BenefitsPrograms_Unifor_ACPA_CALDA_CUPE_desc3" xml:space="preserve">
+    <value>pour ajouter une ou des personnes à charge. Vous devrez fournir des documents justificatifs.</value>
+  </data>
+  <data name="BenefitsPrograms_Unifor_ACPA_CALDA_CUPE_desc4" xml:space="preserve">
+    <value>&lt;p&gt;Nota : Vous devez inscrire les personnes à votre charge dans les 30 jours suivant votre date d’embauche, sinon votre profil sera modifié à la date de réception de la demande.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Protection d’assurance vie&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;Régime collectif d’assurance vie de base (obligatoire)&lt;/p&gt;
+&lt;ul&gt;
+    &lt;li&gt;Vous serez automatiquement inscrit à cette protection, adhésion qui ne peut être ni modifiée ni annulée.&lt;/li&gt;
+    &lt;li&gt;Pour désigner un bénéficiaire pour ce régime, vous devez remplir et soumettre l’Inscription à l’assurance vie collective de base (ACF852), qui se trouve plus bas.&lt;/li&gt;
+    &lt;li&gt;Faute de formulaire de désignation de bénéficiaire, votre succession est votre bénéficiaire par défaut.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;Régime d’assurance vie complémentaire (facultatif)&lt;/p&gt;
+&lt;ul&gt;
+    &lt;li&gt;Vous pouvez souscrire une protection d’assurance vie jusqu’à 400 000 $ et jusqu’à 100 000 $ pour votre conjoint.&lt;/li&gt;
+    &lt;li&gt;Si votre adhésion est reçue dans les 31 jours suivant la date de votre embauche, vous n’aurez pas à remplir le formulaire de preuve d’assurabilité; votre protection sera automatiquement approuvée. Une adhésion reçue après le 32e jour suivant la date d’embauche requiert de remplir le formulaire de preuve d’assurabilité.&lt;/li&gt;
+    &lt;li&gt;Pour demander la protection ci-dessus et en consulter les primes, veuillez vous reporter au formulaire d’adhésion au régime d’assurance vie complémentaire plus bas.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;Régime facultatif d’assurance contre les accidents (décès, mutilation et perte d’usage)&lt;/p&gt;
+&lt;ul&gt;
+    &lt;li&gt;Vous pouvez souscrire une protection jusqu’à 500 000 $.&lt;/li&gt;
+    &lt;li&gt;Pour demander la protection ci-dessus et en consulter les primes, veuillez vous reporter au formulaire d’adhésion au régime facultatif d’assurance contre les accidents (décès, mutilation et perte d’usage) plus bas.&lt;/li&gt;
+&lt;/ul&gt;</value>
+  </data>
+  <data name="LondonProjectWarning" xml:space="preserve">
+    <value>&lt;h3&gt;Important:&lt;/h3&gt;
+
+&lt;p&gt;&lt;strong&gt;Si votre date d’embauche est antérieure au 1er avril 2024,&lt;/strong&gt; veuillez remplir la section sur les régimes d’avantages sociaux de votre liste de contrôle pour les nouvelles embauches.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Si votre date d’embauche est le 1er avril 2024 ou une date ultérieure,&lt;/strong&gt; veuillez noter que nous changeons de fournisseur d’avantages sociaux à compter du 1er avril 2024. Par conséquent, vous devez vous inscrire au régime d’avantages sociaux directement sur la plateforme de Manuvie. Manuvie vous enverra un avis à votre adresse électronique d’Air Canada dans les deux ou trois jours ouvrables suivant votre date d’embauche.&lt;/p&gt;</value>
+  </data>
+  <data name="BenefitsPrograms_IAM_IAC_IAF_LP_desc" xml:space="preserve">
+    <value>&lt;p&gt;Vous serez admissible au régime d’avantages sociaux après trois (3) mois de service continu. Lorsque vous serez admissible aux avantages sociaux collectifs, vous recevrez à votre adresse électronique d’Air Canada un avis de Manuvie avec un lien pour adhérer au régime d’avantages sociaux.&lt;/p&gt;</value>
+  </data>
+  <data name="BenefitsPrograms_LP_desc" xml:space="preserve">
+    <value>&lt;p&gt;À compter de votre premier jour d’emploi, vous serez admissible à certains avantages sociaux collectifs. Manuvie vous enverra à votre adresse électronique d’Air Canada un avis accompagné d’un lien et de directives sur la façon de procéder pour adhérer au régime d’avantages sociaux. Vous recevrez cet avis dans les deux ou trois jours ouvrables suivant votre date d’embauche.&lt;/p&gt;
+
+&lt;p&gt;Vous pourrez obtenir des renseignements détaillés concernant vos avantages sociaux collectifs en consultant le site de Manuvie à l’intention des participants au régime.&lt;/p&gt;</value>
+  </data>
+  <data name="BenefitsPrograms_MGMT_ATS_Temp_LP_desc" xml:space="preserve">
+    <value>&lt;p&gt;À compter de votre premier jour d’emploi, vous serez admissible à certains avantages sociaux collectifs. Manuvie vous enverra à votre adresse électronique d’Air Canada un avis accompagné d’un lien et de directives sur la façon de procéder pour adhérer au régime d’avantages sociaux. Vous recevrez cet avis dans les deux ou trois jours ouvrables suivant votre date d’embauche.&lt;/p&gt;
+
+&lt;p&gt;Vous pourrez obtenir des renseignements détaillés concernant vos avantages sociaux collectifs en consultant le site de Manuvie à l’intention des participants au régime.&lt;/p&gt;</value>
+  </data>
+  <data name="BenefitsPrograms_Unifor_ACPA_CALDA_CUPE_LP_desc" xml:space="preserve">
+    <value>&lt;p&gt;À compter de votre premier jour d’emploi, vous serez admissible à certains avantages sociaux collectifs. Manuvie vous enverra à votre adresse électronique d’Air Canada un avis accompagné d’un lien et de directives sur la façon de procéder pour adhérer au régime d’avantages sociaux. Vous recevrez cet avis dans les deux ou trois jours ouvrables suivant votre date d’embauche.&lt;/p&gt;
+
+&lt;p&gt;Vous pourrez obtenir des renseignements détaillés concernant vos avantages sociaux collectifs en consultant le site de Manuvie à l’intention des participants au régime.&lt;/p&gt;</value>
+  </data>
+  <data name="BenefitsProgram_title" xml:space="preserve">
+    <value>Régimes d’avantages sociaux</value>
+  </data>
+</root>

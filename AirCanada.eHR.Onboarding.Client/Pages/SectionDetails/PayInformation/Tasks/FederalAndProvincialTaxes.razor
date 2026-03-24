@@ -1,0 +1,38 @@
+﻿@inherits AirCanada.eHR.Onboarding.Client.Pages.ChecklistTaskDetails.ChecklistTaskBase;
+@using AirCanada.eHR.Onboarding.Entities.Checklist;
+@using AirCanada.eHR.Onboarding.Client.Resources;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.PayInformation.Resources;
+
+<EditForm Model="@ChecklistTask">
+    <TaskToComplete IsRequired="ChecklistTask.IsRequired" Title="@SectionResources.FederalAndProvincialTaxes_title">
+        <Checkbox>
+            <InputCheckbox type="checkbox" @bind-Value="IsComplete" />
+        </Checkbox>
+    </TaskToComplete>
+    <div class="task-content">
+        <div class="row p-2">
+            <div class="payment-tax col-md-6 p-1">
+                <div class="payment-tax-header mb-2">@SectionResources.FederalAndProvincialTaxes_FederalTaxes_title</div>
+                <div>
+                    @((MarkupString)SectionResources.FederalAndProvincialTaxes_FederalTaxes_desc)
+
+                    <p><ExternalLink Page="@FederalTaxationSite" class="external-link external-site">@SectionResources.FederalAndProvincialTaxes_FederalTaxes_link_title</ExternalLink></p>
+
+                </div>
+            </div>
+            <div class="payment-tax col-md-6 p-1">
+                <div class="payment-tax-header mb-2">@SectionResources.FederalAndProvincialTaxes_ProvincialTaxes_title</div>
+                <div>
+                    @((MarkupString)SectionResources.FederalAndProvincialTaxes_ProvincialTaxes_desc)
+
+                    <p><ExternalLink Page="@QuebecTaxationSite" class="external-link external-site">@SectionResources.FederalAndProvincialTaxes_ProvincialTaxes_linkQuebec_title</ExternalLink></p>
+
+                    <p><ExternalLink Page="@OtherProvinceTaxationSite" class="external-link external-site">@SectionResources.FederalAndProvincialTaxes_ProvincialTaxes_linkOtherProv_title</ExternalLink></p>
+                </div>
+            </div>
+        </div>
+        <hr class="w-100 ml-0" />
+        <ExternalLink Page="@Constants.UploadTaxFormsPage" class="btn btn-danger external-link external-site my-2">@SectionResources.FederalAndProvincialTaxes_Upload</ExternalLink>
+        <hr class="w-100 ml-0" />
+    </div>
+</EditForm>

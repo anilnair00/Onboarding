@@ -1,0 +1,17 @@
+﻿@inherits AirCanada.eHR.Onboarding.Client.Pages.ChecklistTaskDetails.ChecklistTaskBase;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.Uniform.Resources;
+@using AirCanada.eHR.Onboarding.Client.Resources;
+
+<EditForm Model="@ChecklistTask">
+    <TaskToComplete IsRequired="ChecklistTask.IsRequired" Title="@SectionResources.UniformCUP_title">
+        <Checkbox>
+            <InputCheckbox type="checkbox" @bind-Value="IsComplete" />
+        </Checkbox>
+    </TaskToComplete>
+    <div class="task-content">
+        <img src="Images/10 Uniform/Boutique.png" class="img-fluid" />
+
+        @((MarkupString)SectionResources.UniformCUP_desc)
+    </div>
+
+</EditForm>

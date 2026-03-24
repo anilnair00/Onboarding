@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AirCanada.eHR.Platform.Security.Entities" Version="1.0.9" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.0.0" />
+    <PackageReference Include="MSTest.TestAdapter" Version="2.2.8" />
+    <PackageReference Include="MSTest.TestFramework" Version="2.2.8" />
+    <PackageReference Include="coverlet.collector" Version="3.1.0">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="NSubstitute" Version="4.2.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AirCanada.eHR.Onboarding.Entities\AirCanada.eHR.Onboarding.Entities.csproj" />
+    <ProjectReference Include="..\AirCanada.eHR.Onboarding.Interfaces.Data\AirCanada.eHR.Onboarding.Interfaces.Data.csproj" />
+    <ProjectReference Include="..\AirCanada.eHR.Onboarding.Services\AirCanada.eHR.Onboarding.Services.csproj" />
+  </ItemGroup>
+
+</Project>

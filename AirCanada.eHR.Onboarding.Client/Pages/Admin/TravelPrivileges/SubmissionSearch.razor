@@ -1,0 +1,25 @@
+﻿@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.TravelPrivileges.Resources;
+
+<div class="container-fluid gray-div">
+    <div class="container">
+        <h1 class="mb-4">@SectionResources.SubmissionSearch_title</h1>
+        <div class="form-inline">
+            <div class="form-group row ml-0">
+                <div class="col-md-8 px-0">
+                    <div class="input-section">
+                        <input id="searchEmployeeId" type="text" autocomplete="off" @bind="@EmployeeId" maxlength="8"
+                            class="@(!string.IsNullOrWhiteSpace(EmployeeId)? "update" : string.Empty)" />
+                        <label for="searchEmployeeId" class="label-text">
+                            <span class="content-text">@SectionResources.ProfileFamilyMembers_familymembers_table_EmployeeId</span>
+                        </label>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <button class="btn btn-primary" @onclick="SearchEmployee" disabled="@(string.IsNullOrWhiteSpace(EmployeeId))">
+                        @SectionResources.SubmissionSearch_search_button_text
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

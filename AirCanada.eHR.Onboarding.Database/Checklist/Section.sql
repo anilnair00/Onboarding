@@ -1,0 +1,8 @@
+﻿CREATE TABLE [Checklist].[Section]
+(
+	[Id] INT IDENTITY(1, 1) NOT NULL,
+	[Name] VARCHAR(50) NOT NULL,
+    [SortOrder] INT NOT NULL DEFAULT 0,
+
+	CONSTRAINT [PK_Section] PRIMARY KEY CLUSTERED ([Id])
+)

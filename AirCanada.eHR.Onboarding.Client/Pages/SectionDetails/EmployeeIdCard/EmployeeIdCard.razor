@@ -1,0 +1,18 @@
+﻿@page "/employeeidcard"
+@inherits SectionDetailBase;
+@using AirCanada.eHR.Onboarding.Client.Shared.Onboarding;
+@using AirCanada.eHR.Onboarding.Client.Shared.Onboarding.Navigation;
+@using AirCanada.eHR.Onboarding.Entities;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.EmployeeIdCard.Resources;
+
+<SectionDetailsHeader Title="@SectionResources.SectionTitle" />
+
+@foreach (var task in ChecklistSection.Tasks.OrderBy(t => t.SortOrder))
+{
+    if (task.Task == SectionTasks.EmployeeIdCard)
+    {
+        <AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.EmployeeIdCard.Tasks.EmployeeIdCard />
+    }
+}
+
+<NavigationButtons Section="@Sections.EmployeeIdCard"></NavigationButtons>

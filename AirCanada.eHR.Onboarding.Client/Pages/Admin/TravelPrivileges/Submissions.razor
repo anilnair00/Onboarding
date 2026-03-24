@@ -1,0 +1,40 @@
+﻿@page "/admin"
+@page "/admin/travelprivileges"
+@page "/admin/travelprivileges/{EmployeeId}"
+@using AirCanada.eHR.Onboarding.Entities.Travel;
+@using PersonalSectionResources = AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.PersonalInformation.Resources.SectionResources
+@using TravelSectionResources = AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.TravelPrivileges.Resources.SectionResources
+
+@using AdminResources = AirCanada.eHR.Onboarding.Client.Pages.Admin.Resources.Resource;
+
+<RadzenDataGrid TItem="SubmissionSummary" Data="@Items" AllowPaging="true" PageSize="10" PagerHorizontalAlign="HorizontalAlign.Center" AllowSorting=true PageSizeOptions="_pageSizeOptions" ShowPagingSummary=true PagingSummaryFormat="@AdminResources.PagingSummary" PageSizeText="@AdminResources.PageSizeText">
+    <Columns>
+        <RadzenDataGridColumn TItem="SubmissionSummary" Title="@PersonalSectionResources.PersonalInfo_card_employeeNumber" Sortable=false>
+            <Template Context="data">
+                <a href="Admin/TravelPrivileges/Review/@data.Id">@data.EmployeeId</a>
+            </Template>
+        </RadzenDataGridColumn>
+       @*  <RadzenDataGridColumn TItem="SubmissionSummary" Property="Name" Title="@PersonalSectionResources.PersonalInfo_card_fullName" Sortable=false /> *@
+        <RadzenDataGridColumn TItem="SubmissionSummary" Property="MaritalStatus" Title="@TravelSectionResources.ProfileFamilyMembers_maritalstatus_title" Sortable=false>
+            <Template Context="data">
+                <span>@Localizer[$"MaritalStatus_{data.MaritalStatus}"]</span>
+            </Template>
+        </RadzenDataGridColumn>
+        <RadzenDataGridColumn TItem="SubmissionSummary" Property="MaritalStatusEffectiveDate" Title="@TravelSectionResources.ProfileFamilyMembers_maritalstatus_effectiveDate" Sortable=false>
+            <Template Context="data">
+                <span>@data.MaritalStatusEffectiveDate?.ToShortDateString()</span>
+            </Template>
+        </RadzenDataGridColumn>
+        <RadzenDataGridColumn TItem="SubmissionSummary" Property="AttachmentCount" Title="@TravelSectionResources.ProfileFamilyMembers_familymembers_table_Attachments" Sortable=false />
+        <RadzenDataGridColumn TItem="SubmissionSummary" Property="SubmissionDate" Title="@TravelSectionResources.SubmissionDate" Sortable=true SortOrder="SortOrder.Descending">
+            <Template Context="data">
+                <span>@data.SubmissionDate.ToLocalTime().ToString("yyyy-MM-dd hh:mm tt")</span>
+            </Template>
+        </RadzenDataGridColumn>
+        <RadzenDataGridColumn TItem="SubmissionSummary" Title="@TravelSectionResources.SubmissionStatus" Sortable=false>
+            <Template Context="data">
+                <span class="text-status-@data.Status?.ToLower()">@Localizer[$"SubmissionStatus_{data.Status}"]</span>
+            </Template>
+        </RadzenDataGridColumn>
+    </Columns>
+</RadzenDataGrid>

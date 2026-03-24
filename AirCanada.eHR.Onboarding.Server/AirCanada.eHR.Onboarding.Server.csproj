@@ -1,0 +1,195 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <UserSecretsId>BlazorWASMAppWithSecurity.Server-9D539222-D466-4A4D-BCA1-C91A829C71A9</UserSecretsId>
+    <WebProject_DirectoryAccessLevelKey>0</WebProject_DirectoryAccessLevelKey>
+    <EnableNETAnalyzers>true</EnableNETAnalyzers>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="SecuredFiles\Governance\ets-travel-guide-101-en.pdf" />
+    <None Remove="SecuredFiles\Governance\ets-travel-guide-101-fr.pdf" />
+    <None Remove="SecuredFiles\PensionPlan\Pension Bulletin 1270 - CALDA.pdf" />
+    <None Remove="SecuredFiles\PensionPlan\Pension Bulletin 1270 - CALDA_FR.pdf" />
+    <None Remove="SecuredFiles\PensionPlan\Pension Bulletin 1270 - Unifor_Final_November 2019.pdf" />
+    <None Remove="SecuredFiles\PensionPlan\Pension Bulletin 1270 - Unifor_Final_November 2019_CAE.pdf" />
+    <None Remove="SecuredFiles\PensionPlan\Pension Bulletin 1270 - Unifor_Final_November 2019_CAE_FR.pdf" />
+    <None Remove="SecuredFiles\PensionPlan\Pension Bulletin 1270 - Unifor_Final_November 2019_FR.pdf" />
+    <None Remove="SecuredFiles\PensionPlan\Pension_CALDA.pdf" />
+    <None Remove="SecuredFiles\PensionPlan\Pension_CALDA_fr.pdf" />
+    <None Remove="SecuredFiles\PensionPlan\Pension_CUPE_June 2021.pdf" />
+    <None Remove="SecuredFiles\PensionPlan\Pension_CUPE_June 2021_fr.pdf" />
+    <None Remove="SecuredFiles\PensionPlan\Pension_Executive.pdf" />
+    <None Remove="SecuredFiles\PensionPlan\Pension_Executive_fr.pdf" />
+    <None Remove="SecuredFiles\PensionPlan\Pension_Mgmnt_ATS.pdf" />
+    <None Remove="SecuredFiles\PensionPlan\Pension_Mgmnt_ATS_fr.pdf" />
+    <None Remove="SecuredFiles\PensionPlan\Pension_Sr-Mgmnt.pdf" />
+    <None Remove="SecuredFiles\PensionPlan\Pension_Sr-Mgmnt_fr.pdf" />
+    <None Remove="SecuredFiles\PensionPlan\Pension_Sr-Mgmnt_TCC.pdf" />
+    <None Remove="SecuredFiles\PensionPlan\Pension_Sr-Mgmnt_TCC_fr.pdf" />
+    <None Remove="SecuredFiles\PensionPlan\Pension_Sr-Mgmt_TCC.pdf" />
+    <None Remove="SecuredFiles\PensionPlan\Pension_Sr-Mgmt_TCC_fr.pdf" />
+    <None Remove="SecuredFiles\PensionPlan\Pension_TCC.pdf" />
+    <None Remove="SecuredFiles\PensionPlan\Pension_TCC_fr.pdf" />
+    <None Remove="SecuredFiles\PensionPlan\Pension_Unifor_July 2023.pdf" />
+    <None Remove="SecuredFiles\PensionPlan\Pension_Unifor_July 2023_CAE.pdf" />
+    <None Remove="SecuredFiles\PensionPlan\Pension_Unifor_July 2023_CAE_FR.pdf" />
+    <None Remove="SecuredFiles\PensionPlan\Pension_Unifor_July 2023_fr.pdf" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="SecuredFiles\Governance\ets-travel-guide-101-en.pdf">
+      <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+    <Content Include="SecuredFiles\Governance\ets-travel-guide-101-fr.pdf">
+      <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+    <Content Include="SecuredFiles\PensionPlan\Pension Bulletin 1270 - CALDA.pdf">
+      <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+    <Content Include="SecuredFiles\PensionPlan\Pension Bulletin 1270 - CALDA_FR.pdf">
+      <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+    <Content Include="SecuredFiles\PensionPlan\Pension Bulletin 1270 - Unifor_Final_November 2019.pdf">
+      <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+    <Content Include="SecuredFiles\PensionPlan\Pension Bulletin 1270 - Unifor_Final_November 2019_CAE.pdf">
+      <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+    <Content Include="SecuredFiles\PensionPlan\Pension Bulletin 1270 - Unifor_Final_November 2019_CAE_FR.pdf">
+      <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+    <Content Include="SecuredFiles\PensionPlan\Pension Bulletin 1270 - Unifor_Final_November 2019_FR.pdf">
+      <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+    <Content Include="SecuredFiles\PensionPlan\Pension_CALDA.pdf">
+      <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+    <Content Include="SecuredFiles\PensionPlan\Pension_CALDA_fr.pdf">
+      <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+    <Content Include="SecuredFiles\PensionPlan\Pension_CUPE_June 2021.pdf">
+      <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+    <Content Include="SecuredFiles\PensionPlan\Pension_CUPE_June 2021_fr.pdf">
+      <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+    <Content Include="SecuredFiles\PensionPlan\Pension_Executive.pdf">
+      <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+    <Content Include="SecuredFiles\PensionPlan\Pension_Executive_fr.pdf">
+      <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+    <Content Include="SecuredFiles\PensionPlan\Pension_Mgmnt_ATS.pdf">
+      <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+    <Content Include="SecuredFiles\PensionPlan\Pension_Mgmnt_ATS_fr.pdf">
+      <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+    <Content Include="SecuredFiles\PensionPlan\Pension_Sr-Mgmnt.pdf">
+      <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+    <Content Include="SecuredFiles\PensionPlan\Pension_Sr-Mgmnt_fr.pdf">
+      <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+    <Content Include="SecuredFiles\PensionPlan\Pension_Sr-Mgmnt_TCC.pdf">
+      <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+    <Content Include="SecuredFiles\PensionPlan\Pension_Sr-Mgmnt_TCC_fr.pdf">
+      <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+    <Content Include="SecuredFiles\PensionPlan\Pension_Sr-Mgmt_TCC.pdf">
+      <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+    <Content Include="SecuredFiles\PensionPlan\Pension_Sr-Mgmt_TCC_fr.pdf">
+      <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+    <Content Include="SecuredFiles\PensionPlan\Pension_TCC.pdf">
+      <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+    <Content Include="SecuredFiles\PensionPlan\Pension_TCC_fr.pdf">
+      <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+    <Content Include="SecuredFiles\PensionPlan\Pension_Unifor_July 2023.pdf">
+      <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+    <Content Include="SecuredFiles\PensionPlan\Pension_Unifor_July 2023_CAE.pdf">
+      <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+    <Content Include="SecuredFiles\PensionPlan\Pension_Unifor_July 2023_CAE_FR.pdf">
+      <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+    <Content Include="SecuredFiles\PensionPlan\Pension_Unifor_July 2023_fr.pdf">
+      <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AirCanada.Core.DataAnnotations" Version="1.0.7" />
+    <PackageReference Include="AirCanada.Core.DependencyInjection" Version="2.0.1" />
+    <PackageReference Include="AirCanada.Core.Proxy" Version="1.0.1" />
+    <PackageReference Include="AirCanada.eHR.Core.Server" Version="0.2.1">
+      <ExcludeAssets>contentFiles</ExcludeAssets>
+    </PackageReference>
+    <PackageReference Include="AirCanada.eHR.Core.UI.Entities" Version="0.1.4" />
+    <PackageReference Include="AirCanada.eHR.Platform.EmployeeProfile.Base.Interfaces.Services" Version="2.0.7" />
+    <PackageReference Include="AirCanada.eHR.Platform.EmployeeProfile.Base.Proxy" Version="3.0.0" />
+    <PackageReference Include="AirCanada.eHR.Platform.Security.Entities" Version="1.1.1" />
+    <PackageReference Include="AirCanada.eHR.Platform.Security.Interfaces.Client" Version="1.0.3" />
+    <PackageReference Include="AirCanada.eHR.Platform.Security.MVC" Version="1.1.0" />
+    <PackageReference Include="AirCanada.eHR.Platform.Security.Proxy" Version="2.1.1" />
+    <PackageReference Include="AutoMapper" Version="12.0.1" />
+    <PackageReference Include="AutoMapper.Extensions.Microsoft.DependencyInjection" Version="12.0.1" />
+    <PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly.Server" Version="8.0.16" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.NewtonsoftJson" Version="8.0.16" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AirCanada.eHR.Onboarding.Client\AirCanada.eHR.Onboarding.Client.csproj" />
+    <ProjectReference Include="..\AirCanada.eHR.Onboarding.Interfaces.Services\AirCanada.eHR.Onboarding.Interfaces.Services.csproj" />
+   <ProjectReference Include="..\AirCanada.eHR.Onboarding.Data\AirCanada.eHR.Onboarding.Data.csproj" />
+    <ProjectReference Include="..\AirCanada.eHR.Onboarding.Entities\AirCanada.eHR.Onboarding.Entities.csproj" />
+    <ProjectReference Include="..\AirCanada.eHR.Onboarding.FileStorage\AirCanada.eHR.Onboarding.FileStorage.csproj" />
+    <ProjectReference Include="..\AirCanada.eHR.Onboarding.Interfaces.Data\AirCanada.eHR.Onboarding.Interfaces.Data.csproj" />
+    <ProjectReference Include="..\AirCanada.eHR.Onboarding.Interfaces.Services\AirCanada.eHR.Onboarding.Interfaces.Services.csproj" />
+     <ProjectReference Include="..\AirCanada.eHR.Onboarding.Services\AirCanada.eHR.Onboarding.Services.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Converters\" />
+  </ItemGroup>
+
+</Project>

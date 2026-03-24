@@ -1,0 +1,17 @@
+﻿@page "/completed"
+@using AirCanada.eHR.Onboarding.Client.Shared.Onboarding;
+@using AirCanada.eHR.Onboarding.Client.Helpers;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.Completed.Unions;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.Completed.Resources;
+
+<SectionDetailsHeader Title="@SectionResources.SectionTitle" />
+
+<div class="onboarding-completed">
+    <img src="Images/00 General/Image_congratulations@1x.png" class="w-100" />
+    <div class="text-center mt-2">
+        @if (AppState.EmployeeType == EmployeeType.MGMT || AppState.EmployeeType == EmployeeType.ATS)
+        {
+            <MGMT_ATS></MGMT_ATS>
+        }
+    </div>
+</div>

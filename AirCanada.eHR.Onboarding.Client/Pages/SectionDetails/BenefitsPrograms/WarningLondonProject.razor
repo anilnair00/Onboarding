@@ -1,0 +1,9 @@
+﻿@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.BenefitsPrograms.Resources;
+
+<TempContent StartDate="@(DateTime.Parse("2024-02-01"))" EndDate="@(DateTime.Parse("2024-02-10"))">
+    <Content>
+        <StyledMessage MessageMode="@CommonUIConstants.StyledMessageMode.Warning">
+            @((MarkupString)SectionResources.LondonProjectWarning)
+        </StyledMessage>
+    </Content>
+</TempContent>

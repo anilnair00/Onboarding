@@ -1,0 +1,35 @@
+﻿@using AirCanada.eHR.Onboarding.Client.Helpers;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.Pension.Resources;
+
+@((MarkupString)SectionResources.Pension_MGMT_ATS_TCC_p1)
+
+@((MarkupString)SectionResources.Pension_MGMT_ATS_TCC_list1)
+
+@((MarkupString)SectionResources.Pension_MGMT_ATS_TCC_list2_header)
+
+<div class="mt-3">
+    <div class="row align-items-center mt-2">
+        <div class="col-md-2 text-center mb-3"><img src="Images/07 pension/pension_icon_website.svg" /></div>
+        <div class="col-md-10">
+            @((MarkupString)SectionResources.Pension_MGMT_ATS_TCC_list2_website)
+        </div>
+    </div>
+    <div class="row align-items-center mt-2">
+        <div class="col-md-2 text-center mb-3"><img src="Images/07 pension/pension_icon_summary.svg" /></div>
+        <div class="col-md-10">
+            @((MarkupString)SectionResources.Pension_MGMT_ATS_TCC_list2_summary)
+            <LocalDownloadLink Page="@(Constants.PensionSummaryTCCPage)" class="external-link external-site">@SectionResources.Pension_MGMT_ATS_list2_summary_link_title</LocalDownloadLink>
+        </div>
+    </div>
+</div>
+
+<SaveTheDateMessage MessageText="@SectionResources.Pension_MGMT_ATS_TCC_message" />
+
+<AnyQuestions MessageText="@SectionResources.Pension_MGMT_ATS_TCC_list2_questions" />
+
+
+
+
+
+
+

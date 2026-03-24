@@ -1,0 +1,435 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="SectionTitle" xml:space="preserve">
+    <value>Benefits Programs</value>
+  </data>
+  <data name="BetterfitProgramsDesc_p1" xml:space="preserve">
+    <value>&lt;p&gt;When it comes to your health, Air Canada is committed to ensuring you and your family have peace of mind and financial protection.&lt;/p&gt;
+&lt;p&gt;The BetterFit Program allows you to choose the level of benefit coverage which best suits you and your eligible dependents' needs. The BetterFit open enrolment tool will be available shortly after your hire date. Once it becomes activated, you will be prompted via your Air Canada e-mail to access the tool. You will have 30 days to complete your enrolment.&lt;/p&gt;</value>
+  </data>
+  <data name="BetterfitProgramsDesc_table1_Health" xml:space="preserve">
+    <value>Health</value>
+  </data>
+  <data name="BetterfitProgramsDesc_table2_ADDPlan" xml:space="preserve">
+    <value>Accidental Death and Dismemberment (AD&amp;D) Plan</value>
+  </data>
+  <data name="BetterfitProgramsDesc_table2_LifeInsurancePlan" xml:space="preserve">
+    <value>Life insurance Plan</value>
+  </data>
+  <data name="BetterfitProgramsDesc_table2_DisabilityPlan" xml:space="preserve">
+    <value>Disability Plan</value>
+  </data>
+  <data name="BetterfitProgramsDesc_table2_DentalPlan" xml:space="preserve">
+    <value>Dental Plan</value>
+  </data>
+  <data name="BetterfitProgramsDesc_table2_HealthPlan" xml:space="preserve">
+    <value>Health Plan</value>
+  </data>
+  <data name="BetterfitProgramsDesc_table1_Dental" xml:space="preserve">
+    <value>Dental</value>
+  </data>
+  <data name="BetterfitProgramsDesc_table1_Insurance" xml:space="preserve">
+    <value>Basic Accidental Death &amp; Dismemberment Insurance</value>
+  </data>
+  <data name="BetterfitProgramsDesc_table_ComfortSlim" xml:space="preserve">
+    <value>Comfort Slim</value>
+  </data>
+  <data name="BetterfitProgramsDesc_table_Comfort" xml:space="preserve">
+    <value>Comfort</value>
+  </data>
+  <data name="BetterfitProgramsDesc_table_ComfortPlus" xml:space="preserve">
+    <value>ComfortPlus</value>
+  </data>
+  <data name="BetterfitProgramsDesc_p2" xml:space="preserve">
+    <value>&lt;p&gt;We recommend that you review the &lt;b&gt;BetterFit - Decision Guide&lt;/b&gt;. prior to completing the open enrolment as this will provide you with an overview of the various plan options.&lt;/p&gt;
+&lt;p&gt;If you do not complete your enrolment within this period, you will be enrolled by default with Single coverage in the Comfort Slim option for Health, Dental, Basic Group Life, and Basic AD&amp;D. If applicable, any excess Flex Credits will be placed in the Health Spending Account (HSA). Your next opportunity to modify your coverage would be during the next annual open enrolment period.&lt;/p&gt;
+&lt;p&gt;Please note that you are automatically enrolled in the Comfort Plus Disability Plan. This enrolment cannot be changed or waived. Premiums are fully paid by the employee and are a percentage of your salary.&lt;/p&gt;</value>
+  </data>
+  <data name="BetterfitProgramsDesc_p3" xml:space="preserve">
+    <value>&lt;p&gt;&lt;b&gt;Family Coverage&lt;/b&gt;&lt;/p&gt;</value>
+  </data>
+  <data name="BetterfitProgramsDesc_p4_download_title" xml:space="preserve">
+    <value>ClaimSecure dependent profile</value>
+  </data>
+  <data name="BetterfitProgramsDesc_p4_download_href" xml:space="preserve">
+    <value />
+  </data>
+  <data name="BetterfitProgramsDesc_p4" xml:space="preserve">
+    <value>If you are requesting Family coverage for Health and/or Dental, you will need to add your dependent(s) to your benefits profile via your</value>
+  </data>
+  <data name="BetterfitProgramsDesc_table_OptOut" xml:space="preserve">
+    <value>Opt-Out</value>
+  </data>
+  <data name="BetterfitProgramsDesc_table_Comfort_desc" xml:space="preserve">
+    <value>Middle option and may require extra Flex Credits and payroll deductions</value>
+  </data>
+  <data name="BetterfitProgramsDesc_table_ComfortPlus_desc" xml:space="preserve">
+    <value>More extensive coverage than current plan but requires extra Flex Credits or payroll deductions</value>
+  </data>
+  <data name="BetterfitProgramsDesc_table_ComfortSlim_desc" xml:space="preserve">
+    <value>Less expensive. Frees up Flex Credits to use elsewhere</value>
+  </data>
+  <data name="BetterfitProgramsDesc_table_OptOut_desc" xml:space="preserve">
+    <value>You can elect to opt-out of certain plans and use your Flex Credits elsewhere</value>
+  </data>
+  <data name="BetterfitProgramsDesc_p5" xml:space="preserve">
+    <value>&lt;p&gt;&lt;b&gt;Life Insurance Coverage&lt;/b&gt; &lt;/p&gt;
+&lt;p&gt;Basic Group Life (mandatory)&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;You are automatically enrolled with coverage and this enrolment may not be changed or waived.&lt;/li&gt;
+&lt;li&gt;To designate a Beneficiary for this plan, you must complete and return the Basic Group Life Insurance Enrolment Form (ACF852) available below.&lt;/li&gt;
+&lt;li&gt;In the absence of a Beneficiary Designation form, your Estate will be beneficiary.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Basic AD&amp;D&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;The Beneficiary designation is the same as your Basic Group Life Insurance.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Supplementary Life Insurance (optional) &lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;You can purchase up to $400,000 in coverage for yourself and up to $100,000 for your spouse.&lt;/li&gt;
+&lt;li&gt;If your enrolment is received within 31 days of your hire date, you will not be required to complete the Evidence of Insurability form (EOI); your coverage is automatically approved. Enrolments received exceeding 32 days from hire will require the completion of an EOI.&lt;/li&gt;
+&lt;li&gt;To apply and view the premiums for the above coverage, please access the Supplementary Life Insurance Enrolment Form below.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Voluntary Accidental Death &amp; Dismemberment Insurance (optional) &lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;You can purchase up to $500,000 in coverage. &lt;/li&gt;
+&lt;li&gt;To apply and view the premiums for the above coverage, please access the Voluntary Accidental Death and Dismemberment Enrolment Form below.&lt;/li&gt;
+&lt;/ul&gt;</value>
+  </data>
+  <data name="BetterfitProgramsDesc_title" xml:space="preserve">
+    <value>BetterFit Program</value>
+  </data>
+  <data name="Plans_BetterFitSupplementaryHealthPlan_title" xml:space="preserve">
+    <value>The BetterFit - Supplementary Health Plan</value>
+  </data>
+  <data name="Plans_BetterFitLifeAndAccidentalInsurancePlan_desc" xml:space="preserve">
+    <value>&lt;p&gt;Review the employee handbook for a complete description of all eligible provisions, benefit information, and Frequently Asked Questions (FAQs).&lt;/p&gt;</value>
+  </data>
+  <data name="Plans_BasicGroupLifeInsurance_title" xml:space="preserve">
+    <value>Basic Group Life Insurance ACF852</value>
+  </data>
+  <data name="Plans_BetterFitDecisionGuide_title" xml:space="preserve">
+    <value>The BetterFit programs – Decision guide</value>
+  </data>
+  <data name="Plans_BetterFitDentalPlan_title" xml:space="preserve">
+    <value>BetterFit - Dental Plan</value>
+  </data>
+  <data name="Plans_GroupDisabilityIncomeProtection_title" xml:space="preserve">
+    <value>Group Disability Income Protection</value>
+  </data>
+  <data name="Plans_SupplementalLifeInsurance_title" xml:space="preserve">
+    <value>Supplemental Life Insurance</value>
+  </data>
+  <data name="Plans_BasicGroupLifeInsurance_desc" xml:space="preserve">
+    <value>&lt;p&gt;You are automatically enrolled with Basic Group Life Insurance coverage and this enrolment may not be changed or waived.&lt;/p&gt;
+&lt;p&gt;To designate a Beneficiary for this plan, you must complete and return the Basic Group Life Insurance Enrolment Form (ACF852). In the absence of a Beneficiary Designation form, your Estate will be beneficiary.&lt;/p&gt;</value>
+  </data>
+  <data name="Plans_BetterFitDecisionGuide_desc" xml:space="preserve">
+    <value>&lt;p&gt;The Decision Guide provides a summary of our BetterFit Benefit Program. It contains useful information about the different benefit plans available.&lt;/p&gt;</value>
+  </data>
+  <data name="Plans_BetterFitDentalPlan_desc" xml:space="preserve">
+    <value>&lt;p&gt;Review the employee handbook for a complete description of all eligible provisions, benefit information, and Frequently Asked Questions (FAQs).&lt;/p&gt;</value>
+  </data>
+  <data name="Plans_GroupDisabilityIncomeProtection_desc" xml:space="preserve">
+    <value>&lt;p&gt;The Air Canada Group Disability Income Protection Plan is designed to protect you from loss of income resulting from short or long term periods of absence due to sickness or disability. Please note that you are automatically enrolled in the Comfort Plus Disability Plan. This enrolment cannot be changed or waived. Premiums are fully paid by the employee and are a percentage of your salary.&lt;/p&gt;
+&lt;p&gt;Review the employee handbook for a complete description of all eligible provisions and benefit information.&lt;/p&gt;</value>
+  </data>
+  <data name="Plans_SupplementalLifeInsurance_desc" xml:space="preserve">
+    <value>&lt;p&gt;To apply for coverage, you must complete and return the Supplementary Life Insurance Enrolment Form.&lt;/p&gt;
+&lt;p&gt;Please ensure to review the premiums, as this coverage is fully paid by the employee.&lt;/p&gt;</value>
+  </data>
+  <data name="Plans_VoluntaryAccidentalDeathDismembermentLossOfUse_desc" xml:space="preserve">
+    <value>&lt;p&gt;To apply for coverage, you must complete and return the Voluntary Accidental Death and Dismemberment Insurance Enrolment Form. &lt;/p&gt;
+&lt;p&gt;Please ensure to review the premiums, as this coverage is fully paid by the employee. &lt;/p&gt;</value>
+  </data>
+  <data name="Plans_VoluntaryAccidentalDeathDismembermentLossOfUse_title" xml:space="preserve">
+    <value>Voluntary Accidental Death, Dismemberment &amp; Loss of Use Insurance</value>
+  </data>
+  <data name="Plans_BetterFitSupplementaryHealthPlan_desc" xml:space="preserve">
+    <value>&lt;p&gt;Review the employee handbook for a complete description of all eligible provisions, benefit information, and Frequently Asked Questions (FAQs). &lt;/p&gt;</value>
+  </data>
+  <data name="Plans_BetterFitLifeAndAccidentalInsurancePlan_title" xml:space="preserve">
+    <value>BetterFit - Life and Accidental Insurance Plan</value>
+  </data>
+  <data name="BenefitsPrograms_PlanPopup_ReadEmployeeHandbook" xml:space="preserve">
+    <value>Employee handbook</value>
+  </data>
+  <data name="Plans_List_BasicGroupLifeInsurance_title" xml:space="preserve">
+    <value>Basic Group Life Insurance</value>
+  </data>
+  <data name="Plans_List_BetterFitDecisionGuide_title" xml:space="preserve">
+    <value>Decision Guide</value>
+  </data>
+  <data name="Plans_List_BetterFitDentalPlan_title" xml:space="preserve">
+    <value>Dental Plan</value>
+  </data>
+  <data name="Plans_List_BetterFitLifeAndAccidentalInsurancePlan_title" xml:space="preserve">
+    <value>Life and Accidental Insurance Plan</value>
+  </data>
+  <data name="Plans_List_BetterFitSupplementaryHealthPlan_title" xml:space="preserve">
+    <value>Supplementary Health Plan</value>
+  </data>
+  <data name="Plans_List_GroupDisabilityIncomeProtection_title" xml:space="preserve">
+    <value>Group Disability Income Protection</value>
+  </data>
+  <data name="Plans_List_VoluntaryAccidentalDeathDismembermentLossOfUse_title" xml:space="preserve">
+    <value>Voluntary Accidental Death, Dismemberment &amp; Loss Of Use</value>
+  </data>
+  <data name="BetterFit" xml:space="preserve">
+    <value>BetterFit</value>
+  </data>
+  <data name="Plans_List_SupplementalLifeInsurance_title" xml:space="preserve">
+    <value>Supplemental Life Insurance</value>
+  </data>
+  <data name="BenefitsPrograms_PlanPopup_EnrolmentForm" xml:space="preserve">
+    <value>Enrolment Form</value>
+  </data>
+  <data name="BenefitsPrograms_PlanPopup_Premiums" xml:space="preserve">
+    <value>Premiums</value>
+  </data>
+  <data name="BenefitsPrograms_PlanPopup_ReadEmployeeGuide" xml:space="preserve">
+    <value>Employee guide</value>
+  </data>
+  <data name="BetterfitPrograms_HRConnex_Message" xml:space="preserve">
+    <value>&lt;b&gt;Important:&lt;/b&gt; Please make sure that you have a &lt;b&gt;HR connex session active&lt;/b&gt; when opening the PDF. If you dont have a session active please login and come back to click the link again.</value>
+  </data>
+  <data name="BenefitsPrograms_MGMT_ATS_Temp_desc" xml:space="preserve">
+    <value>&lt;p&gt;Following your date of hire, an email notification will be sent from Air Canada Group Benefits to your Air Canada email address. This email will provide you with a summary of your benefits and enrolment instructions.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Life Insurance&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;You may participate in the following optional plans:&lt;/p&gt;
+
+&lt;p&gt;Supplementary Life Insurance (optional)&lt;/p&gt;
+&lt;ul&gt;
+    &lt;li&gt;You can purchase up to $400,000 in coverage for yourself and up to $100,000 for your spouse.&lt;/li&gt;
+    &lt;li&gt;If your enrolment is received within 31 days of your hire date, you will not be required to complete the Evidence of Insurability form (EOI); your coverage is automatically approved. Enrolments received exceeding 32 days from hire will require the completion of an EOI.&lt;/li&gt;
+    &lt;li&gt;To apply and view the premiums for the above coverage, please access the Supplementary Life Insurance Enrolment Form below.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;Voluntary Accidental Death &amp; Dismemberment Insurance (optional)&lt;/p&gt;
+&lt;ul&gt;
+    &lt;li&gt;You can purchase up to $500,000 in coverage.&lt;/li&gt;
+    &lt;li&gt;To apply and view the premiums for the above coverage, please access the Voluntary Accidental Death and Dismemberment Enrolment Form below.&lt;/li&gt;
+&lt;/ul&gt;</value>
+  </data>
+  <data name="BenefitsPrograms_MGMT_ATS_Temp_title" xml:space="preserve">
+    <value>Supplementary Health and Dental Plan</value>
+  </data>
+  <data name="BenefitsPrograms_Unifor_ACPA_CALDA_CUPE_desc1" xml:space="preserve">
+    <value>&lt;p&gt;When it comes to your health, Air Canada is committed to ensuring you and your family have peace of mind and financial protection.&lt;/p&gt;
+</value>
+  </data>
+  <data name="BenefitsPrograms_Unifor_ACPA_CALDA_CUPE_title" xml:space="preserve">
+    <value>Benefits Programs</value>
+  </data>
+  <data name="Plans_List_DentalPlan_title" xml:space="preserve">
+    <value>Dental Plan</value>
+  </data>
+  <data name="Plans_List_LifeAndAccidentalInsurancePlan_title" xml:space="preserve">
+    <value>Life and Accidental Insurance Plan</value>
+  </data>
+  <data name="Plans_List_SupplementaryHealthPlan_title" xml:space="preserve">
+    <value>Supplementary Health Plan</value>
+  </data>
+  <data name="Plans_DentalPlan_desc" xml:space="preserve">
+    <value>&lt;p&gt;Review the employee handbook for a complete description of all eligible provisions, benefit information, and Frequently Asked Questions (FAQs).&lt;/p&gt;</value>
+  </data>
+  <data name="Plans_DentalPlan_title" xml:space="preserve">
+    <value>Dental Plan</value>
+  </data>
+  <data name="Plans_LifeAndAccidentalInsurancePlan_desc" xml:space="preserve">
+    <value>&lt;p&gt;Review the employee handbook for a complete description of all eligible provisions, benefit information, and Frequently Asked Questions (FAQs).&lt;/p&gt;</value>
+  </data>
+  <data name="Plans_LifeAndAccidentalInsurancePlan_title" xml:space="preserve">
+    <value>Life and Accidental Insurance Plan</value>
+  </data>
+  <data name="Plans_SupplementaryHealthPlan_desc" xml:space="preserve">
+    <value>&lt;p&gt;Review the employee handbook for a complete description of all eligible provisions, benefit information, and Frequently Asked Questions (FAQs). &lt;/p&gt;</value>
+  </data>
+  <data name="Plans_SupplementaryHealthPlan_title" xml:space="preserve">
+    <value>Supplementary Health Plan</value>
+  </data>
+  <data name="Plans_GroupDisabilityIncomeProtection_CALDA_ACPA_desc" xml:space="preserve">
+    <value>&lt;p&gt;The Air Canada Group Disability Income Protection is designed to protect you from loss of income resulting from short or long term periods of absence due to sickness or disability. This coverage is provided by Air Canada.&lt;/p&gt;</value>
+  </data>
+  <data name="Plans_List_GroupDisabilityIncomeProtection_CALDA_ACPA_title" xml:space="preserve">
+    <value>Group Disability Income Protection</value>
+  </data>
+  <data name="BenefitsPrograms_Unifor_ACPA_CALDA_CUPE_desc2" xml:space="preserve">
+    <value>You are automatically enrolled with single coverage for the Health and Dental Plans. If you would like to modify your coverage to family coverage, you will need to access your</value>
+  </data>
+  <data name="BenefitsPrograms_Unifor_ACPA_CALDA_CUPE_desc3" xml:space="preserve">
+    <value>in order to add your eligible dependent(s). You will need to provide supporting documentation.</value>
+  </data>
+  <data name="BenefitsPrograms_Unifor_ACPA_CALDA_CUPE_desc4" xml:space="preserve">
+    <value>&lt;p&gt;Note: You must enroll your dependent(s) within 30 days of your date of hire, otherwise, your profile will be modified from the date the request is received.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Life Insurance Coverage&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;Basic Group Life (mandatory)&lt;/p&gt;
+&lt;ul&gt;
+    &lt;li&gt;You are automatically enrolled with coverage and this enrolment may not be changed or waived.&lt;/li&gt;
+    &lt;li&gt;To designate a Beneficiary for this plan, you must complete and return the Basic Group Life Insurance Enrolment Form (ACF852) available below.&lt;/li&gt;
+    &lt;li&gt;In the absence of a Beneficiary Designation form, your Estate will be beneficiary.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;Supplementary Life Insurance (optional)&lt;/p&gt;
+&lt;ul&gt;
+    &lt;li&gt;You can purchase up to $400,000 in coverage for yourself and up to $100,000 for your spouse.&lt;/li&gt;
+    &lt;li&gt;If your enrolment is received within 31 days of your hire date, you will not be required to complete the Evidence of Insurability form (EOI); your coverage is automatically approved. Enrolments received exceeding 32 days from hire will require the completion of an EOI.&lt;/li&gt;
+    &lt;li&gt;To apply and view the premiums for the above coverage, please access the Supplementary Life Insurance Enrolment Form below.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;Voluntary Accidental Death &amp; Dismemberment Insurance (optional)&lt;/p&gt;
+&lt;ul&gt;
+    &lt;li&gt;You can purchase up to $500,000 in coverage.&lt;/li&gt;
+    &lt;li&gt;To apply and view the premiums for the above coverage, please access the Voluntary Accidental Death and Dismemberment Enrolment Form below.&lt;/li&gt;
+&lt;/ul&gt;</value>
+  </data>
+  <data name="LondonProjectWarning" xml:space="preserve">
+    <value>&lt;h3&gt;Important:&lt;/h3&gt;
+
+&lt;p&gt;&lt;strong&gt;If your hire date is prior to April 1, 2024,&lt;/strong&gt; please complete the Benefit section of your New Hire Checklist.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;If your hire date is on or after April 1, 2024,&lt;/strong&gt; please note we are transitioning benefit provider effective April 1, 2024. Therefore, if you are hired on or after this date, you must complete your benefit enrolment directly on the Manulife platform. Manulife will send you a notification to your Air Canada email address within 2-3 business days following your hire date.&lt;/p&gt;</value>
+  </data>
+  <data name="BenefitsPrograms_IAM_IAC_IAF_LP_desc" xml:space="preserve">
+    <value>&lt;p&gt;You will be eligible to benefits coverage after three (3) months of continuous service. Upon eligibility to group benefits, you will receive a notification to your Air Canada email address from Manulife with a link to access your benefit enrollment.&lt;/p&gt;</value>
+  </data>
+  <data name="BenefitsPrograms_LP_desc" xml:space="preserve">
+    <value>&lt;p&gt;Effective your first day of employment, you will be eligible to certain group benefits. A notification will be sent to your Air Canada email address directly from Manulife with a link and instructions on how to complete your benefit enrolment. You will receive this notification within 2-3 business days following your hire date.&lt;/p&gt;
+
+&lt;p&gt;Detailed information relating to your group benefits will be available to you through the Manulife plan member site.&lt;/p&gt;</value>
+  </data>
+  <data name="BenefitsPrograms_MGMT_ATS_Temp_LP_desc" xml:space="preserve">
+    <value>&lt;p&gt;Effective your first day of employment, you will be eligible to certain group benefits. A notification will be sent to your Air Canada email address directly from Manulife with a link and instructions on how to complete your benefit enrolment. You will receive this notification within 2-3 business days following your hire date.&lt;/p&gt;
+
+&lt;p&gt;Detailed information relating to your group benefits will be available to you through the Manulife plan member site.&lt;/p&gt;</value>
+  </data>
+  <data name="BenefitsPrograms_Unifor_ACPA_CALDA_CUPE_LP_desc" xml:space="preserve">
+    <value>&lt;p&gt;Effective your first day of employment, you will be eligible to certain group benefits. A notification will be sent to your Air Canada email address directly from Manulife with a link and instructions on how to complete your benefit enrolment. You will receive this notification within 2-3 business days following your hire date.&lt;/p&gt;
+
+&lt;p&gt;Detailed information relating to your group benefits will be available to you through the Manulife plan member site.&lt;/p&gt;</value>
+  </data>
+  <data name="BenefitsProgram_title" xml:space="preserve">
+    <value>Benefits Program</value>
+  </data>
+</root>

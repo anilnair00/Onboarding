@@ -1,0 +1,25 @@
+﻿@inherits AirCanada.eHR.Onboarding.Client.Pages.ChecklistTaskDetails.ChecklistTaskBase;
+@using AirCanada.eHR.Onboarding.Client.Helpers;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.GovernanceDocuments.Resources;
+@using AirCanada.eHR.Onboarding.Entities;
+
+<EditForm Model="@ChecklistTask">
+    <TaskToComplete IsRequired="ChecklistTask.IsRequired" Title="@SectionResources.AbsenteeismAttendance_title">
+        <Checkbox>
+            <InputCheckbox type="checkbox" @bind-Value="IsComplete" />
+        </Checkbox>
+    </TaskToComplete>
+    <div class="task-content">
+        <div class="row">
+            <div class="col-md-9 order-md-1 order-2 other-documents-content">
+                @((MarkupString)SectionResources.AbsenteeismAttendance_content)
+                <KbArticle class="external-link external-site" DocumentType="KbDocumentTypes.Form" Document="@Constants.AbsenteeismAndAttendanceStandards">@SectionResources.AbsenteeismAttendance_Click</KbArticle>
+                @((MarkupString)SectionResources.AbsenteeismAttendance_content1)
+            </div>
+            <div class="col-md-3 order-md-2 order-1 other-documents-image"><img src="Images/09 documents/image_governance_Workplace Harassment.svg" /></div>
+        </div>
+        <StyledMessage MessageMode="@CommonUIConstants.StyledMessageMode.Information">
+            @((MarkupString)SectionResources.AbsenteeismAttendance_acknowledge)
+        </StyledMessage>
+    </div>
+</EditForm>

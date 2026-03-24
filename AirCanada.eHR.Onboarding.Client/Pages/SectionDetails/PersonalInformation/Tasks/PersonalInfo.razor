@@ -1,0 +1,90 @@
+﻿@inherits AirCanada.eHR.Onboarding.Client.Pages.ChecklistTaskDetails.ChecklistTaskBase;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.PersonalInformation.Resources;
+
+<EditForm Model="@ChecklistTask">
+    <TaskToComplete IsRequired="ChecklistTask.IsRequired" Title="@SectionResources.PersonalInfo_title">
+        <Checkbox>
+            <InputCheckbox type="checkbox" @bind-Value="IsComplete" />
+        </Checkbox>
+    </TaskToComplete>
+     <div class="task-content">
+        <div class="row personal-info-personal-information mt-4 ml-1">
+            <div class="personal-info-user-info col-8">
+                <table class="table-responsive ml-2">
+                    <tr>
+                        <td>@SectionResources.PersonalInfo_card_fullName</td>
+                        <td>@CommonProfile?.EmployeeName</td>
+                    </tr>
+                    <tr>
+                        <td>@SectionResources.PersonalInfo_card_dateOfBirth</td>
+                        <td>@CommonProfile?.DateOfBirth?.ToShortDateString()</td>
+                    </tr>
+                    <tr>
+                        <td>@SectionResources.PersonalInfo_card_phoneNumber</td>
+                        <td>
+                            @CommonProfile?.PhoneNumber
+                            <ExternalLink Page="@Constants.EditPhoneNumberPage" ConcatQueryStringParameters="@LanguageQueryParam" OnClick="OnEditClick"> 
+                                @if (CommonProfile?.PhoneNumber != null)
+                                {
+                                    <img src="Images/edit.svg">
+                                }
+                                else
+                                {
+                                    <div class="d-md-inline-flex add-button">@SectionResources.AddPhoneNumber</div>
+                                }
+                            </ExternalLink>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>@SectionResources.PersonalInfo_card_homeAddress</td>
+                        <td>
+                            @CommonProfile?.HomeAddress?.ShortAddress
+                            <ExternalLink Page="@Constants.EditHomeAddressPage" ConcatQueryStringParameters="@LanguageQueryParam" OnClick="OnEditClick"> 
+                                @if (CommonProfile?.HomeAddress?.ShortAddress != null)
+
+                                {
+                                    <img src="Images/edit.svg">
+                                }
+                                else
+                                {
+                                    <div class="d-md-inline-flex add-button">@SectionResources.AddHomeAddress</div>
+                                }
+                            </ExternalLink>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>@SectionResources.PersonalInfo_card_emergencyContact</td>
+                        <td>
+                            @CommonProfile?.EmergencyContact?.Name
+                            <ExternalLink Page="@Constants.EditEmergencyContactsPage" ConcatQueryStringParameters="@LanguageQueryParam" OnClick="OnEditClick"> 
+                                @if (CommonProfile?.EmergencyContact != null)
+                                {
+                                    <img src="Images/edit.svg">
+                                }
+                                else
+                                {
+                                    <div class="d-md-inline-flex add-button">@SectionResources.AddEmergencyContact</div>
+                                }
+                            </ExternalLink>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>@SectionResources.PersonalInfo_card_relationship</td>
+                        <td>@(!string.IsNullOrWhiteSpace(CommonProfile?.EmergencyContact?.Relationship) ? SectionLocalizer[$"Relationship{CommonProfile?.EmergencyContact?.Relationship}"] : string.Empty)</td>
+                    </tr>
+                </table>
+            </div>
+            <div class="personal-info-rondelle col-4">
+                <img src="Images/03 Personal info/rondelle_icon.svg" class="mb-3" />
+                <div class="mt-3">
+                    <div><b>@SectionResources.PersonalInfo_card_employeeNumber</b></div>
+                    @CommonProfile?.EmployeeId
+                </div>
+                <div class="mt-3">
+                     <div><b>@SectionResources.PersonalInfo_card_startDate</b></div>
+                    @CommonProfile?.StartDate?.ToShortDateString()
+                </div>
+            </div>
+        </div>
+    </div>
+</EditForm>

@@ -1,0 +1,11 @@
+﻿<h2 class="main-custom-checkbox">
+    <label class="task-label @(IsRequired ? "task-label-required": "")">
+        <span>@Title</span>
+        @Checkbox
+        <span class="custom-checkbox"></span>
+    </label>
+    @if(IsRequired)
+    {
+        <span class="mt-2 mr-2 float-right task-label-required">@Resources.Resource.MandatoryTask</span>
+    }
+</h2>

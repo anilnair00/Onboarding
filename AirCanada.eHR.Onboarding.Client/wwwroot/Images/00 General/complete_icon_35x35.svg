@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="35px" height="35px" viewBox="0 0 35 35" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>Parts / ico / complete</title>
+    <defs>
+        <polygon id="path-1" points="0 0 30 0 30 30 0 30"></polygon>
+    </defs>
+    <g id="Parts-/-ico-/-complete" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Group-3" transform="translate(3.000000, 3.000000)">
+            <mask id="mask-2" fill="white">
+                <use xlink:href="#path-1"></use>
+            </mask>
+            <g id="Clip-2"></g>
+            <path d="M12.9135468,21.1035934 L8.1826793,16.3313787 L10.0914148,14.4091114 L12.9135468,17.2447752 L19.9087355,10.1954593 L21.8174711,12.1177267 L12.9135468,21.1035934 Z M14.9996993,0 C6.71598256,0 -0.00030070666,6.7155315 -0.00030070666,15 C-0.00030070666,23.2844685 6.71598256,30 14.9996993,30 C23.2841678,30 30.0004511,23.2844685 30.0004511,15 C30.0004511,6.7155315 23.2841678,0 14.9996993,0 L14.9996993,0 Z" id="Fill-1" fill="#108C0C" mask="url(#mask-2)"></path>
+        </g>
+    </g>
+</svg>

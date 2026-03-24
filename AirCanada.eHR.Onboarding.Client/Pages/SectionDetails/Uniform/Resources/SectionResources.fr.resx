@@ -1,0 +1,207 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="SectionTitle" xml:space="preserve">
+    <value>Programme des uniformes</value>
+  </data>
+  <data name="UniformSection_UniformNotNeeded" xml:space="preserve">
+    <value>Mon poste ne nécessite pas d’uniforme</value>
+  </data>
+  <data name="UniformSection_UniformNeeded" xml:space="preserve">
+    <value>Mon poste nécessite un uniforme</value>
+  </data>
+  <data name="Uniform_title" xml:space="preserve">
+    <value>Accéder à la boutique électronique Unisync</value>
+  </data>
+  <data name="Uniform_desc" xml:space="preserve">
+    <value>&lt;p class="mt-4"&gt;Suivez les étapes ci-dessous pour accéder au site Web d’Unisync:&lt;/p&gt;
+
+&lt;ul&gt;
+	&lt;li&gt;Cliquez sur le lien d’Unisync : &lt;a href="https://aircanada.unisync.store/default.aspx" class="external-link external-site" target="_blank"&gt;aircanada.unisync.store&lt;/a&gt;.&lt;/li&gt;
+	&lt;li&gt;Ouvrez une session dans la boutique électronique Unisync en utilisant votre matricule d’Air Canada (p. ex. AC012345, « AC » en majuscules).&lt;/li&gt;
+	&lt;li&gt;Entrez votre mot de passe initial, qui correspond à votre &lt;u&gt;nom de famille&lt;/u&gt; tel qu’il est écrit dans votre dossier des RH.&lt;/li&gt;
+	&lt;li&gt;Le système vous invitera à personnaliser votre mot de passe, à ajouter une question de sécurité et à inscrire votre adresse électronique. Il est important d’ajouter votre adresse électronique à votre profil afin qu’Unisync puisse communiquer avec vous lorsque votre commande est prête.&lt;/li&gt;
+	&lt;li&gt;Après avoir modifié votre mot de passe, vous accéderez à la page d’accueil.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;b&gt;Vous recevrez votre uniforme de nouvel employé en deux envois distincts:&lt;/b&gt;
+&lt;ol class="stylish"&gt;
+	&lt;li&gt;Vous pourrez commander la première partie de votre ensemble du nouvel employé à compter de votre premier jour de service actif et vous y aurez accès pendant les 30 jours suivants.&lt;/li&gt;
+	&lt;li&gt;La deuxième partie de votre ensemble du nouvel employé sera déverrouillée 15 jours après votre premier jour de service actif.&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;p&gt;Avant de passer votre première commande d’uniforme, &lt;b&gt;nous vous recommandons fortement de participer à une séance d’essayage à la boutique Unisync la plus proche&lt;/b&gt;. Veuillez noter que les visites sans rendez-vous ne sont pas acceptées. Vous pouvez prendre rendez-vous en ligne (onglet Passer la commande, prise de rendez-vous en boutique) à &lt;a href="https://aircanada.unisync.store/default.aspx" class="external-link external-site" target="_blank"&gt;aircanada.unisync.store&lt;/a&gt; ou en communiquant avec &lt;b&gt;Unisync au 1-833-322-9327&lt;/b&gt;. En ligne, vous devrez entrer votre matricule et votre adresse électronique d’Air Canada.  Précisez la ville où vous voulez faire l’essayage (Montréal, Toronto ou Vancouver), sélectionnez un créneau horaire (de 45 minutes) et inscrivez les renseignements demandés.  Conservez votre numéro de confirmation.&lt;/p&gt;
+
+&lt;p&gt;Si vous n’êtes pas en mesure de vous rendre dans une boutique Unisync, veuillez vous reporter aux tableaux des tailles de chaque élément pour déterminer la taille appropriée de vos vêtements. Si vous avez besoin d’aide pour passer votre commande, n’hésitez pas à communiquer avec Unisync au 1 833 322-9327 ou à &lt;a href="mailto:acservice@unisyncgroup.com"&gt;acservice@unisyncgroup.com&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Pour connaître les mises à jour sur les uniformes et les politiques, ou pour nous faire part d’une préoccupation, nous vous invitons à vous joindre à la communauté Normes en matière d’uniforme et d’image de l’entreprise dans Viva Engage. Pour obtenir un guide complet sur les normes d’uniforme, veuillez consulter le guide sur les normes de style dans Aéronet. La bannière déroulante affichera une diapositive intitulée Guides sur les normes d’uniforme : Trouvez chaussure à votre pied! Cliquez sur cette diapositive pour accéder aux guides sur les normes de style. &lt;/p&gt;
+
+&lt;small&gt;Veuillez noter que le délai de traitement peut prendre jusqu’à cinq jours ouvrables. Après avoir reçu les tailles suggérées, passez votre commande dans le site Web d’Unisync. Pour connaître les mises à jour sur les uniformes et les politiques, ou pour nous faire part d’une préoccupation, nous vous invitons à vous joindre au groupe Normes en matière d’uniforme et d’image de l’entreprise dans Yammer. Pour obtenir le guide complet sur les normes d’uniforme, veuillez consulter le guide approprié sur les normes de style dans ACaéronet &gt; Sous les projecteurs! &gt; Guides sur les normes d’uniforme.&lt;/small&gt;</value>
+  </data>
+  <data name="UniformIAMCAW_desc" xml:space="preserve">
+    <value>&lt;p class="mt-4"&gt;Suivez les étapes ci-dessous pour accéder au site Web d’Unisync:&lt;/p&gt;
+
+&lt;ul&gt;
+	&lt;li&gt;Cliquez sur le lien d’Unisync : &lt;a href="https://aircanada.unisync.store/default.aspx" class="external-link external-site" target="_blank"&gt;aircanada.unisync.store&lt;/a&gt;.&lt;/li&gt;
+	&lt;li&gt;Ouvrez une session dans la boutique électronique Unisync en utilisant votre matricule d’Air Canada (p. ex. AC012345, « AC » en majuscules).&lt;/li&gt;
+	&lt;li&gt;Entrez votre mot de passe initial, qui correspond à votre &lt;u&gt;nom de famille&lt;/u&gt; tel qu’il est écrit dans votre dossier des RH.&lt;/li&gt;
+	&lt;li&gt;Le système vous invitera à personnaliser votre mot de passe, à ajouter une question de sécurité et à inscrire votre adresse électronique. Il est important d’ajouter votre adresse électronique à votre profil afin qu’Unisync puisse communiquer avec vous lorsque votre commande est prête.&lt;/li&gt;
+	&lt;li&gt;Après avoir modifié votre mot de passe, vous accéderez à la page d’accueil.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;Avant de passer votre première commande d’uniforme, nous vous recommandons fortement de participer à une séance d’essayage à la boutique Unisync la plus proche. Veuillez noter que les visites sans rendez-vous ne sont pas acceptées. Vous pouvez prendre rendez-vous en ligne (onglet Passer la commande, prise de rendez-vous en boutique) ou en communiquant avec Unisync au 1 833 322-9327. En ligne, vous devrez entrer votre matricule et votre adresse électronique d’Air Canada.  Précisez la ville où vous voulez faire l’essayage (Montréal, Toronto ou Vancouver), sélectionnez un créneau horaire (de 45 minutes) et inscrivez les renseignements demandés.  Conservez votre numéro de confirmation. &lt;/p&gt;
+
+&lt;p&gt;Si vous n’êtes pas en mesure de vous rendre dans une boutique Unisync, veuillez utiliser les tableaux des tailles pour trouver la taille idéale dans votre profil d’uniforme (sous chaque vêtement), puis passez votre commande (onglet Passer la commande). Si vous avez besoin d’aide pour passer votre commande, n’hésitez pas à communiquer avec Unisync au 1 833 322-9327 ou à &lt;a href="mailto:acservice@unisyncgroup.com"&gt;acservice@unisyncgroup.com&lt;/a&gt;.&lt;/p&gt;
+
+&lt;b&gt;Vous recevrez votre uniforme de nouvel employé en deux envois distincts:&lt;/b&gt;
+&lt;ol class="stylish"&gt;
+	&lt;li&gt;Vous pourrez commander la première partie de votre ensemble du nouvel employé à compter de votre premier jour de service actif et vous y aurez accès pendant les 30 jours suivants. Veuillez commander l’ensemble complet. &lt;/li&gt;
+	&lt;li&gt;La deuxième partie de votre ensemble du nouvel employé sera déverrouillée 15 jours après votre premier jour de service actif. &lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;p&gt;Pour connaître les mises à jour sur les uniformes et les politiques, ou pour nous faire part d’une préoccupation, nous vous invitons à vous joindre à la communauté Normes en matière d’uniforme et d’image de l’entreprise dans Viva Engage. Pour obtenir un guide complet sur les normes d’uniforme, veuillez consulter le guide sur les normes de style dans Aéronet. La bannière déroulante affichera une diapositive intitulée Guides sur les normes d’uniforme : Trouvez chaussure à votre pied! Cliquez sur cette diapositive pour accéder aux guides sur les normes de style. &lt;/p&gt;
+</value>
+  </data>
+  <data name="UniformIAMCAW_title" xml:space="preserve">
+    <value>Accéder à la boutique électronique Unisync</value>
+  </data>
+  <data name="UniformCUP_desc" xml:space="preserve">
+    <value>&lt;p&gt;En qualité de membre du personnel de cabine d’Air Canada, vous faites partie des ambassadeurs au premier plan de notre marque. C’est pourquoi nous vous demandons de faire preuve d’élégance et d’assurance, pour projeter une image impeccable. Pour connaître tous les détails sur les normes de tenue, veuillez consulter le Guide sur les normes de style du Service en vol dans Aéronet. La bannière déroulante affichera une diapositive intitulée Guides sur les normes d’uniforme : Trouvez chaussure à votre pied! Cliquez sur cette diapositive pour accéder aux guides sur les normes de style.  Pour connaître les mises à jour sur les uniformes et les politiques, ou pour nous faire part d’une préoccupation, nous vous invitons à vous joindre à la communauté Normes en matière d’uniforme et d’image de l’entreprise dans Viva Engage.&lt;/p&gt;
+
+&lt;p class="mt-4"&gt;Suivez les étapes ci-dessous pour accéder au site Web d’Unisync:&lt;/p&gt;
+
+&lt;ul&gt;
+	&lt;li&gt;Cliquez sur le lien d’Unisync : &lt;a href="https://aircanada.unisync.store/default.aspx" class="external-link external-site" target="_blank"&gt;aircanada.unisync.store&lt;/a&gt;.&lt;/li&gt;
+	&lt;li&gt;Ouvrez une session dans la boutique électronique Unisync en utilisant votre matricule d’Air Canada (p. ex. AC012345, « AC » en majuscules).&lt;/li&gt;
+	&lt;li&gt;Entrez votre mot de passe initial, qui correspond à votre nom de famille tel qu’il est écrit dans votre dossier des RH.&lt;/li&gt;
+	&lt;li&gt;Le système vous invitera à personnaliser votre mot de passe, à ajouter une question de sécurité et à inscrire votre adresse électronique.&lt;/li&gt;
+&lt;li&gt;Assurez-vous de choisir un mot de passe d’au moins 14 caractères, contenant des lettres, chiffres et symboles.&lt;/li&gt;
+&lt;li&gt;Il est important d’ajouter votre adresse électronique à votre profil afin qu’Unisync puisse communiquer avec vous lorsque votre commande est prête.&lt;/li&gt;
+
+	&lt;li&gt;Après avoir modifié votre mot de passe, vous accéderez à la page d’accueil.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;Avant de commander leur premier uniforme, les employés qui résident près d’une boutique Unisync doivent prendre rendez-vous pour un essayage. Veuillez noter que les visites sans rendez-vous ne sont pas acceptées. Vous pouvez prendre rendez-vous en ligne (onglet Passer la commande, prise de rendez-vous en boutique) ou en communiquant avec Unisync au 1 833 322-9327. Si vous rencontrez un problème lors de l'utilisation du planificateur, ils peuvent vous accorder l'accès. En ligne, vous devrez entrer votre matricule et votre adresse électronique d’Air Canada. Précisez la ville où vous voulez faire l’essayage (Montréal, Toronto ou Vancouver), sélectionnez un créneau horaire (de 45 minutes) et inscrivez les renseignements demandés. Conservez votre numéro de confirmation.&lt;/p&gt;
+
+&lt;p&gt;Si vous n’êtes pas en mesure de vous rendre dans une boutique Unisync, veuillez utiliser les tableaux des tailles mis à votre disposition lorsque vous cliquez sur chaque vêtement d'uniforme, puis passez votre commande (onglet Passer la commande). Si vous avez besoin d’aide pour passer votre commande, n’hésitez pas à communiquer avec Unisync au 1 833 322-9327 ou à &lt;a href="mailto:acservice@unisyncgroup.com"&gt;acservice@unisyncgroup.com&lt;/a&gt;.&lt;/p&gt;
+</value>
+  </data>
+  <data name="UniformCUP_title" xml:space="preserve">
+    <value>Accéder à la boutique électronique Unisync(CUPE)</value>
+  </data>
+</root>

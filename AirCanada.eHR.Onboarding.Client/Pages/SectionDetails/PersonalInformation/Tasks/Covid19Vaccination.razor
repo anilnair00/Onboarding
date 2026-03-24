@@ -1,0 +1,31 @@
+﻿@inherits AirCanada.eHR.Onboarding.Client.Pages.ChecklistTaskDetails.ChecklistTaskBase;
+@using AirCanada.eHR.Onboarding.Client.Helpers
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.PersonalInformation.Resources;
+
+<EditForm Model="@ChecklistTask">
+    <TaskToComplete IsRequired="ChecklistTask.IsRequired" Title="@SectionResources.Covid19_title">
+        <Checkbox>
+            <InputCheckbox type="checkbox" @bind-Value="IsComplete" />
+        </Checkbox>
+    </TaskToComplete>
+    <div class="task-content">
+        <div class="row">
+            <div class="col-md-8 order-md-1 order-2">
+                <div>
+                     @((MarkupString)(@SectionResources.Covid19_p1))
+                </div>
+
+                <apm_do_not-touch>
+                    <ExternalLink Page="@Constants.ReportCovidVaccinationPage" ConcatQueryStringParameters="@CovidToolUrlParams" class="btn btn-danger external-link external-site my-4 w-100 w-md-auto">@SectionResources.Covid19_btnReportVaccination</ExternalLink>
+                </apm_do_not-touch>
+            </div>
+            <div class="col-md-4 order-md-2 order-1 personal-info-vaccination">
+                <img src="Images/03 Personal info/vaccinate_img@3x.png" />
+            </div>
+        </div>        
+        
+        <StyledMessage MessageMode="@CommonUIConstants.StyledMessageMode.Information" CssClass="mt-0">
+            @((MarkupString)SectionResources.Covid19_p2)
+        </StyledMessage>
+    </div>
+</EditForm>

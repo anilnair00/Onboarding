@@ -1,0 +1,44 @@
+﻿@page "/payinformation"
+@inherits SectionDetailBase;
+@using AirCanada.eHR.Onboarding.Client.Helpers;
+@using AirCanada.eHR.Onboarding.Client.Resources;
+@using AirCanada.eHR.Onboarding.Client.Shared.Onboarding;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.PayInformation.Tasks;
+@using AirCanada.eHR.Onboarding.Client.Shared.Onboarding.Navigation;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.PayInformation.Resources;
+@using AirCanada.eHR.Onboarding.Entities;
+
+<SectionDetailsHeader Title="@SectionResources.SectionTitle" />
+
+
+<div class="mb-5">
+    <StyledMessage MessageMode="@CommonUIConstants.StyledMessageMode.Warning">
+        @((MarkupString)SectionResources.SectionWarning)
+    </StyledMessage>
+</div>
+
+@foreach (var task in ChecklistSection.Tasks.OrderBy(t => t.SortOrder))
+{
+    if (task.Task == SectionTasks.DirectDeposit)
+    {
+        <DirectDeposit />
+    }
+    else if (task.Task == SectionTasks.FederalAndProvincialTaxes)
+    {
+        <FederalAndProvincialTaxes />
+    }
+    else if (task.Task == SectionTasks.TimeBank)
+    {
+        <TimeBank />
+    }
+    else if (task.Task == SectionTasks.TimeBankManagementBandEOnly)
+    {
+        <TimeBankManagementBandEOnly />
+    }
+    else if (task.Task == SectionTasks.ViewPayStatements)
+    {
+        <ViewPayStatements />
+    }
+}
+
+<NavigationButtons Section="@Sections.PayInformation"></NavigationButtons>

@@ -1,0 +1,24 @@
+@inherits LayoutComponentBase
+@using Policies = AirCanada.eHR.Core.UI.Helpers.CommonUIConstants.Policies;
+@using AirCanada.eHR.Onboarding.Client.Properties
+@using AirCanada.eHR.Onboarding.Client.Resources
+@using AirCanada.eHR.Onboarding.Client.Pages.Admin.TravelPrivileges
+@layout EHRKioskLayout
+
+@if (UserService.IsTokenAcquired)
+{
+<AuthorizeView Policy="@Policies.AdminAccess">
+    <Authorized>
+        <SubmissionSearch></SubmissionSearch>
+
+        <div class="container py-5">
+            @Body
+        </div>
+    </Authorized>
+    <NotAuthorized>
+        <div class="initializing-display">
+            @Resource.AccessDeniedMessage
+        </div>
+    </NotAuthorized>
+</AuthorizeView>
+}

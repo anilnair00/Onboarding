@@ -1,0 +1,25 @@
+﻿@inherits AirCanada.eHR.Onboarding.Client.Pages.ChecklistTaskDetails.ChecklistTaskBase;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.PayInformation.Resources;
+
+<EditForm Model="@ChecklistTask">
+    <TaskToComplete IsRequired="ChecklistTask.IsRequired" Title="@SectionResources.ViewPayStatements_title">
+        <Checkbox>
+            <InputCheckbox type="checkbox" @bind-Value="IsComplete" />
+        </Checkbox>
+    </TaskToComplete>
+    <div class="task-content">
+        <div class="row">
+            <div class="col-md-7">
+                @((MarkupString)SectionResources.ViewPayStatements_p1)
+                <p><ExternalLink Page="@Constants.PayStatementsPage" class="external-link external-site">@SectionResources.ViewPayStatements_link1_title</ExternalLink></p>
+
+                @((MarkupString)SectionResources.ViewPayStatements_p2)
+                <p><ExternalLink Page="@PayDates" class="external-link external-site">@SectionResources.ViewPayStatements_link2_title</ExternalLink></p>
+            </div>
+            <div class="col-md-5">
+                <img src="Images/05 payment info/@(SectionResources.ViewPayStatements_CompensationImg)" class="img-fluid" />
+            </div>
+        </div>
+    </div>
+
+</EditForm>

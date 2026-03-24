@@ -1,0 +1,205 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="SectionTitle" xml:space="preserve">
+    <value>Uniform program</value>
+  </data>
+  <data name="Uniform_title" xml:space="preserve">
+    <value>Access the Unisync Electronic Boutique</value>
+  </data>
+  <data name="UniformSection_UniformNeeded" xml:space="preserve">
+    <value>My position requires a uniform</value>
+  </data>
+  <data name="UniformSection_UniformNotNeeded" xml:space="preserve">
+    <value>My position doesn't require a uniform</value>
+  </data>
+  <data name="Uniform_desc" xml:space="preserve">
+    <value>&lt;p class="mt-4"&gt;Follow these steps to access the Unisync Website:&lt;/p&gt;
+
+&lt;ul&gt;
+	&lt;li&gt;Click on the Unisync link: &lt;a href="https://aircanada.unisync.store/default.aspx" class="external-link external-site" target="_blank"&gt;aircanada.unisync.store&lt;/a&gt;&lt;/li&gt;
+	&lt;li&gt;Log into the Unisync Electronic Boutique by using your AC employee number (ex.AC012345)  (AC is upper case) as the username.&lt;/li&gt;
+	&lt;li&gt;Enter the initial password which is your &lt;u&gt;last name&lt;/u&gt; as it is written in your HR file.&lt;/li&gt;
+	&lt;li&gt;The system will prompt you to customize your password, add a security question and your email address. It is important to add your email address to your profile as Unisync will communicate with you when your uniform order is ready.&lt;/li&gt;
+	&lt;li&gt;After you successfully change your password, you will be directed to the home page.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;b&gt;Your New Hire Uniform Package comes in two parts:&lt;/b&gt;
+&lt;ol class="stylish"&gt;
+	&lt;li&gt;You will be able to order the first part of your New Hire Package (NHP) as of your first day of active employment and it remains available to you for the next 30 days.&lt;/li&gt;
+	&lt;li&gt;The second part of your New Hire Package is unlocked 15 days after your first day of active employment.&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;p&gt;Before placing your  initial uniform order, &lt;b&gt;we strongly recommend a fitting session with the nearest Unisync boutique&lt;/b&gt;. Please note that walk-ins will not be accepted. You may book your appointment online using the online scheduler (Place Order tab - Book your Boutique Appointment) at &lt;a href="https://aircanada.unisync.store/default.aspx" class="external-link external-site" target="_blank"&gt;aircanada.unisync.store&lt;/a&gt; or by contacting &lt;b&gt;Unisync at 1-833-322-9327&lt;/b&gt;. On the online scheduler, you will be prompted to enter your AC employee number and e-mail address.  Please indicate the location for your fitting (Montreal, Toronto, Vancouver), select a time slot (time slots are 45 minutes) and complete the information required.  Keep a record of your confirmation number.&lt;/p&gt;
+
+&lt;p&gt;If you are from out of town and don’t have access to a Unisync boutique, please refer to the sizing charts available for each item to decide on the appropriate size and fit of your garments. If you require any help with the ordering process, please do not hesitate to contact Unisync at &lt;b&gt;1-833-322-9327&lt;/b&gt; or &lt;a href="mailto:acservice@unisyncgroup.com"&gt;acservice@unisyncgroup.com&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;For uniform updates, policies or concerns, we encourage you to join the Uniform and Corporate Image Standards community on Viva Engage. For a complete guide on uniform standards, kindly consult the Style Standards guide found on ACaeronet. The scrolling banner will show a slide saying ‘Uniform Guides Put Your Best Foot Forward’, simply click on this to access the Style Standards Guides.&lt;/p&gt;
+&lt;small&gt;Please note that turn-around can take up to 5 business days. Once you receive the suggested sizes, please proceed with placing your order through the Unisync website. For uniform updates, policies or concerns, we encourage you to join the Uniform and Corporate Image Standards group on Yammer. For a complete guide on uniform standards kindly consult the appropriate Style Standards guide found on the AC Aeronet &gt; Spotlight &gt; Uniform Standards Books.&lt;/small&gt;</value>
+  </data>
+  <data name="UniformIAMCAW_desc" xml:space="preserve">
+    <value>&lt;p class="mt-4"&gt;Follow these steps to access the Unisync Website:&lt;/p&gt;
+
+&lt;ul&gt;
+	&lt;li&gt;Click on the Unisync link: &lt;a href="https://aircanada.unisync.store/default.aspx" class="external-link external-site" target="_blank"&gt;aircanada.unisync.store&lt;/a&gt;&lt;/li&gt;
+	&lt;li&gt;Log into the Unisync Electronic Boutique by using your AC employee number (ex.AC012345) (AC is upper case) as the username.&lt;/li&gt;
+	&lt;li&gt;Enter the initial password which is your last name as it is written in your HR file.&lt;/li&gt;
+	&lt;li&gt;The system will prompt you to customize your password, add a security question and your AC email address. It is important to add your email address to your profile as Unisync will communicate with you when your uniform order is ready. &lt;/li&gt;
+	&lt;li&gt;After you successfully change your password, you will be directed to a home page.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;Before placing your initial uniform order, we strongly recommend a fitting session with the nearest Unisync boutique. Please note that walk-ins will not be accepted. You may book your appointment online using the online scheduler (Place Order tab - Book your Boutique Appointment) or by contacting Unisync at 1-833-322-9327. On the online scheduler, you will be prompted to enter your AC employee number and e-mail address.  Please indicate the location for your fitting (Montreal, Toronto, Vancouver), select a time slot (time slots are 45 minutes) and complete the information required.  Keep a record of your confirmation number. &lt;/p&gt;
+
+&lt;p&gt;If you are from out of town and don’t have access to a Unisync boutique, please use the sizing charts available in your uniform profile (under each garment) in order to determine the sizes you need for your uniform and proceed with placing your order once completed (Place order tab). If you require any help with the ordering process, please do not hesitate to contact Unisync at &lt;b&gt;1-833-322-9327&lt;/b&gt; or &lt;a href="mailto:acservice@unisyncgroup.com"&gt;acservice@unisyncgroup.com&lt;/a&gt;.&lt;/p&gt;
+
+&lt;b&gt;Please note that your New Hire Uniform Package comes in two parts: &lt;/b&gt;
+&lt;ol class="stylish"&gt;
+	&lt;li&gt;You will be able to order the first part of your New Hire Package (NHP) as of your first day of active employment and it remains available to you for the next 30 days. Please make sure to order the full package.&lt;/li&gt;
+	&lt;li&gt;The second part of your New Hire Package is unlocked 15 days after your first day of active employment.&lt;/li&gt;
+&lt;/ol&gt;
+
+&lt;p&gt;For uniform updates, policies or concerns, we encourage you to join the Uniform and Corporate Image Standards community on Viva Engage. For a complete guide on uniform standards, kindly consult the Style Standards guide found on ACaeronet. The scrolling banner will show a slide saying ‘Uniform Guides Put Your Best Foot Forward’, simply click on this to access the Style Standards Guides.&lt;/p&gt;
+</value>
+  </data>
+  <data name="UniformIAMCAW_title" xml:space="preserve">
+    <value>Access the Unisync Electronic Boutique</value>
+  </data>
+  <data name="UniformCUP_desc" xml:space="preserve">
+    <value>&lt;p&gt; As Air Canada’s cabin crew you are among our most visible brand ambassadors so we ask that you present yourself with grace, poise and an immaculate appearance. For complete details on grooming standards, please consult the IFS Style Standards guide found on ACaeronet. The scrolling banner will show a slide saying ‘Uniform Guides Put Your Best Foot Forward’. Please click on this to access the Style Standards Guides.  For uniform updates, policies or concerns, we encourage you to join the Uniform and Corporate Image Standards community on Viva Engage&lt;/p&gt;
+&lt;p class="mt-4"&gt;Follow these steps to access the Unisync Website:&lt;/p&gt;
+
+&lt;ul&gt;
+	&lt;li&gt;Click on the Unisync link: &lt;a href="https://aircanada.unisync.store/default.aspx" class="external-link external-site" target="_blank"&gt;aircanada.unisync.store&lt;/a&gt;&lt;/li&gt;
+	&lt;li&gt;Log into the Unisync Electronic Boutique by using your AC employee number (ex.AC012345) (AC is upper case) as the username.&lt;/li&gt;
+	&lt;li&gt;Enter the initial password which is your last name as it is written in your HR file.&lt;/li&gt;
+	&lt;li&gt;The system will prompt you to customize your password, add a security question and your AC email address.&lt;/li&gt;
+&lt;li&gt;Please make sure your new password is at least 14 characters long, with letters, numbers and symbols.&lt;/li&gt;
+&lt;li&gt;It is important to add your email address to your profile as Unisync will communicate with you when your uniform order is ready.&lt;/li&gt;
+	&lt;li&gt;After you successfully change your password, you will be directed to a home page.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;Before placing your uniform order, employees residing close to a Unisync boutique are required to make an appointment for a uniform fitting in order to place their initial uniform order. Please note that walk-ins will not be accepted. You may book your appointment online using the online scheduler (Place Order tab - Book your Boutique Appointment) or by contacting Unisync at 1-833-322-9327 if you encounter an issue using the scheduler so they may grant you access. On the online scheduler, you will be prompted to enter your AC employee number and e-mail address. Please indicate the location for your fitting (Montreal, Toronto, Vancouver), select a time slot (time slots are 45 minutes) and complete the information required. Keep a record of your confirmation number. &lt;/p&gt;
+
+&lt;p&gt;If you are from out of town and don’t have access to a Unisync boutique, please use the sizing charts available to you when you click on each uniform garment and place your order once completed (Place order tab). If you require any help with the ordering process, please do not hesitate to contact Unisync at &lt;b&gt;1-833-322-9327&lt;/b&gt; or &lt;a href="mailto:acservice@unisyncgroup.com"&gt;acservice@unisyncgroup.com&lt;/a&gt;.&lt;/p&gt;
+
+</value>
+  </data>
+  <data name="UniformCUP_title" xml:space="preserve">
+    <value>Access the Unisync Electronic Boutique (CUPE)</value>
+  </data>
+</root>

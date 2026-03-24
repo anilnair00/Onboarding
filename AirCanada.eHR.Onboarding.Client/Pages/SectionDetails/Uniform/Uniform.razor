@@ -1,0 +1,36 @@
+﻿@page "/uniform"
+@inherits SectionDetailBase;
+@using AirCanada.eHR.Onboarding.Client.Helpers;
+@using AirCanada.eHR.Onboarding.Client.Resources;
+@using AirCanada.eHR.Onboarding.Client.Shared.Onboarding;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.Uniform.Tasks;
+@using AirCanada.eHR.Onboarding.Client.Shared.Onboarding.Navigation;
+@using AirCanada.eHR.Onboarding.Entities;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.Uniform.Resources;
+
+<SectionDetailsHeader Title="@SectionResources.SectionTitle" />
+
+<EditForm Model="@ChecklistSection">
+    <RadioInput TValue="string" Label="@SectionResources.UniformSection_UniformNeeded" Name="IsUniformNeeded" Value="@("True")" SelectedValue="@_IsUniformNeeded" OnChange="@(() => OnUniformNeededChangeAsync("True"))" />
+    <RadioInput TValue="string" Label="@SectionResources.UniformSection_UniformNotNeeded" Name="IsUniformNeeded" Value="@("False")" SelectedValue="@_IsUniformNeeded" OnChange="@(() => OnUniformNeededChangeAsync("False"))" />
+</EditForm>
+
+@foreach (var task in ChecklistSection.Tasks.OrderBy(t => t.SortOrder))
+{
+    if (task.Task == SectionTasks.Unisync)
+    {
+        <Unisync />
+    }
+    if (task.Task == SectionTasks.UnisyncIAMCAW)
+    {
+        <UnisyncIAMCAW />
+    }
+    if (task.Task == SectionTasks.UnisyncCUP)
+    {
+         <UnisyncCUP />
+    }
+}
+
+<NavigationButtons Section="@Sections.Uniform"></NavigationButtons>
+
+

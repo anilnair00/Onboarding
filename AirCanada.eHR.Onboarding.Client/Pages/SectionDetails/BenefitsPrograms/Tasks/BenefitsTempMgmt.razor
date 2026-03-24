@@ -1,0 +1,23 @@
+﻿@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.BenefitsPrograms.Resources;
+@inherits AirCanada.eHR.Onboarding.Client.Pages.ChecklistTaskDetails.ChecklistTaskBase;
+
+<EditForm Model="@ChecklistTask">
+    <TaskToComplete IsRequired="ChecklistTask.IsRequired" Title="@SectionTitle">
+        <Checkbox>
+            <InputCheckbox type="checkbox" @bind-Value="IsComplete" />
+        </Checkbox>
+    </TaskToComplete>
+    <div class="task-content">
+        <TempContent EndDate="@(DateTime.Parse("2024-02-10"))">
+            <Content>
+                @((MarkupString)SectionResources.BenefitsPrograms_MGMT_ATS_Temp_desc)
+            </Content>
+        </TempContent>
+
+        <TempContent StartDate="@(DateTime.Parse("2024-02-10"))">
+            <Content>
+                @((MarkupString)SectionResources.BenefitsPrograms_MGMT_ATS_Temp_LP_desc)
+            </Content>
+        </TempContent>
+    </div>
+</EditForm>

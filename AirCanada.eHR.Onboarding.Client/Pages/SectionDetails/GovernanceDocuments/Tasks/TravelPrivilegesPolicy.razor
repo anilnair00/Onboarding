@@ -1,0 +1,23 @@
+﻿@inherits AirCanada.eHR.Onboarding.Client.Pages.ChecklistTaskDetails.ChecklistTaskBase;
+@using AirCanada.eHR.Onboarding.Client.Helpers;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.GovernanceDocuments.Resources;
+
+<EditForm Model="@ChecklistTask">
+    <TaskToComplete IsRequired="ChecklistTask.IsRequired" Title="@SectionResources.TravelPrivilegesPolicy_title">
+        <Checkbox>
+            <InputCheckbox type="checkbox" @bind-Value="IsComplete" />
+        </Checkbox>
+    </TaskToComplete>
+    <div class="task-content">
+        <div class="row">
+            <div class="col-md-9 order-md-1 order-2 other-documents-content">
+                @((MarkupString)SectionResources.TravelPrivilegesPolicy_content)
+                <LocalDownloadLink Page="@(Constants.GovernanceTravelPrivilegesPolicy)" class="external-link external-site">@SectionResources.TravelPrivilegesPolicy_playbook</LocalDownloadLink>
+            </div>
+            <div class="col-md-3 order-md-2 order-1 other-documents-image"><img src="Images/09 documents/image_governance_travel_privileges.svg" /></div>
+        </div>
+        <StyledMessage MessageMode="@CommonUIConstants.StyledMessageMode.Information">
+            @((MarkupString)SectionResources.TravelPrivilegesPolicy_acknowledge)
+        </StyledMessage>
+    </div>
+</EditForm>

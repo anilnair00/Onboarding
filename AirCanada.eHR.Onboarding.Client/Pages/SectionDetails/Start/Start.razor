@@ -1,0 +1,28 @@
+﻿@page "/start"
+@using AirCanada.eHR.Onboarding.Client.Resources;
+@using AirCanada.eHR.Onboarding.Client.Helpers;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.Start.Unions;
+
+<div class="task-content">
+    <img src="Images/01 Introduction/Boarding-pass@1x.png" class="w-100 mb-5" />
+
+    @if (AppState.EmployeeType == EmployeeType.MGMT || AppState.EmployeeType == EmployeeType.ATS)
+    {
+        <MGMT_ATS></MGMT_ATS>
+    }
+    else if (AppState.EmployeeType == EmployeeType.RETIREE)
+    {
+        <Retiree></Retiree>
+    }
+    else if (AppState.EmployeeType == EmployeeType.NOB)
+    {
+        <NOB></NOB>
+    }
+ 
+    <div class="text-center mt-2">
+        <button type="button" class="btn-start-onboarding btn btn-danger text-center" @onclick="OnStart">
+            @Resource.Start
+            <img class="float-right mt-1" src="Images/01 Introduction/arrow_start_button.svg" />
+        </button>
+    </div>
+</div>

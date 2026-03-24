@@ -1,0 +1,19 @@
+﻿@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.BenefitsPrograms.Resources;
+@using AirCanada.eHR.Onboarding.Entities;
+
+
+<Modal IsOpen="IsOpen" OnClose="OnClose" Title="@SectionResources.Plans_BetterFitDentalPlan_title">
+    <ModalBody>
+        <div class="row">
+            <div class="col-md-3"><img src="images/06 benefits/image_benefit_BetterFit-Dental Plan.svg" /></div>
+            <div class="col-md-9">
+                @((MarkupString)SectionResources.Plans_BetterFitDentalPlan_desc)
+            </div>
+        </div>
+    </ModalBody>
+    <ModalFooter>
+        <div class="text-center mb-2">
+            <KbArticle class="btn btn-danger external-link mt-3 external-site" DocumentType="KbDocumentTypes.Form" Document="@Constants.BetterFitDentalPlan">@SectionResources.BenefitsPrograms_PlanPopup_ReadEmployeeHandbook</KbArticle>
+        </div>
+    </ModalFooter>
+</Modal>

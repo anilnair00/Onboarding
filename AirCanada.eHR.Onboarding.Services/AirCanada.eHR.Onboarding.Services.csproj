@@ -1,0 +1,32 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Templates\EmployeeTravelProfileEmail.html" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="Templates\EmployeeTravelProfileEmail.html">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AirCanada.Core.Logging" Version="1.0.3" />
+    <PackageReference Include="AirCanada.Core.Messaging" Version="0.1.2-preview" />
+    <PackageReference Include="AirCanada.eHR.Platform.EmployeeProfile.Base.Interfaces.Services" Version="2.0.7" />
+    <PackageReference Include="AirCanada.eHR.Platform.Security.Entities" Version="1.0.9" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Abstractions" Version="6.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AirCanada.eHR.Onboarding.Interfaces.Data\AirCanada.eHR.Onboarding.Interfaces.Data.csproj" />
+    <ProjectReference Include="..\AirCanada.eHR.Onboarding.Interfaces.FileStorage\AirCanada.eHR.Onboarding.Interfaces.FileStorage.csproj" />
+    <ProjectReference Include="..\AirCanada.eHR.Onboarding.Interfaces.Services\AirCanada.eHR.Onboarding.Interfaces.Services.csproj" />
+  </ItemGroup>
+
+</Project>

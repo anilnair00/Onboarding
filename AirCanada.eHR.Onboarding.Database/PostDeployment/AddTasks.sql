@@ -1,0 +1,80 @@
+﻿PRINT N'Updating Tasks'
+SET IDENTITY_INSERT Checklist.Task ON
+
+MERGE Checklist.Task t
+USING (VALUES
+	(1, 1,  'Onboarding Guide', 0, 1, 1, 1),
+	(2, 1,  'Code of Conduct', 1, 2, 1, 1),
+	(3, 1,  'Flight Path Orientation', 0, 3, 0, 1),
+	(4, 2,  'Personal Info', 0, 1, 1, 1),
+	(5, 2,  'COVID-19 Vaccination', 0, 2, 1, 0),
+	(6, 3,  'Employee ID Card', 0, 1, 1, 1),
+	(7, 4,  'Direct Deposit', 0, 1, 1, 1),
+	(8, 4,  'Federal and Provincial Taxes', 0, 2, 1, 1),
+	(9, 4,  'View Pay Statements', 0, 3, 1, 1),
+	(10, 4, 'Time Bank', 0, 4, 1, 1),
+	(11, 5, 'BetterFit Programs', 0, 1, 1, 1),
+	(12, 6, 'Pension Plan', 0, 1, 1, 1),
+	(13, 7, 'ETS SignIn', 0, 1, 1, 1),
+	(14, 7, 'Employee Profile', 0, 2, 1, 1),
+	(15, 8, 'Unisync Guide', 0, 1, 1, 1),
+	(16, 9, 'Safety Management System', 0, 1, 1, 1),
+	(17, 9, 'Official Languages', 0, 2, 1, 1),
+	(18, 9, 'Policy Suspension', 0, 4, 1, 1),
+	(19, 5, 'BetterFit Description', 0, 2, 0, 1),
+	(20, 5, 'Decision Guide', 0, 3, 0, 1),
+	(21, 5, 'BetterFit Supplementary Health Plan', 0, 4, 0, 1),
+	(22, 5, 'BetterFit Dental Plan', 0, 5, 0, 1),
+	(23, 5, 'Group Disability', 0, 6, 0, 1),
+	(24, 5, 'BetterFit Life and Accidental Ins', 0, 7, 0, 1),
+	(25, 5, 'Basic Group Life Ins', 0, 8, 0, 1),
+	(26, 5, 'Supplemental Life Ins', 0, 9, 0, 1),
+	(27, 5, 'Voluntary Accidental Ins', 0, 10, 0, 1),
+	(28, 1, 'Hr Privacy Policy Branch 18 Only', 0, 4, 1, 1),
+	(29, 4, 'Time Bank Management Band EOnly', 0, 5, 1, 1),
+	(30, 6, 'Pension Plan Sr Management', 0, 6, 1, 1),
+	(31, 9, 'Workplace Sexual Harassment Act NewYork City', 0, 5, 1, 1),
+	(32, 9, 'NewJersey State Notice US NewJersey', 0, 6, 1, 1),
+	(33, 9, 'NewJersey State Notice Massachusetts', 0, 7, 1, 1),
+	(34, 9, 'Employment Eligibility USI9', 0, 8, 1, 1),
+	(35, 2, 'Demographic census', 0, 3, 1, 1),
+	(36, 9, 'Workplace Harassment and Violence Prevention', 0, 3, 1, 1),
+	(37, 9, 'Travel Privileges Policy', 0, 3, 1, 1),
+	(38, 7, 'ETS SignIn TCC', 0, 1, 1, 1),
+	(39, 7, 'Travel Eligibility', 0, 3, 0, 1),
+	(40, 7, 'Travel Eligibility TCC', 0, 3, 0, 1),
+	(41, 6, 'Pension Plan Execs', 0, 6, 1, 1),
+	(42, 10, 'Celebrate Employee Success', 0, 1, 1, 1),
+	(43, 10, 'Where do I start', 0, 2, 1, 1),
+	(44, 5, 'Benefits Temp Mgmt', 0, 1, 1, 1),
+	(45, 5, 'Benefits IAM IAC IAF', 0, 1, 1, 1),
+	(46, 6, 'Pension Plan TCC', 0, 1, 1, 1),
+	(47, 6, 'Pension Plan Sr Management TCC', 0, 6, 1, 1),
+	(48, 6, 'Pension Plan Sr Management MD', 0, 6, 1, 1),
+	(49, 6, 'Pension Plan Sr Management TCC MD', 0, 6, 1, 1),
+	(50, 5, 'Benefits Unifor ACPA CALDA CUPE', 0, 1, 1, 1),
+	(51, 6, 'Pension Plan CALDA', 0, 6, 1, 1),
+	(52, 5, 'Supplementary Health Plan', 0, 4, 0, 1),
+	(53, 5, 'Dental Plan', 0, 5, 0, 1),
+	(54, 5, 'Life and Accidental Ins', 0, 7, 0, 1),
+	(55, 5, 'Group Disability Income Protection', 0, 6, 0, 1),
+	(56, 6, 'Pension Plan CAW CAI CFO', 0, 6, 1, 1),
+	(57, 8, 'Unisync Guide IAM CAW', 0, 1, 1, 1),
+	(58, 6, 'Pension Plan CUP', 0, 6, 1, 1),
+	(59, 8, 'Unisync Guide CUP', 0, 1, 1, 1),
+	(60, 6, 'Pension Plan CAE', 0, 6, 1, 1),
+	(61, 9, 'Absenteeism and Attendance Standards', 0, 6, 1, 1)
+
+) AS s (Id, SectionId, Name, IsRequired, SortOrder, IsToComplete, IsActive) ON t.Id = s.Id
+WHEN MATCHED THEN UPDATE SET
+	t.SectionId = s.SectionId,
+	t.Name = s.Name,
+	t.IsRequired = s.IsRequired,
+	SortOrder = s.SortOrder,
+	IsToComplete = s.IsToComplete,
+	t.IsActive = s.IsActive
+WHEN NOT MATCHED BY TARGET THEN INSERT (Id, SectionId, Name, IsRequired, SortOrder, IsToComplete, IsActive) VALUES (s.Id, s.SectionId, s.Name, s.IsRequired, s.SortOrder, s.IsToComplete, s.IsActive)
+WHEN NOT MATCHED BY SOURCE THEN DELETE
+;
+
+SET IDENTITY_INSERT Checklist.Task OFF

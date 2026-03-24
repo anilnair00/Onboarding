@@ -1,0 +1,13 @@
+﻿CREATE TABLE [Checklist].[Task]
+(
+	[Id] INT IDENTITY(1, 1) NOT NULL,
+	[SectionId] INT NOT NULL,
+	[Name] VARCHAR(50) NOT NULL,
+	[IsRequired] BIT NOT NULL DEFAULT 0,
+	SortOrder INT NOT NULL DEFAULT 1,
+	[IsToComplete] BIT NOT NULL DEFAULT 0,
+	[IsActive] BIT NOT NULL DEFAULT 0,
+
+	CONSTRAINT [PK_Task] PRIMARY KEY CLUSTERED ([Id]),
+	CONSTRAINT [FK_Task_ToSection] FOREIGN  KEY ([SectionId]) REFERENCES [Checklist].[Section] ([Id])
+)

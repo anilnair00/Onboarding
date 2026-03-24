@@ -1,0 +1,24 @@
+﻿@inherits AirCanada.eHR.Onboarding.Client.Pages.ChecklistTaskDetails.ChecklistTaskBase;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.Onboarding.Resources;
+@using AirCanada.eHR.Onboarding.Entities
+
+<EditForm Model="@ChecklistTask">
+    <TaskToComplete IsRequired="ChecklistTask.IsRequired" Title="@SectionResources.OnboardingGuide_title">
+        <Checkbox>
+            <InputCheckbox type="checkbox" @bind-Value="IsComplete" />
+        </Checkbox>
+    </TaskToComplete>
+    <div class="task-content">
+        @((MarkupString)SectionResources.OnboardingGuide_desc)
+
+        <KbArticle Document="@Constants.OnboardingGuidePage" DocumentType="KbDocumentTypes.Form" class="external-link external-site">@SectionResources.OnboardingGuide_download</KbArticle>
+
+        <StyledMessage MessageMode="@CommonUIConstants.StyledMessageMode.Information">
+            @((MarkupString)SectionResources.Onboarding_HRConnex_message)
+        </StyledMessage>
+
+        <div class="embed-responsive embed-responsive-21by9">
+            <iframe src="@WelcomeVideoUrl" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen class="embed-responsive-item"></iframe>
+        </div>
+    </div>
+</EditForm>

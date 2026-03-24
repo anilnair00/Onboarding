@@ -1,0 +1,24 @@
+﻿@inherits AirCanada.eHR.Onboarding.Client.Pages.ChecklistTaskDetails.ChecklistTaskBase;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.GovernanceDocuments.Resources;
+@using AirCanada.eHR.Onboarding.Client.Helpers;
+
+<EditForm Model="@ChecklistTask">
+    <TaskToComplete IsRequired="ChecklistTask.IsRequired" Title="@SectionResources.SafetyManagementSystem_title">
+        <Checkbox>
+            <InputCheckbox type="checkbox" @bind-Value="IsComplete" />
+        </Checkbox>
+    </TaskToComplete>
+    <div class="task-content">
+        <div class="row">
+            <div class="col-md-9 order-md-1 order-2 other-documents-content">
+                @((MarkupString)SectionResources.SafetyManagementSystem_p1)
+                <ExternalLink Page="@(Constants.GovernanceSafetyManagementSystemsPage + Localization.CurrentLocale)" class="external-link document-download">@SectionResources.SafetyManagementSystem_download_title</ExternalLink>
+            </div>
+            <div class="col-md-3 order-md-2 order-1 other-documents-image"><img src="Images/09 documents/image_governance_SMS.svg" /></div>
+        </div>
+        <StyledMessage MessageMode="@CommonUIConstants.StyledMessageMode.Information">
+            @((MarkupString)SectionResources.SafetyManagementSystem_message)
+        </StyledMessage>
+    </div>
+
+</EditForm>

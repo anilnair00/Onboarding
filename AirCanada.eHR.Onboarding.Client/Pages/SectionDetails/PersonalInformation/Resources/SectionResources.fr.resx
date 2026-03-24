@@ -1,0 +1,290 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="SectionTitle" xml:space="preserve">
+    <value>Renseignements personnels</value>
+  </data>
+  <data name="PersonalInfo_title" xml:space="preserve">
+    <value>Vérifier vos renseignements personnels</value>
+  </data>
+  <data name="PersonalInfo_card_dateOfBirth" xml:space="preserve">
+    <value>Date de naissance</value>
+  </data>
+  <data name="PersonalInfo_card_emergencyContact" xml:space="preserve">
+    <value>Personne à joindre en cas d’urgence</value>
+  </data>
+  <data name="PersonalInfo_card_employeeNumber" xml:space="preserve">
+    <value>Matricule d’employé</value>
+  </data>
+  <data name="PersonalInfo_card_fullName" xml:space="preserve">
+    <value>Nom complet</value>
+  </data>
+  <data name="PersonalInfo_card_homeAddress" xml:space="preserve">
+    <value>Adresse domiciliaire</value>
+  </data>
+  <data name="PersonalInfo_card_phoneNumber" xml:space="preserve">
+    <value>Numéro de téléphone</value>
+  </data>
+  <data name="PersonalInfo_card_relationship" xml:space="preserve">
+    <value>Lien avec la personne</value>
+  </data>
+  <data name="PersonalInfo_card_startDate" xml:space="preserve">
+    <value>Date d’entrée en fonction</value>
+  </data>
+  <data name="DemographicCensus_title" xml:space="preserve">
+    <value>Recensement</value>
+  </data>
+  <data name="DemographicCensus_p1" xml:space="preserve">
+    <value>&lt;p&gt;
+	Conformément à la Loi sur l’équité en matière d’emploi, et pour nos propres objectifs de diversité, d’équité et d’inclusion (DEI), l’équipe Diversité, Équité et Inclusion recueille des renseignements concernant le personnel à Air Canada afin de mieux connaître nos employés. La collecte de ces renseignements est un processus essentiel qu’utilise Air Canada pour mesurer l’efficacité et les progrès de ses propres initiatives ainsi que de ses initiatives de diversité en ce qui a trait à la participation équitable à tous les échelons de la Société.
+&lt;/p&gt;
+&lt;p&gt;
+	Les renseignements recueillis dans les questionnaires relatifs à l’auto-identification demeureront strictement confidentiels. Les membres de l’équipe Diversité, Équité et Inclusion pourront y accéder aux fins de l’exécution des obligations de la Société en vertu de la Loi sur l’équité en matière d’emploi, ainsi que pour remplir son mandat en matière de DÉI. Le questionnaire relatif à l’auto-identification comporte également une section qui cherche à en apprendre davantage au sujet des groupes sous-représentés qui ne sont pas identifiés en vertu de la Loi sur l’équité en matière d’emploi. Nous invitons tous les nouveaux employés à remplir cette section pour que nous puissions obtenir des données supplémentaires qui nous permettraient d’offrir un milieu de travail plus inclusif et plus équitable à tous nos employés.
+&lt;/p&gt;
+&lt;p&gt;
+	La participation est strictement volontaire. Vous ne devez répondre qu’aux questions auxquelles vous êtes à l’aise de répondre. Chaque question offre une option de non-réponse.
+&lt;/p&gt;</value>
+  </data>
+  <data name="DemographicCensus_btnStartSurvey" xml:space="preserve">
+    <value>Commencer le sondage</value>
+  </data>
+  <data name="Covid19_btnReportVaccination" xml:space="preserve">
+    <value>Ajouter votre statut vaccinal</value>
+  </data>
+  <data name="Covid19_title" xml:space="preserve">
+    <value>Vaccination contre la COVID-19</value>
+  </data>
+  <data name="Covid19_p1" xml:space="preserve">
+    <value>Tous les employés qui vivent au Canada et aux États-Unis peuvent utiliser notre &lt;b&gt;outil interne de déclaration du statut de vaccination&lt;/b&gt; (MS Forms) pour aviser Air Canada lorsqu’ils ont reçu leur première ou deuxième dose de vaccin. Cela nous permettra d’évaluer la nécessité et la pertinence pour les mesures de biosécurité dans nos divers milieux de travail. Ce formulaire est rempli sur une base entièrement volontaire, sauf dans les cas où les employés sont obligés de recevoir le vaccin pour leurs fonctions, par exemple, s’il s’agit d’une exigence d’entrée d’un pays pour une destination en particulier. Dans ces circonstances, Air Canada avisera les groupes d’employés touchés par l’exigence de la déclaration.</value>
+  </data>
+  <data name="Covid19_p2" xml:space="preserve">
+    <value>Le formulaire volontaire saisira votre nom, votre adresse électronique et votre statut de vaccination. En soumettant ces renseignements, vous nous aiderez à obtenir le portrait des populations dans différents environnements de travail et vous nous aiderez, les employés de la Sécurité de l’entreprise, à nous assurer que toutes les mesures de biosécurité nécessaires sont en place alors que nous continuons à faire de la sécurité notre priorité absolue.</value>
+  </data>
+  <data name="RelationshipAC" xml:space="preserve">
+    <value>Enfant adulte</value>
+  </data>
+  <data name="RelationshipC" xml:space="preserve">
+    <value>Enfant</value>
+  </data>
+  <data name="RelationshipCL" xml:space="preserve">
+    <value>Conjoint de fait</value>
+  </data>
+  <data name="RelationshipE" xml:space="preserve">
+    <value>Employé</value>
+  </data>
+  <data name="RelationshipFC" xml:space="preserve">
+    <value>Enfant famille accueil</value>
+  </data>
+  <data name="RelationshipFI" xml:space="preserve">
+    <value>Père du conjoint</value>
+  </data>
+  <data name="RelationshipFR" xml:space="preserve">
+    <value>Ami</value>
+  </data>
+  <data name="RelationshipG" xml:space="preserve">
+    <value>Entente Spéciale</value>
+  </data>
+  <data name="RelationshipGA" xml:space="preserve">
+    <value>Arrière-grand-parent</value>
+  </data>
+  <data name="RelationshipGC" xml:space="preserve">
+    <value>Petit-enfant</value>
+  </data>
+  <data name="RelationshipGH" xml:space="preserve">
+    <value>Arrière-petit-enfant</value>
+  </data>
+  <data name="RelationshipGP" xml:space="preserve">
+    <value>Grand-parent</value>
+  </data>
+  <data name="RelationshipH" xml:space="preserve">
+    <value>Bénéficiaire Subsidiaire</value>
+  </data>
+  <data name="RelationshipIL" xml:space="preserve">
+    <value>Belle-famille</value>
+  </data>
+  <data name="RelationshipMI" xml:space="preserve">
+    <value>Mère du conjoint</value>
+  </data>
+  <data name="RelationshipN" xml:space="preserve">
+    <value>Voisin</value>
+  </data>
+  <data name="RelationshipNA" xml:space="preserve">
+    <value>Partenaire domestique</value>
+  </data>
+  <data name="RelationshipNC" xml:space="preserve">
+    <value>Enfant partenaire dom.</value>
+  </data>
+  <data name="RelationshipO" xml:space="preserve">
+    <value>Autre</value>
+  </data>
+  <data name="RelationshipOC" xml:space="preserve">
+    <value>Autre enfant</value>
+  </data>
+  <data name="RelationshipP" xml:space="preserve">
+    <value>Parent</value>
+  </data>
+  <data name="RelationshipPI" xml:space="preserve">
+    <value>Beau-parent</value>
+  </data>
+  <data name="RelationshipR" xml:space="preserve">
+    <value>Autre parent</value>
+  </data>
+  <data name="RelationshipRO" xml:space="preserve">
+    <value>Colocataire</value>
+  </data>
+  <data name="RelationshipSA" xml:space="preserve">
+    <value>Beaux-parents</value>
+  </data>
+  <data name="RelationshipSB" xml:space="preserve">
+    <value>Frère ou soeur</value>
+  </data>
+  <data name="RelationshipSC" xml:space="preserve">
+    <value>Enfant conjoint</value>
+  </data>
+  <data name="RelationshipSL" xml:space="preserve">
+    <value>Vous-même</value>
+  </data>
+  <data name="RelationshipSP" xml:space="preserve">
+    <value>Conjoint</value>
+  </data>
+  <data name="RelationshipT" xml:space="preserve">
+    <value>Succession</value>
+  </data>
+  <data name="RelationshipX" xml:space="preserve">
+    <value>Ex-conjoint</value>
+  </data>
+  <data name="RelationshipXN" xml:space="preserve">
+    <value>Ex-partenaire domestique</value>
+  </data>
+  <data name="RelationshipXP" xml:space="preserve">
+    <value>Conj. Coordination Prestations</value>
+  </data>
+  <data name="RelationshipZ" xml:space="preserve">
+    <value>Contact désigné*</value>
+  </data>
+  <data name="AddEmergencyContact" xml:space="preserve">
+    <value>Ajouter une personne à joindre en cas d’urgence</value>
+  </data>
+  <data name="AddHomeAddress" xml:space="preserve">
+    <value>Ajouter une adresse domiciliaire</value>
+  </data>
+  <data name="AddPhoneNumber" xml:space="preserve">
+    <value>Ajouter un numéro de téléphone</value>
+  </data>
+</root>

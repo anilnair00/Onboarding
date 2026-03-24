@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="20px" height="24px" viewBox="0 0 20 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>iconfinder_basket_1814090 (1)</title>
+    <defs>
+        <filter color-interpolation-filters="auto" id="filter-1">
+            <feColorMatrix in="SourceGraphic" type="matrix" values="0 0 0 0 0.847059 0 0 0 0 0.160784 0 0 0 0 0.184314 0 0 0 1.000000 0"></feColorMatrix>
+        </filter>
+    </defs>
+    <g id="7.-Mockups---Desktop" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="iconfinder_basket_1814090-(1)" transform="translate(-1192.000000, -949.000000)" filter="url(#filter-1)">
+            <g transform="translate(1192.000000, 949.000000)">
+                <polygon id="Fill-6" fill="#134563" fill-rule="nonzero" points="6.25 7.45 7.75 7.45 7.75 19.45 6.25 19.45"></polygon>
+                <polygon id="Fill-7" fill="#134563" fill-rule="nonzero" points="9.25 7.45 10.75 7.45 10.75 19.45 9.25 19.45"></polygon>
+                <polygon id="Fill-8" fill="#134563" fill-rule="nonzero" points="12.25 7.45 13.75 7.45 13.75 19.45 12.25 19.45"></polygon>
+                <polygon id="Fill-9" fill="#134563" fill-rule="nonzero" points="0.25 2.95 19.75 2.95 19.75 4.45 0.25 4.45"></polygon>
+                <path d="M13.7,3.7 L12.3,3.7 L12.3,2.2 C12.3,1.75 11.95,1.4 11.5,1.4 L8.5,1.4 C8.05,1.4 7.7,1.75 7.7,2.2 L7.7,3.7 L6.3,3.7 L6.3,2.2 C6.3,1 7.3,0 8.5,0 L11.5,0 C12.7,0 13.7,1 13.7,2.2 L13.7,3.7" id="Fill-10" fill="#134563" fill-rule="nonzero"></path>
+                <path d="M14.5,23.95 L5.5,23.95 C4.3,23.95 3.25,22.95 3.15,21.75 L1.75,3.75 L3.25,3.65 L4.65,21.65 C4.7,22.1 5.1,22.45 5.5,22.45 L14.5,22.45 C14.95,22.45 15.35,22.05 15.35,21.65 L16.75,3.65 L18.25,3.75 L16.85,21.75 C16.75,23 15.7,23.95 14.5,23.95" id="Fill-11" fill="#134563" fill-rule="nonzero"></path>
+            </g>
+        </g>
+    </g>
+</svg>

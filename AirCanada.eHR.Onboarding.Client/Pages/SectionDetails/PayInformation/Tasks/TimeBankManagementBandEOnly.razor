@@ -1,0 +1,19 @@
+﻿@inherits AirCanada.eHR.Onboarding.Client.Pages.ChecklistTaskDetails.ChecklistTaskBase;
+@using AirCanada.eHR.Onboarding.Client.Pages.SectionDetails.PayInformation.Resources;
+
+<EditForm Model="@ChecklistTask">
+    <TaskToComplete IsRequired="ChecklistTask.IsRequired" Title="@SectionResources.TimebankManagementBankEOnly_title">
+        <Checkbox>
+            <InputCheckbox type="checkbox" @bind-Value="IsComplete" />
+        </Checkbox>
+    </TaskToComplete>
+    <div class="task-content row">
+        <div class="col-md-6 order-md-2 order-1"><img src="Images/05 payment info/Timebank@3x@1x.png" /></div>
+        <div class="col-md-6 order-md-1 order-2">
+            @((MarkupString)SectionResources.TimebankManagementBankEOnly_desc)
+
+            <p><ExternalLink Page="@Constants.TimebankPage" class="external-link external-site">@SectionResources.TimebankManagementBankEOnly_link_title</ExternalLink></p>
+        </div>
+    </div>
+
+</EditForm>

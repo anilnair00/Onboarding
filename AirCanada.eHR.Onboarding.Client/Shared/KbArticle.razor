@@ -1,0 +1,6 @@
+﻿@inherits NavLink;
+
+<a @attributes="@AdditionalAttributes" class="@CssClass" href="@_Url" target="_blank"
+   @onclick:preventDefault="_preventDefault">
+    @ChildContent
+</a>
